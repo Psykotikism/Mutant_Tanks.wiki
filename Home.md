@@ -1,3 +1,5 @@
+# About
+
 The Super Tanks++ is an ongoing project that aims to enhance player experience when fighting Tanks. The project focuses on Tanks as it provides numerous abilities to the Tank's arsenal. Each ability is unique and manipulates the game play in many ways.
 
 The pages on this wiki will cover everything that developers and users will need to know to customize Super Tanks++ to their own liking.
@@ -23,3 +25,17 @@ This project is a lot bigger than anyone would have expected and have thought. I
 Super Tanks++ as a whole is free for everyone to use. I have never charged nor will ever charge a single cent for this project. This is something that I enjoy working on during my free time and it will stay that way until I run out of ideas and bugs to fix.
 
 I hope you enjoy my hard work!
+
+# Pages
+
+## Abilities
+Under construction...
+
+## Tutorials (Developers)
+Under construction...
+
+## Tutorials (Users)
+Under construction...
+
+## FAQs
+Under construction...
