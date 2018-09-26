@@ -15,3 +15,11 @@ For users, the wiki contains tutorials for creating your own Super Tanks. The tu
 
 - Must abide by the project's license (GPL v3.0). The customization must be free. You cannot charge other users to see your custom Tank since everyone has the same access to that customization.
 - Must be complete. See the page for Sharing Customizations for examples of incomplete and complete customizations.
+
+The project was made and is maintained entirely by me (Psyk0tik) and any work that I've used from other developers have been properly credited in the README.md file.
+
+This project is a lot bigger than anyone would have expected and have thought. It started off as a simple revision to the original Super Tanks by Machine but has since become a project of its own. Certain aspects of the project in its current state are derived from Super Tanks as part of maintaining the latter project's legacy.
+
+Super Tanks++ as a whole is free for everyone to use. I have never charged nor will ever charge a single cent for this project. This is something that I enjoy working on during my free time and it will stay that way until I run out of ideas and bugs to fix.
+
+I hope you enjoy my hard work!
