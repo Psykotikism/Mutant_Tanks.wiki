@@ -1,6 +1,6 @@
 # About
 
-The Super Tanks++ is an ongoing project that aims to enhance player experience when fighting Tanks. The project focuses on Tanks as it provides numerous abilities to the Tank's arsenal. Each ability is unique and manipulates the game play in many ways.
+Super Tanks++ (ST++) is an ongoing project that aims to enhance player experience when fighting Tanks. The project focuses on Tanks as it provides numerous abilities to the Tank's arsenal. Each ability is unique and manipulates the game play in many ways.
 
 The pages on this wiki will cover everything that developers and users will need to know to customize Super Tanks++ to their own liking.
 
