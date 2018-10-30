@@ -29,6 +29,7 @@ I hope you enjoy my hard work!
 # Pages
 
 ## Abilities
+[Absorb](https://github.com/Psykotikism/Super_Tanks/wiki/Absorb-Ability)
 Under construction...
 
 ## Tutorials (Developers)
