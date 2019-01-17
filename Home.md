@@ -30,6 +30,7 @@ I hope you enjoy my hard work!
 
 ## Abilities
 [Absorb](https://github.com/Psykotikism/Super_Tanks/wiki/Absorb-Ability)
+[Acid](https://github.com/Psykotikism/Super_Tanks/wiki/Acid-Ability)
 
 Under construction...
 
