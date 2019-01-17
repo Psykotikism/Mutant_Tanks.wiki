@@ -6,6 +6,30 @@ Requires "st_absorb.smx" to be installed.
 
 # Settings
 ```
+// Allow human-controlled Super Tanks to use this ability.
+// --
+// 0: OFF
+// 1: ON
+"Human Ability"				"0"
+
+// Determines how many times human-controlled Super Tanks can use their abilities in one life.
+// --
+// Minimum: 0
+// Maximum: 9999999999
+"Human Ammo"				"5"
+
+// Human-controlled Super Tanks must wait this long before using their abilities again.
+// --
+// Minimum: 0.0
+// Maximum: 9999999999.0
+"Human Cooldown"			"30.0"
+
+// The mode of how human-controlled Super Tanks activate their abilities.
+// --
+// 0: Press buttons to activate corresponding abilities. Cooldown starts after ability is activated.
+// 1: Hold down buttons to keep corresponding abilities activated. Cooldown starts after the player lets go of the buttons.
+"Human Mode"				"1"
+
 // Enable this ability.
 // --
 // 0: OFF
@@ -29,11 +53,12 @@ Requires "st_absorb.smx" to be installed.
 
 // The Super Tank has this many chances out of 100.0% to trigger the ability.
 // --
-// Minimum: 0.1 (Lowest chance)
+// Minimum: 0.0 (No chance)
 // Maximum: 100.0 (Highest chance)
 "Absorb Chance"				"33.3"
 
 // The Super Tank's ability effects last this long.
+// Note: This setting does not affect human-controlled Super Tanks unless the "Human Mode" setting is set to 0.
 // --
 // Minimum: 0.1
 // Maximum: 9999999999.0
@@ -75,8 +100,11 @@ Requires "st_absorb.smx" to be installed.
 	{
 		"Absorb Ability"
 		{
-			"Ability Enabled"			"0"
-			"Ability Message"			"0"
+			"Human Ability"				"1"
+			"Human Ammo"				"2"
+			"Human Cooldown"			"120.0"
+			"Ability Enabled"			"1"
+			"Ability Message"			"1"
 			"Absorb Bullet Divisor"			"20.0"
 			"Absorb Chance"				"33.3"
 			"Absorb Duration"			"5.0"
