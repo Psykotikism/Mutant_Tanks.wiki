@@ -2,7 +2,7 @@
 The Super Tank absorbs most of the damage it receives.
 
 # Requirements
-Requires "st_absorb.smx" to be installed.
+Requires `st_absorb.smx` to be installed.
 
 # Settings
 ```
