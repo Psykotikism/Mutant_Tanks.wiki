@@ -1,100 +1,153 @@
 # Purpose
-The Super Tank creates acid puddles.
+The Mutant Tank creates acid puddles.
 
 # Requirements
-Requires `st_acid.smx` to be installed.
+Requires `mt_acid.smx` to be installed.
 
 # Settings
 ```
-// Allow human-controlled Super Tanks to use this ability.
+// Admins with one or more of these access flags have access to this ability.
+// --
+// Empty: No access flags are immune.
+// Not empty: These access flags are immune.
+"Access Flags"				""
+
+// Admins with one or more of these immunity flags are immune to this ability's effects.
+// Note: If the Mutant Tank has one or more of these immunity flags or has the same immunity flags as the survivor victim, the immunity is cancelled.
+// --
+// Empty: No immunity flags are immune.
+// Not empty: These immunity flags are immune.
+"Immunity Flags"			""
+
+// Allow human-controlled Mutant Tanks to use this ability.
+// Note: This setting can be overridden for specific players.
 // --
 // 0: OFF
-// 1: ON
+// 1: ON, players can use buttons to activate abilities.
+// 2: ON, abilities will activate automatically.
 "Human Ability"				"0"
 
-// Determines how many times human-controlled Super Tanks can use their abilities in one life.
+// Determines how many times human-controlled Mutant Tanks can use their abilities in one life.
+// Note: This setting can be overridden for specific players.
 // --
 // Minimum: 0
-// Maximum: 9999999999
+// Maximum: 999999
 "Human Ammo"				"5"
 
-// Human-controlled Super Tanks must wait this long before using their abilities again.
+// Human-controlled Mutant Tanks must wait this long before using their abilities again.
+// Note: This setting can be overridden for specific players.
 // --
-// Minimum: 0.0
-// Maximum: 9999999999.0
-"Human Cooldown"			"30.0"
+// Minimum: 0
+// Maximum: 999999
+"Human Cooldown"			"30"
 
 // Enable this ability.
 // Note: This setting does not affect the "Acid Hit" setting.
+// Note: This setting can be overridden for specific players.
 // --
 // 0: OFF
 // 1: ON
 "Ability Enabled"			"0"
 
-// Show a screen fade effect when the Super Tank uses its abilities.
+// Show a screen fade effect when the Mutant Tank uses its abilities.
 // Note: The colors will randomly change between the colors set in the "Skin Color" and "Glow Color" settings.
+// Note: This setting can be overridden for specific players.
 // --
-// Combine numbers in any order for different results.
-// Character limit: 3
+// Add up numbers together for different results.
 // --
-// Empty: OFF
-// 1: Show effect when the Super Tank uses its claw/rock attack.
-// 2: Show effect when the Super Tank is hit by a melee weapon.
-// 3: Show effect when the Super Tank uses its range ability.
+// Minimum: 0
+// Maximum: 7
+// --
+// 0: OFF
+// 1: Show effect when the Mutant Tank uses its claw/rock attack.
+// 2: Show effect when the Mutant Tank is hit by a melee weapon.
+// 4: Show effect when the Mutant Tank uses its range ability.
 "Ability Effect"			"0"
 
 // Display a message whenever the ability activates/deactivates.
+// Note: This setting can be overridden for specific players.
 // --
-// Combine numbers in any order for different results.
-// Character limit: 3
+// Add up numbers together for different results.
 // --
-// Empty: OFF
+// Minimum: 0
+// Maximum: 7
+// --
+// 0: OFF
 // 1: Display message only when "Acid Hit" is enabled.
 // 2: Display message only when "Ability Enabled" is enabled.
-// 3: Display message only when "Acid Rock Break" is enabled.
+// 4: Display message only when "Acid Rock Break" is enabled.
 "Ability Message"			"0"
 
-// The Super Tank has this many chances out of 100.0% to trigger the ability.
+// The Mutant Tank has this many chances out of 100.0% to trigger the ability.
+// Note: This setting can be overridden for specific players.
 // --
 // Minimum: 0.0 (No chance)
 // Maximum: 100.0 (Highest chance)
 "Acid Chance"				"33.3"
 
-// Enable the Super Tank's claw/rock attack.
+// Enable the Mutant Tank's upon-death range ability.
 // Note: This setting does not need "Ability Enabled" set to 1.
+// Note: This setting can be overridden for specific players.
+// --
+// 0: OFF
+// 1: ON
+"Acid Death"				"1"
+
+// The Mutant Tank has this many chances out of 100.0% to trigger the upon-death ability.
+// Note: This setting can be overridden for specific players.
+// --
+// Minimum: 0.0 (No chance)
+// Maximum: 100.0 (Highest chance)
+"Acid Death Chance"			"33.3"
+
+// The distance between a survivor and the Mutant Tank needed to trigger the upon-death ability.
+// Note: This setting can be overridden for specific players.
+// --
+// Minimum: 1.0 (Closest)
+// Maximum: 999999.0 (Farthest)
+"Acid Death Range"			"200.0"
+
+// Enable the Mutant Tank's claw/rock attack.
+// Note: This setting does not need "Ability Enabled" set to 1.
+// Note: This setting can be overridden for specific players.
 // --
 // 0: OFF
 // 1: ON
 "Acid Hit"				"0"
 
-// The mode of the Super Tank's claw/rock attack.
+// The mode of the Mutant Tank's claw/rock attack.
+// Note: This setting can be overridden for specific players.
 // --
 // 0: Both
-// 1: Ability activates when the Super Tank hits a survivor.
-// 2: Ability activates when the Super Tank is hit by a survivor.
+// 1: Ability activates when the Mutant Tank hits a survivor.
+// 2: Ability activates when the Mutant Tank is hit by a survivor.
 "Acid Hit Mode"				"0"
 
-// The distance between a survivor and the Super Tank needed to trigger the ability.
+// The distance between a survivor and the Mutant Tank needed to trigger the ability.
+// Note: This setting can be overridden for specific players.
 // --
 // Minimum: 1.0 (Closest)
-// Maximum: 9999999999.0 (Farthest)
+// Maximum: 999999.0 (Farthest)
 "Acid Range"				"150.0"
 
-// The Super Tank has this many chances out of 100.0% to trigger the range ability.
+// The Mutant Tank has this many chances out of 100.0% to trigger the range ability.
+// Note: This setting can be overridden for specific players.
 // --
 // Minimum: 0.0 (No chance)
 // Maximum: 100.0 (Highest chance)
 "Acid Range Chance"			"15.0"
 
-// The Super Tank's rock creates an acid puddle when it breaks.
+// The Mutant Tank's rock creates an acid puddle when it breaks.
 // Note: Only available in Left 4 Dead 2.
 // Note: This does not need "Ability Enabled" or "Acid Hit" set to 1.
+// Note: This setting can be overridden for specific players.
 // --
 // 0: OFF
 // 1: ON
 "Acid Rock Break"			"0"
 
-// The Super Tank's rock as this many chances out of 100.0% to trigger the rock break ability.
+// The Mutant Tank's rock as this many chances out of 100.0% to trigger the rock break ability.
+// Note: This setting can be overridden for specific players.
 // --
 // Minimum: 0.0 (No chance)
 // Maximum: 100.0 (Highest chance)
@@ -103,11 +156,11 @@ Requires `st_acid.smx` to be installed.
 
 # Example Format/Usage
 ```
-"Super Tanks++"
+"Mutant Tanks"
 {
 	"Tank #1"
 	{
-		"Absorb Ability"
+		"Acid Ability"
 		{
 			"Human Ability"				"1"
 			"Human Ammo"				"2"
