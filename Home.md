@@ -31,6 +31,7 @@ I hope you enjoy my hard work!
 ## Abilities
 - [Absorb](https://github.com/Psykotikism/Mutant_Tanks/wiki/Absorb-Ability)
 - [Acid](https://github.com/Psykotikism/Mutant_Tanks/wiki/Acid-Ability)
+- [Aimless](https://github.com/Psykotikism/Mutant_Tanks/wiki/Aimless-Ability)
 
 Under construction...
 
