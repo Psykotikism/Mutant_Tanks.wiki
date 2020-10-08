@@ -1,12 +1,134 @@
 # Purpose
-//
+The Mutant Tank creates explosions.
 
 # Requirements
 Requires `mt_bomb.smx` to be installed.
 
 # Settings
 ```
-//
+// Admins with one or more of these access flags have access to this ability.
+// --
+// Empty: No access flags are immune.
+// Not empty: These access flags are immune.
+"Access Flags"				""
+
+// Admins with one or more of these immunity flags are immune to this ability's effects.
+// Note: If the Mutant Tank has one or more of these immunity flags or has the same immunity flags as the survivor victim, the immunity is cancelled.
+// --
+// Empty: No immunity flags are immune.
+// Not empty: These immunity flags are immune.
+"Immunity Flags"			""
+
+// Allow human-controlled Mutant Tanks to use this ability.
+// Note: This setting can be overridden for specific players.
+// --
+// 0: OFF
+// 1: ON, players can use buttons to activate abilities.
+// 2: ON, abilities will activate automatically.
+"Human Ability"				"0"
+
+// Determines how many times human-controlled Mutant Tanks can use their abilities in one life.
+// Note: This setting can be overridden for specific players.
+// --
+// Minimum: 0
+// Maximum: 999999
+"Human Ammo"				"5"
+
+// Human-controlled Mutant Tanks must wait this long before using their abilities again.
+// Note: This setting can be overridden for specific players.
+// --
+// Minimum: 0
+// Maximum: 999999
+"Human Cooldown"			"30"
+
+// Enable this ability.
+// Note: This setting does not affect the "Bomb Hit" setting.
+// Note: This setting can be overridden for specific players.
+// --
+// 0: OFF
+// 1: ON
+"Ability Enabled"			"0"
+
+// Show a screen fade effect when the Mutant Tank uses its abilities.
+// Note: The colors will randomly change between the colors set in the "Skin Color" and "Glow Color" settings.
+// Note: This setting can be overridden for specific players.
+// --
+// Add up numbers together for different results.
+// --
+// Minimum: 0
+// Maximum: 7
+// --
+// 0: OFF
+// 1: Show effect when the Mutant Tank uses its claw/rock attack.
+// 2: Show effect when the Mutant Tank is hit by a melee weapon.
+// 4: Show effect when the Mutant Tank uses its range ability.
+"Ability Effect"			"0"
+
+// Display a message whenever the ability activates/deactivates.
+// Note: This setting can be overridden for specific players.
+// --
+// Add up numbers together for different results.
+// --
+// Minimum: 0
+// Maximum: 7
+// --
+// 0: OFF
+// 1: Display message only when "Bomb Hit" is enabled.
+// 2: Display message only when "Ability Enabled" is enabled.
+// 4: Display message only when "Bomb Rock Break" is enabled.
+"Ability Message"			"0"
+
+// The Mutant Tank has this many chances out of 100.0% to trigger the ability.
+// Note: This setting can be overridden for specific players.
+// --
+// Minimum: 0.0 (No chance)
+// Maximum: 100.0 (Highest chance)
+"Bomb Chance"				"33.3"
+
+// Enable the Mutant Tank's claw/rock attack.
+// Note: This setting does not need "Ability Enabled" set to 1.
+// Note: This setting can be overridden for specific players.
+// --
+// 0: OFF
+// 1: ON
+"Bomb Hit"				"0"
+
+// The mode of the Mutant Tank's claw/rock attack.
+// Note: This setting can be overridden for specific players.
+// --
+// 0: Both
+// 1: Ability activates when the Mutant Tank hits a survivor.
+// 2: Ability activates when the Mutant Tank is hit by a survivor.
+"Bomb Hit Mode"				"0"
+
+// The distance between a survivor and the Mutant Tank needed to trigger the ability.
+// Note: This setting can be overridden for specific players.
+// --
+// Minimum: 1.0 (Closest)
+// Maximum: 999999.0 (Farthest)
+"Bomb Range"				"150.0"
+
+// The Mutant Tank has this many chances out of 100.0% to trigger the range ability.
+// Note: This setting can be overridden for specific players.
+// --
+// Minimum: 0.0 (No chance)
+// Maximum: 100.0 (Highest chance)
+"Bomb Range Chance"			"15.0"
+
+// The Mutant Tank's rock creates an explosion when it breaks.
+// Note: This does not need "Ability Enabled" or "Bomb Hit" set to 1.
+// Note: This setting can be overridden for specific players.
+// --
+// 0: OFF
+// 1: ON
+"Bomb Rock Break"			"0"
+
+// The Mutant Tank's rock as this many chances out of 100.0% to trigger the rock break ability.
+// Note: This setting can be overridden for specific players.
+// --
+// Minimum: 0.0 (No chance)
+// Maximum: 100.0 (Highest chance)
+"Bomb Rock Chance"			"33.3"
 ```
 
 # Example Format/Usage
@@ -15,7 +137,24 @@ Requires `mt_bomb.smx` to be installed.
 {
 	"Tank #1"
 	{
-		//
+		"Bomb Ability"
+		{
+			"Human Ability"				"1"
+			"Human Ammo"				"2"
+			"Human Cooldown"			"120"
+			"Ability Enabled"			"1"
+			"Ability Effect"			"7"
+			"Ability Message"			"5"
+			"Bomb Chance"				"33.3"
+			"Bomb Death"				"1"
+			"Bomb Death Chance"			"33.3"
+			"Bomb Hit"				"1"
+			"Bomb Hit Mode"				"0"
+			"Bomb Range"				"150.0"
+			"Bomb Range Chance"			"15.0"
+			"Bomb Rock Break"			"1"
+			"Bomb Rock Chance"			"33.3"
+		}
 	}
 }
 ```
