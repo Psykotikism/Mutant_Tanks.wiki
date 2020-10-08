@@ -1,100 +1,119 @@
 # Purpose
-The Super Tank absorbs most of the damage it receives.
+The Mutant Tank absorbs most of the damage it receives.
 
 # Requirements
-Requires `st_absorb.smx` to be installed.
+Requires `mt_absorb.smx` to be installed.
 
 # Settings
 ```
-// Allow human-controlled Super Tanks to use this ability.
+// Admins with one or more of these access flags have access to this ability.
+// --
+// Empty: No access flags are immune.
+// Not empty: These access flags are immune.
+"Access Flags"				""
+
+// Allow human-controlled Mutant Tanks to use this ability.
+// Note: This setting can be overridden for specific players.
 // --
 // 0: OFF
-// 1: ON
+// 1: ON, players can use buttons to activate abilities.
+// 2: ON, abilities will activate automatically.
 "Human Ability"				"0"
 
-// Determines how many times human-controlled Super Tanks can use their abilities in one life.
+// Determines how many times human-controlled Mutant Tanks can use their abilities in one life.
+// Note: This setting can be overridden for specific players.
 // --
 // Minimum: 0
-// Maximum: 9999999999
+// Maximum: 999999
 "Human Ammo"				"5"
 
-// Human-controlled Super Tanks must wait this long before using their abilities again.
+// Human-controlled Mutant Tanks must wait this long before using their abilities again.
+// Note: This setting can be overridden for specific players.
 // --
-// Minimum: 0.0
-// Maximum: 9999999999.0
-"Human Cooldown"			"30.0"
+// Minimum: 0
+// Maximum: 999999
+"Human Cooldown"			"30"
 
-// The mode of how human-controlled Super Tanks activate their abilities.
+// The mode of how human-controlled Mutant Tanks activate their abilities.
+// Note: This setting can be overridden for specific players.
 // --
 // 0: Press buttons to activate corresponding abilities. Cooldown starts after ability is activated.
 // 1: Hold down buttons to keep corresponding abilities activated. Cooldown starts after the player lets go of the buttons.
 "Human Mode"				"1"
 
 // Enable this ability.
+// Note: This setting can be overridden for specific players.
 // --
 // 0: OFF
 // 1: ON
 "Ability Enabled"			"0"
 
 // Display a message whenever the ability activates/deactivates.
+// Note: This setting can be overridden for specific players.
 // --
 // 0: OFF
 // 1: ON
 "Ability Message"			"0"
 
-// The bullet damage received by the Super Tank is divided by this value.
+// The bullet damage received by the Mutant Tank is divided by this value.
 // Note: Damage = Bullet damage/Absorb bullet divisor
 // Example: Damage = 30.0/20.0 (1.5)
 // Note: Use the value "1.0" to disable this setting. (Bullet damage/1.0 = Bullet damage)
+// Note: This setting can be overridden for specific players.
 // --
 // Minimum: 0.1
-// Maximum: 9999999999.0
+// Maximum: 999999.0
 "Absorb Bullet Divisor"			"20.0"
 
-// The Super Tank has this many chances out of 100.0% to trigger the ability.
+// The Mutant Tank has this many chances out of 100.0% to trigger the ability.
+// Note: This setting can be overridden for specific players.
 // --
 // Minimum: 0.0 (No chance)
 // Maximum: 100.0 (Highest chance)
 "Absorb Chance"				"33.3"
 
-// The Super Tank's ability effects last this long.
-// Note: This setting does not affect human-controlled Super Tanks unless the "Human Mode" setting is set to 0.
+// The Mutant Tank's ability effects last this long.
+// Note: This setting does not affect human-controlled Mutant Tanks unless the "Human Mode" setting is set to 0.
+// Note: This setting can be overridden for specific players.
 // --
-// Minimum: 0.1
-// Maximum: 9999999999.0
-"Absorb Duration"			"5.0"
+// Minimum: 1
+// Maximum: 999999
+"Absorb Duration"			"5"
 
-// The explosive damage received by the Super Tank is divided by this value.
+// The explosive damage received by the Mutant Tank is divided by this value.
 // Note: Damage = Explosive damage/Absorb explosive divisor
 // Example: Damage = 30.0/20.0 (1.5)
 // Note: Use the value "1.0" to disable this setting. (Explosive damage/1.0 = Explosive damage)
+// Note: This setting can be overridden for specific players.
 // --
 // Minimum: 0.1
-// Maximum: 9999999999.0
+// Maximum: 999999.0
 "Absorb Explosive Divisor"		"20.0"
 
-// The fire damage received by the Super Tank is divided by this value.
+// The fire damage received by the Mutant Tank is divided by this value.
 // Note: Damage = Fire damage/Absorb fire divisor
 // Example: Damage = 300.0/200.0 (1.5)
 // Note: Use the value "1.0" to disable this setting. (Fire damage/1.0 = Fire damage)
+// Note: This setting can be overridden for specific players.
 // --
 // Minimum: 0.1
-// Maximum: 9999999999.0
+// Maximum: 999999.0
 "Absorb Fire Divisor"			"200.0"
 
-// The melee damage received by the Super Tank is divided by this value.
+// The melee damage received by the Mutant Tank is divided by this value.
 // Note: Damage = Melee damage/Absorb melee divisor
 // Example: Damage = 300.0/200.0 (1.5)
 // Note: Use the value "1.0" to disable this setting. (Melee damage/1.0 = Melee damage)
+// Note: This setting can be overridden for specific players.
 // --
 // Minimum: 0.1
-// Maximum: 9999999999.0
+// Maximum: 999999.0
 "Absorb Melee Divisor"			"200.0"
 ```
 
 # Example Format/Usage
 ```
-"Super Tanks++"
+"Mutant Tanks"
 {
 	"Tank #1"
 	{
