@@ -93,16 +93,17 @@ Requires `mt_minion.smx` to be installed.
 {
 	"Tank #1"
 	{
-		"Necro Ability"
+		"Minion Ability"
 		{
 			"Human Ability"				"2"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"120"
-			"Human Duration"			"5"
 			"Ability Enabled"			"1"
 			"Ability Message"			"0"
-			"Necro Chance"				"100.0"
-			"Necro Range"				"500.0"
+			"Minion Amount"				"5"
+			"Minion Chance"				"20.0"
+			"Minion Replace"			"1"
+			"Minion Types"				"0"
 		}
 	}
 }
