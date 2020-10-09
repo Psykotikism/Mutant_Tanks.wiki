@@ -144,3 +144,9 @@ Requires `mt_absorb.smx` to be installed.
 
 ## Multiplayer
 -Take turns getting the Tank's attention. The crucial part about beating this Tank is sticking as a team and inflicting damage onto it as much as possible while it focuses on one teammate. Molotovs and melee weapons are recommended for dealing decent damage, and be sure to conserve your ammunition. As long as you and your teammates are prepared with ammo and other supplies, beating this Tank should be an easy task.
+
+## Ability Combination(s) Warning
+-Shield
+--A Mutant Tank with Absorb and Shield will most likely drain 90% of your ammo and supplies. Be prepared with a molotov and take out its shield as much as you can. An ammo pile nearby will be essential in fighting a tank with this combo.
+-Ammo
+--The tank already soaks up most of the damage you dish out and drains most of your ammo before the fight is over. With the Ammo ability, It will overwhelm any unprepared team. Make sure there's a nearby ammo pile or extra weapons your team can run back to when possible.
