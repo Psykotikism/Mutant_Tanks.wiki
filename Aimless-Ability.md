@@ -41,13 +41,20 @@ Requires `mt_aimless.smx` to be installed.
 // Maximum: 999999
 "Human Cooldown"			"30"
 
+// The ability is only effective toward human survivors.
+// Note: This setting can be overridden for specific players.
+// --
+// 0: OFF
+// 1: ON 
+"Requires Humans"			"0"
+
 // Enable this ability.
 // Note: This setting does not affect the "Aimless Hit" setting.
 // Note: This setting can be overridden for specific players.
 // --
 // 0: OFF
 // 1: ON
-"Ability Enabled"			"0"
+"Ability Enabled"			"1"
 
 // Show a screen fade effect when the Mutant Tank uses its abilities.
 // Note: The colors will randomly change between the colors set in the "Skin Color" and "Glow Color" settings.
