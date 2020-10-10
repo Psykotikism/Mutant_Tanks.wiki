@@ -34,6 +34,13 @@ Requires `mt_clone.smx` to be installed.
 // Maximum: 999999
 "Human Cooldown"			"30"
 
+// The ability is only effective toward human survivors.
+// Note: This setting can be overridden for specific players.
+// --
+// 0: OFF
+// 1: ON 
+"Requires Humans"			"0"
+
 // Enable this ability.
 // Note: This setting can be overridden for specific players.
 // --
