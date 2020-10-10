@@ -2,8 +2,8 @@
 The Mutant Tank forces survivors to restart at the beginning of the map or near a teammate with a new loadout.
 
 # Requirements
-Requires `mt_restart.smx` to be installed.
-Requires Left 4 DHooks to be installed.
+- Requires `mt_restart.smx` to be installed.
+- Requires Left 4 DHooks to be installed.
 
 # Settings
 ```
