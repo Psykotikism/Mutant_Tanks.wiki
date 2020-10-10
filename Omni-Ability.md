@@ -41,6 +41,13 @@ Requires `mt_omni.smx` to be installed.
 // 1: Hold down buttons to keep corresponding abilities activated. Cooldown starts after the player lets go of the buttons.
 "Human Mode"				"1"
 
+// The ability is only effective toward human survivors.
+// Note: This setting can be overridden for specific players.
+// --
+// 0: OFF
+// 1: ON 
+"Requires Humans"			"0"
+
 // Enable this ability.
 // Note: This setting can be overridden for specific players.
 // --
