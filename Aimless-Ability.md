@@ -46,7 +46,7 @@ Requires `mt_aimless.smx` to be installed.
 // --
 // 0: OFF
 // 1: ON 
-"Requires Humans"			"0"
+"Requires Humans"			"1"
 
 // Enable this ability.
 // Note: This setting does not affect the "Aimless Hit" setting.
@@ -54,7 +54,7 @@ Requires `mt_aimless.smx` to be installed.
 // --
 // 0: OFF
 // 1: ON
-"Ability Enabled"			"1"
+"Ability Enabled"			"0"
 
 // Show a screen fade effect when the Mutant Tank uses its abilities.
 // Note: The colors will randomly change between the colors set in the "Skin Color" and "Glow Color" settings.
