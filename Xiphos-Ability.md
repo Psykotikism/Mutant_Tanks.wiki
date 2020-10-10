@@ -1,12 +1,73 @@
 # Purpose
-//
+The Mutant Tank can steal health from survivors and vice-versa.
 
 # Requirements
 Requires `mt_xiphos.smx` to be installed.
 
 # Settings
 ```
-//
+// Admins with one or more of these access flags have access to this ability.
+// --
+// Empty: No access flags are immune.
+// Not empty: These access flags are immune.
+"Access Flags"				""
+
+// Admins with one or more of these immunity flags are immune to this ability's effects.
+// Note: If the Mutant Tank has one or more of these immunity flags or has the same immunity flags as the survivor victim, the immunity is cancelled.
+// --
+// Empty: No immunity flags are immune.
+// Not empty: These immunity flags are immune.
+"Immunity Flags"			""
+
+// Allow human-controlled Mutant Tanks to use this ability.
+// --
+// 0: OFF
+// 1: ON, players can use buttons to activate abilities.
+"Human Ability"				"0"
+
+// The ability is only effective toward human survivors.
+// Note: This setting can be overridden for specific players.
+// --
+// 0: OFF
+// 1: ON 
+"Requires Humans"			"0"
+
+// Enable this ability.
+// Note: This setting can be overridden for specific players.
+// --
+// 0: OFF
+// 1: ON
+"Ability Enabled"			"0"
+
+// Show a screen fade effect when the Mutant Tank uses its abilities.
+// Note: The colors will randomly change between the colors set in the "Skin Color" and "Glow Color" settings.
+// Note: This setting can be overridden for specific players.
+// --
+// 0: OFF
+// 1: ON
+"Ability Effect"			"0"
+
+// Display a message whenever the ability activates/deactivates.
+// Note: This setting can be overridden for specific players.
+// --
+// 0: OFF
+// 1: ON
+"Ability Message"			"0"
+
+// The Mutant Tank has this many chances out of 100.0% to trigger the ability.
+// Note: This setting can be overridden for specific players.
+// --
+// Minimum: 0.0 (No chance)
+// Maximum: 100.0 (Highest chance)
+"Xiphos Chance"				"33.3"
+
+// The survivors' max health.
+// Note: Survivors will not gain health if they already have this much health.
+// Note: This setting can be overridden for specific players.
+// --
+// Minimum: 1
+// Maximum: 65535
+"Xiphos Max Health"			"100"
 ```
 
 # Example Format/Usage
@@ -15,7 +76,15 @@ Requires `mt_xiphos.smx` to be installed.
 {
 	"Tank #1"
 	{
-		//
+		"Xiphos Ability"
+		{
+			"Human Ability"				"1"
+			"Ability Enabled"			"1"
+			"Ability Effect"			"1"
+			"Ability Message"			"1"
+			"Xiphos Chance"				"100.0"
+			"Xiphos Max Health"			"150"
+		}
 	}
 }
 ```
