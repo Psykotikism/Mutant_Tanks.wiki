@@ -25,6 +25,13 @@ Requires `mt_hit.smx` to be installed.
 // 1: ON, players can use buttons to activate abilities.
 "Human Ability"				"0"
 
+// The ability is only effective toward human survivors.
+// Note: This setting can be overridden for specific players.
+// --
+// 0: OFF
+// 1: ON 
+"Requires Humans"			"1"
+
 // Enable this ability.
 // Note: This setting can be overridden for specific players.
 // --
