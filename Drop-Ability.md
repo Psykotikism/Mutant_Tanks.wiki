@@ -20,6 +20,13 @@ Requires `mt_drop.smx` to be installed.
 // 2: ON, abilities will activate automatically.
 "Human Ability"				"0"
 
+// The ability is only effective toward human survivors.
+// Note: This setting can be overridden for specific players.
+// --
+// 0: OFF
+// 1: ON 
+"Requires Humans"			"0"
+
 // Enable this ability.
 // Note: This setting can be overridden for specific players.
 // --
