@@ -104,8 +104,6 @@ I hope you enjoy my hard work!
 - [Yell](https://github.com/Psykotikism/Mutant_Tanks/wiki/Yell-Ability)
 - [Zombie](https://github.com/Psykotikism/Mutant_Tanks/wiki/Zombie-Ability)
 
-Under construction...
-
 ## Tutorials (Developers)
 Under construction...
 
