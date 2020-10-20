@@ -6,65 +6,79 @@ Requires `mt_hit.smx` to be installed.
 
 # Settings
 ```
-// Admins with one or more of these access flags have access to this ability.
-// --
-// Empty: No access flags are immune.
-// Not empty: These access flags are immune.
-"Access Flags"				""
+"Mutant Tanks"
+{
+	"Tank #1"
+	{
+		// The Mutant Tank only takes damage in certain parts of its body.
+		// Requires "mt_hit.smx" to be installed.
+		"Hit Ability"
+		{
+			// Admins with one or more of these access flags have access to this ability.
+			// --
+			// Empty: No access flags are immune.
+			// Not empty: These access flags are immune.
+			"Access Flags"				""
 
-// Admins with one or more of these immunity flags are immune to this ability's effects.
-// Note: If the Mutant Tank has one or more of these immunity flags or has the same immunity flags as the survivor victim, the immunity is cancelled.
-// --
-// Empty: No immunity flags are immune.
-// Not empty: These immunity flags are immune.
-"Immunity Flags"			""
+			// Admins with one or more of these immunity flags are immune to this ability's effects.
+			// Note: If the Mutant Tank has one or more of these immunity flags or has the same immunity flags as the survivor victim, the immunity is cancelled.
+			// --
+			// Empty: No immunity flags are immune.
+			// Not empty: These immunity flags are immune.
+			"Immunity Flags"			""
 
-// Allow human-controlled Mutant Tanks to use this ability.
-// --
-// 0: OFF
-// 1: ON, players can use buttons to activate abilities.
-"Human Ability"				"0"
+			// Allow human-controlled Mutant Tanks to use this ability.
+			// --
+			// 0: OFF
+			// 1: ON, players can use buttons to activate abilities.
+			"Human Ability"				"0"
 
-// The ability is only effective toward human survivors.
-// Note: This setting can be overridden for specific players.
-// --
-// 0: OFF
-// 1: ON 
-"Requires Humans"			"1"
+			// The ability is only effective toward human survivors.
+			// Note: This setting can be overridden for specific players.
+			// --
+			// Minimum: 0
+			// Maximum: 32
+			// --
+			// 0: OFF
+			// 1-32: ON, the number of human survivors required to be present for this ability to be effective.
+			"Requires Humans"			"1"
 
-// Enable this ability.
-// Note: This setting can be overridden for specific players.
-// --
-// 0: OFF
-// 1: ON
-"Ability Enabled"			"0"
+			// Enable this ability.
+			// Note: This setting can be overridden for specific players.
+			// --
+			// 0: OFF
+			// 1: ON
+			"Ability Enabled"			"0"
 
-// The damage received by the Mutant Tank is multiplied by this value.
-// Note: Damage = Damage x Hit damage multiplier
-// Example: Damage = 30.0 x 1.5 (45.0)
-// Note: Use the value "1.0" to disable this setting. (Damage x 1.0 = Damage)
-// Note: This setting can be overridden for specific players.
-// --
-// Minimum: 1.0
-// Maximum: 999999.0
-"Hit Damage Multiplier"			"1.5"
+			// The damage received by the Mutant Tank is multiplied by this value.
+			// Note: Damage = Damage x Hit damage multiplier
+			// Example: Damage = 30.0 x 1.5 (45.0)
+			// Note: Use the value "1.0" to disable this setting. (Damage x 1.0 = Damage)
+			// Note: This setting can be overridden for specific players.
+			// --
+			// Minimum: 1.0
+			// Maximum: 999999.0
+			"Hit Damage Multiplier"			"1.5"
 
-// The only part of the Mutant Tank that can be damaged.
-// Note: This setting can be overridden for specific players.
-// --
-// Add up numbers together for different results.
-// --
-// Minimum: 1
-// Maximum: 127
-// --
-// 1: Headshots only.
-// 2: Chest shots only.
-// 4: Stomach shots only.
-// 8: Left arm shots only.
-// 16: Right arm shots only.
-// 32: Left leg shots only.
-// 64: Right leg shots only.
-"Hit Group"				"1"
+			// The only part of the Mutant Tank that can be damaged.
+			// Note: This setting can be overridden for specific players.
+			// --
+			// Add up numbers together for different results.
+			// --
+			// Minimum: 1
+			// Maximum: 127
+			// --
+			// 1: Headshots only.
+			// 2: Chest shots only.
+			// 4: Stomach shots only.
+			// 8: Left arm shots only.
+			// 16: Right arm shots only.
+			// 32: Left leg shots only.
+			// 64: Right leg shots only.
+			"Hit Group"				"1"
+		}
+	}
+}
 ```
 
 # Example Format/Usage
