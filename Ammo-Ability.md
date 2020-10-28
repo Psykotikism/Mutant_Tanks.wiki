@@ -175,6 +175,8 @@ Requires `mt_ammo.smx` to be installed.
 ```
 
 # Tips/Strategies
+## General
+Make sure theres a nearby ammo pile or gun your team can run back to incase the Mutant takes your ammo. Take turns running back and forth so the tank doesn’t follow your team back to your only source of ammo.
 ## Solo
 Under construction...
 
