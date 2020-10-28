@@ -191,4 +191,6 @@ If there’s any, use explosives, except pipebombs, to stun the Mutant heading f
 ## Ability Combo(s) Warning
 Fast. Aimless will be at its full effect with Fast since it’ll let the mutant close in on any survivor and it’ll be close to impossible to help them out once cornered and incapped. They wont be able to defend anyone helping them up either.
 
-Warp. This will let the mutant close in on survivors randomly and instantly, resulting in Aimless being spread around quickly. Highly dangerous if there are other infected around.
+Warp. This will let the mutant appear on survivors randomly and instantly, resulting in Aimless being spread around quickly. Highly dangerous if there are other infected around.
+
+Gravity. The slow pull of the ability is enough to let the Mutant catch up fast to survivors running in the other direction. The push will force survivors into corners and allow the Mutant to use Aimless this way.
