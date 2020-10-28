@@ -174,8 +174,21 @@ Requires `mt_aimless.smx` to be installed.
 ```
 
 # Tips/Strategies
+## General
+It’s best to keep your distance from a Mutant with this ability. It’s harmless until it affects you or a teammate, then that’s one less person shooting and dealing damage which will make the fight a lot longer than it should be.
+
+Molotovs are your best option against this ability. You and your teammates can run and stay at a safe distance while the Mutant burns away.
 ## Solo
-Under construction...
+Bots are immune to this ability. Use them as cannon fodder to kill the Mutant as fast as possible before it goes after you.
 
 ## Multiplayer
-Under construction...
+Cover any teammate affected by this ability, as they wont be able to defend themselves from anything that comes after them.
+
+Shift the Mutant’s attention between the group whenever one or more is affected by the ability. Take turns fighting it and covering each other.
+
+If there’s any, use explosives, except pipebombs, to stun the Mutant heading for a survivor. With good timing, you can make it stumble away from whoever its chasing. It might chip away some health from your teammate but its a lot better than them not being able to aim and defend themselves.
+
+## Ability Combo(s) Warning
+Fast. Aimless will be at its full effect with Fast since it’ll let the mutant close in on any survivor and it’ll be close to impossible to help them out once cornered and incapped. They wont be able to defend anyone helping them up either.
+
+Warp. This will let the mutant close in on survivors randomly and instantly, resulting in Aimless being spread around quickly. Highly dangerous if there are other infected around.
