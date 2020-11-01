@@ -66,6 +66,7 @@ I hope you enjoy my hard work!
 - [Lag](https://github.com/Psykotikism/Mutant_Tanks/wiki/Lag-Ability)
 - [Laser](https://github.com/Psykotikism/Mutant_Tanks/wiki/Laser-Ability)
 - [Leech](https://github.com/Psykotikism/Mutant_Tanks/wiki/Leech-Ability)
+- [Lightning](https://github.com/Psykotikism/Mutant_Tanks/wiki/Lightning-Ability)
 - [Medic](https://github.com/Psykotikism/Mutant_Tanks/wiki/Medic-Ability)
 - [Meteor](https://github.com/Psykotikism/Mutant_Tanks/wiki/Meteor-Ability)
 - [Minion](https://github.com/Psykotikism/Mutant_Tanks/wiki/Minion-Ability)
