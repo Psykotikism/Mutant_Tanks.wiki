@@ -144,7 +144,7 @@ Requires `mt_ammo.smx` to be installed.
 ```
 "Mutant Tanks"
 {
-	"Tank #1"
+	"Tank #4"
 	{
 		"Ammo Ability"
 		{
