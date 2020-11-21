@@ -168,8 +168,23 @@ Requires `mt_ammo.smx` to be installed.
 # Tips/Strategies
 ## General
 Make sure there's a nearby ammo pile or gun your team can run back to incase the Mutant takes your ammo. Take turns running back and forth so the tank doesn’t follow your team back to your only source of ammo.
+
+Use any guns you can find if the ammo for your primary gets taken. Pistols and Melee can only get you so far without taking too much lethal damage.
 ## Solo
-Under construction...
+Let the bots take the damage for you and keep at a safe distance so the Mutant doesn't take your ammo away regardless of how far away you are.
+
+IF not immune to fire, Burn it with a gas can or molotovs and beeline it for a safe distance as he burns to death.
 
 ## Multiplayer
-Under construction...
+Let your teammates know of ammo piles or stashes of guns that are nearby. It'll make a big difference in the long run against a Mutant with this ability.
+
+Grab the tank's attention if someone that got their ammo taken away is being chased. It'll give that person a chance to run for ammo or a new gun and bring more firepower to the fight.
+
+Magnums and Fast swinging melees are your best options when fighting if your ammo gets taken and there's no ammo piles or guns nearby. You can still do a decent amount of damage albeit the fight will last a little longer.
+
+## Ability Combination(s) Warning
+Fast. Lets the Mutant close in, take away your ammo, incapacitate you then find a new survivor to do the exact same in seconds.
+
+Enforce. The Mutant can force survivors to hold their empty gun, making them useless and an easy target.
+
+Gravity. Either pulls you in or pushes you into a corner. Easy targets as survivors have major difficulties moving anywhere.
