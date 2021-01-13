@@ -1,5 +1,5 @@
 # Purpose
-The Mutant Tank creates acid puddles.
+The Mutant Tank creates acid puddles. (Replaced by the Puke ability in Left 4 Dead 1.)
 
 # Requirements
 Requires `mt_acid.smx` to be installed.
@@ -7,17 +7,28 @@ Requires `mt_acid.smx` to be installed.
 # Settings
 ```
 // Admins with one or more of these access flags have access to this ability.
+// Note: This setting can be overridden for specific players.
 // --
-// Empty: No access flags are immune.
-// Not empty: These access flags are immune.
+// Empty: No access flags have access.
+// Not empty: These access flags have access.
 "Access Flags"				""
 
 // Admins with one or more of these immunity flags are immune to this ability's effects.
 // Note: If the Mutant Tank has one or more of these immunity flags or has the same immunity flags as the survivor victim, the immunity is cancelled.
+// Note: This setting can be overridden for specific players.
 // --
 // Empty: No immunity flags are immune.
 // Not empty: These immunity flags are immune.
 "Immunity Flags"			""
+
+// Use this ability in conjunction with other abilities.
+// Note: Only use this when "Spawn Type" is set to "4" for the Mutant Tank.
+// Note: This setting does not affect human-controlled Mutant Tanks unless the "Human Ability" setting is set to "2".
+// Note: This setting can be overridden for specific players.
+// --
+// 0/"disabled"/"false"/"off"/"no": OFF
+// 1/"enabled"/"true"/"on"/"yes": ON
+"Combo Ability"				"0"
 
 // Allow human-controlled Mutant Tanks to use this ability.
 // Note: This setting can be overridden for specific players.
@@ -32,6 +43,10 @@ Requires `mt_acid.smx` to be installed.
 // --
 // Minimum: 0
 // Maximum: 999999
+// --
+// Keywords:
+// "none"/"off" - 0 ammo
+// "infinite" - 999999 ammo
 "Human Ammo"				"5"
 
 // Human-controlled Mutant Tanks must wait this long before using their abilities again.
@@ -39,14 +54,24 @@ Requires `mt_acid.smx` to be installed.
 // --
 // Minimum: 0
 // Maximum: 999999
+// --
+// Keywords:
+// "never"/"disabled"/"false"/"off"/"no" - 0 seconds
+// "second" - 1 second
+// "minute" - 1 minute
+// "forever" - 999999 seconds
 "Human Cooldown"			"30"
 
 // The ability can only activate in open areas.
 // Note: Do not change this setting if you are unsure of how it works.
 // Note: This setting can be overridden for specific players.
 // --
-// 0: OFF
-// 1: ON
+// Minimum: 0.0 (OFF)
+// Maximum: 999999.0 (Farthest)
+// --
+// Keywords:
+// "disabled"/"false"/"off"/"no" - 0.0 range
+// "farthest" - 999999.0 range
 "Open Areas Only"			"0"
 
 // The ability is only effective toward human survivors.
@@ -63,8 +88,8 @@ Requires `mt_acid.smx` to be installed.
 // Note: This setting does not affect the "Acid Hit" setting.
 // Note: This setting can be overridden for specific players.
 // --
-// 0: OFF
-// 1: ON
+// 0/"disabled"/"false"/"off"/"no": OFF
+// 1/"enabled"/"true"/"on"/"yes": ON
 "Ability Enabled"			"0"
 
 // Show a screen fade effect when the Mutant Tank uses its abilities.
@@ -80,9 +105,19 @@ Requires `mt_acid.smx` to be installed.
 // 1: Show effect when the Mutant Tank uses its claw/rock attack.
 // 2: Show effect when the Mutant Tank is hit by a melee weapon.
 // 4: Show effect when the Mutant Tank uses its range ability.
+// --
+// Keywords:
+// "none"/"off" - 0
+// "attack" - 1
+// "hurt" - 2
+// "attack,hurt" - 3
+// "range" - 4
+// "attack,range" - 5
+// "hurt,range" - 6
+// "attack,hurt,range" - 7
 "Ability Effect"			"0"
 
-// Display a message whenever the ability activates/deactivates.
+// Display a message whenever the abilities activate/deactivate.
 // Note: This setting can be overridden for specific players.
 // --
 // Add up numbers together for different results.
@@ -94,43 +129,74 @@ Requires `mt_acid.smx` to be installed.
 // 1: Display message only when "Acid Hit" is enabled.
 // 2: Display message only when "Ability Enabled" is enabled.
 // 4: Display message only when "Acid Rock Break" is enabled.
+// --
+// Keywords:
+// "none"/"off" - 0
+// "hit" - 1
+// "ability" - 2
+// "hit,ability" - 3
+// "rock" - 4
+// "hit,rock" - 5
+// "ability,rock" - 6
+// "hit,ability,rock"/"all" - 7
 "Ability Message"			"0"
 
 // The Mutant Tank has this many chances out of 100.0% to trigger the ability.
+// Note: This is ignored when the "Combo Ability" setting is set to "1".
 // Note: This setting can be overridden for specific players.
 // --
 // Minimum: 0.0 (No chance)
 // Maximum: 100.0 (Highest chance)
+// --
+// Keywords:
+// "never" - 0% chance
+// "sometimes"/"unlikely"/"seldom" - 33.3% chance
+// "maybe" - 50% chance
+// "often"/"likely"/"frequently" - 66.6% chance
+// "always" - 100% chance
 "Acid Chance"				"33.3"
 
 // Enable the Mutant Tank's upon-death range ability.
-// Note: This setting does not need "Ability Enabled" set to "1".
+// Note: This setting does not need the "Ability Enabled" setting to be set to "1".
 // Note: This setting can be overridden for specific players.
 // --
-// 0: OFF
-// 1: ON
+// 0/"disabled"/"false"/"off"/"no": OFF
+// 1/"enabled"/"true"/"on"/"yes": ON
 "Acid Death"				"1"
 
 // The Mutant Tank has this many chances out of 100.0% to trigger the upon-death ability.
+// Note: This is ignored when the "Combo Ability" setting is set to "1".
 // Note: This setting can be overridden for specific players.
 // --
 // Minimum: 0.0 (No chance)
 // Maximum: 100.0 (Highest chance)
+// --
+// Keywords:
+// "never" - 0% chance
+// "sometimes"/"unlikely"/"seldom" - 33.3% chance
+// "maybe" - 50% chance
+// "often"/"likely"/"frequently" - 66.6% chance
+// "always" - 100% chance
 "Acid Death Chance"			"33.3"
 
 // The distance between a survivor and the Mutant Tank needed to trigger the upon-death ability.
+// Note: This is ignored when the "Combo Ability" setting is set to "1".
 // Note: This setting can be overridden for specific players.
 // --
 // Minimum: 1.0 (Closest)
 // Maximum: 999999.0 (Farthest)
+// --
+// Keywords:
+// "closest" - 1.0 range
+// "farthest" - 999999.0 range
 "Acid Death Range"			"200.0"
 
 // Enable the Mutant Tank's claw/rock attack.
-// Note: This setting does not need "Ability Enabled" set to "1".
+// Note: This setting does not need the "Ability Enabled" setting to be set to "1".
 // Note: This setting can be overridden for specific players.
 // --
-// 0: OFF
-// 1: ON
+// 0/"disabled"/"false"/"off"/"no": OFF
+// 1/"enabled"/"true"/"on"/"yes": ON
 "Acid Hit"				"0"
 
 // The mode of the Mutant Tank's claw/rock attack.
@@ -139,20 +205,38 @@ Requires `mt_acid.smx` to be installed.
 // 0: Both
 // 1: Ability activates when the Mutant Tank hits a survivor.
 // 2: Ability activates when the Mutant Tank is hit by a survivor.
+// --
+// Keywords:
+// "both"/"all" - 0
+// "tank"/"attack" - 1
+// "survivor"/"hurt" - 2
 "Acid Hit Mode"				"0"
 
 // The distance between a survivor and the Mutant Tank needed to trigger the ability.
+// Note: This is ignored when the "Combo Ability" setting is set to "1".
 // Note: This setting can be overridden for specific players.
 // --
 // Minimum: 1.0 (Closest)
 // Maximum: 999999.0 (Farthest)
+// --
+// Keywords:
+// "closest" - 1.0 range
+// "farthest" - 999999.0 range
 "Acid Range"				"150.0"
 
 // The Mutant Tank has this many chances out of 100.0% to trigger the range ability.
+// Note: This is ignored when the "Combo Ability" setting is set to "1".
 // Note: This setting can be overridden for specific players.
 // --
 // Minimum: 0.0 (No chance)
 // Maximum: 100.0 (Highest chance)
+// --
+// Keywords:
+// "never" - 0% chance
+// "sometimes"/"unlikely"/"seldom" - 33.3% chance
+// "maybe" - 50% chance
+// "often"/"likely"/"frequently" - 66.6% chance
+// "always" - 100% chance
 "Acid Range Chance"			"15.0"
 
 // The Mutant Tank's rock creates an acid puddle when it breaks.
@@ -160,15 +244,23 @@ Requires `mt_acid.smx` to be installed.
 // Note: This does not need "Ability Enabled" or "Acid Hit" set to "1".
 // Note: This setting can be overridden for specific players.
 // --
-// 0: OFF
-// 1: ON
+// 0/"disabled"/"false"/"off"/"no": OFF
+// 1/"enabled"/"true"/"on"/"yes": ON
 "Acid Rock Break"			"0"
 
 // The Mutant Tank's rock as this many chances out of 100.0% to trigger the rock break ability.
+// Note: This is ignored when the "Combo Ability" setting is set to "1".
 // Note: This setting can be overridden for specific players.
 // --
 // Minimum: 0.0 (No chance)
 // Maximum: 100.0 (Highest chance)
+// --
+// Keywords:
+// "never" - 0% chance
+// "sometimes"/"unlikely"/"seldom" - 33.3% chance
+// "maybe" - 50% chance
+// "often"/"likely"/"frequently" - 66.6% chance
+// "always" - 100% chance
 "Acid Rock Chance"			"33.3"
 ```
 
