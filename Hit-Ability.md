@@ -7,13 +7,15 @@ Requires `mt_hit.smx` to be installed.
 # Settings
 ```
 // Admins with one or more of these access flags have access to this ability.
+// Note: This setting can be overridden for specific players.
 // --
-// Empty: No access flags are immune.
-// Not empty: These access flags are immune.
+// Empty: No access flags have access.
+// Not empty: These access flags have access.
 "Access Flags"				""
 
 // Admins with one or more of these immunity flags are immune to this ability's effects.
 // Note: If the Mutant Tank has one or more of these immunity flags or has the same immunity flags as the survivor victim, the immunity is cancelled.
+// Note: This setting can be overridden for specific players.
 // --
 // Empty: No immunity flags are immune.
 // Not empty: These immunity flags are immune.
@@ -30,8 +32,12 @@ Requires `mt_hit.smx` to be installed.
 // Note: Do not change this setting if you are unsure of how it works.
 // Note: This setting can be overridden for specific players.
 // --
-// 0: OFF
-// 1: ON
+// Minimum: 0.0 (OFF)
+// Maximum: 999999.0 (Farthest)
+// --
+// Keywords:
+// "disabled"/"false"/"off"/"no" - 0.0 range
+// "farthest" - 999999.0 range
 "Open Areas Only"			"0"
 
 // The ability is only effective toward human survivors.
@@ -47,8 +53,8 @@ Requires `mt_hit.smx` to be installed.
 // Enable this ability.
 // Note: This setting can be overridden for specific players.
 // --
-// 0: OFF
-// 1: ON
+// 0/"disabled"/"false"/"off"/"no": OFF
+// 1/"enabled"/"true"/"on"/"yes": ON
 "Ability Enabled"			"0"
 
 // The damage received by the Mutant Tank is multiplied by this value.
