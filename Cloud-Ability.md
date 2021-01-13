@@ -7,17 +7,28 @@ Requires `mt_cloud.smx` to be installed.
 # Settings
 ```
 // Admins with one or more of these access flags have access to this ability.
+// Note: This setting can be overridden for specific players.
 // --
-// Empty: No access flags are immune.
-// Not empty: These access flags are immune.
+// Empty: No access flags have access.
+// Not empty: These access flags have access.
 "Access Flags"				""
 
 // Admins with one or more of these immunity flags are immune to this ability's effects.
 // Note: If the Mutant Tank has one or more of these immunity flags or has the same immunity flags as the survivor victim, the immunity is cancelled.
+// Note: This setting can be overridden for specific players.
 // --
 // Empty: No immunity flags are immune.
 // Not empty: These immunity flags are immune.
 "Immunity Flags"			""
+
+// Use this ability in conjunction with other abilities.
+// Note: Only use this when "Spawn Type" is set to "4" for the Mutant Tank.
+// Note: This setting does not affect human-controlled Mutant Tanks unless the "Human Ability" setting is set to "2".
+// Note: This setting can be overridden for specific players.
+// --
+// 0/"disabled"/"false"/"off"/"no": OFF
+// 1/"enabled"/"true"/"on"/"yes": ON
+"Combo Ability"				"0"
 
 // Allow human-controlled Mutant Tanks to use this ability.
 // Note: This setting can be overridden for specific players.
@@ -32,6 +43,10 @@ Requires `mt_cloud.smx` to be installed.
 // --
 // Minimum: 0
 // Maximum: 999999
+// --
+// Keywords:
+// "none"/"off" - 0 ammo
+// "infinite" - 999999 ammo
 "Human Ammo"				"5"
 
 // Human-controlled Mutant Tanks must wait this long before using their abilities again.
@@ -39,6 +54,12 @@ Requires `mt_cloud.smx` to be installed.
 // --
 // Minimum: 0
 // Maximum: 999999
+// --
+// Keywords:
+// "never"/"disabled"/"false"/"off"/"no" - 0 seconds
+// "second" - 1 second
+// "minute" - 1 minute
+// "forever" - 999999 seconds
 "Human Cooldown"			"30"
 
 // The Mutant Tank's ability effects last this long.
@@ -47,6 +68,11 @@ Requires `mt_cloud.smx` to be installed.
 // --
 // Minimum: 1
 // Maximum: 999999
+// --
+// Keywords:
+// "second" - 1 second
+// "minute" - 1 minute
+// "forever" - 999999 seconds
 "Human Duration"			"5"
 
 // The mode of how human-controlled Mutant Tanks activate their abilities.
@@ -60,8 +86,12 @@ Requires `mt_cloud.smx` to be installed.
 // Note: Do not change this setting if you are unsure of how it works.
 // Note: This setting can be overridden for specific players.
 // --
-// 0: OFF
-// 1: ON
+// Minimum: 0.0 (OFF)
+// Maximum: 999999.0 (Farthest)
+// --
+// Keywords:
+// "disabled"/"false"/"off"/"no" - 0.0 range
+// "farthest" - 999999.0 range
 "Open Areas Only"			"0"
 
 // The ability is only effective toward human survivors.
@@ -77,29 +107,42 @@ Requires `mt_cloud.smx` to be installed.
 // Enable this ability.
 // Note: This setting can be overridden for specific players.
 // --
-// 0: OFF
-// 1: ON
+// 0/"disabled"/"false"/"off"/"no": OFF
+// 1/"enabled"/"true"/"on"/"yes": ON
 "Ability Enabled"			"0"
 
 // Display a message whenever the ability activates/deactivates.
 // Note: This setting can be overridden for specific players.
 // --
-// 0: OFF
-// 1: ON
+// 0/"disabled"/"false"/"off"/"no": OFF
+// 1/"enabled"/"true"/"on"/"yes": ON
 "Ability Message"			"0"
 
 // The Mutant Tank has this many chances out of 100.0% to trigger the ability.
+// Note: This is ignored when the "Combo Ability" setting is set to "1".
 // Note: This setting can be overridden for specific players.
 // --
 // Minimum: 0.0 (No chance)
 // Maximum: 100.0 (Highest chance)
+// --
+// Keywords:
+// "never" - 0% chance
+// "sometimes"/"unlikely"/"seldom" - 33.3% chance
+// "maybe" - 50% chance
+// "often"/"likely"/"frequently" - 66.6% chance
+// "always" - 100% chance
 "Cloud Chance"				"33.3"
 
 // The Mutant Tank's clouds do this much damage.
+// Note: This is ignored when the "Combo Ability" setting is set to "1".
 // Note: This setting can be overridden for specific players.
 // --
 // Minimum: 1.0
 // Maximum: 999999.0
+// --
+// Keywords:
+// "weakest" - 1.0 damage
+// "strongest" - 999999.0 damage
 "Cloud Damage"				"5.0"
 ```
 
