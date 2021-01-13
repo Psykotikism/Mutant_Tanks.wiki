@@ -2,8 +2,7 @@
 The Mutant Tank buries survivors.
 
 # Requirements
-- Requires `mt_bury.smx` to be installed.
-- Requires Left 4 DHooks to be installed.
+Requires `mt_bury.smx` to be installed.
 
 # Settings
 ```
