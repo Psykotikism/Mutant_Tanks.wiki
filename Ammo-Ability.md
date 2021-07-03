@@ -2,7 +2,7 @@
 The Mutant Tank takes away survivors' ammunition.
 
 # Requirements
-Requires `mt_ammo.smx` to be installed.
+Requires `mt_abilities.smx` to be compiled with `mt_ammo.sp` to work.
 
 # Settings
 ```
@@ -215,12 +215,12 @@ Requires `mt_ammo.smx` to be installed.
 	{
 		"Ammo Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"120"
 			"Ability Enabled"			"1"
 			"Ability Effect"			"7"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Ammo Chance"				"33.3"
 			"Ammo Count"				"0"
 			"Ammo Hit"				"1"
