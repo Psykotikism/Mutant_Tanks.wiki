@@ -2,7 +2,7 @@
 The Mutant Tank creates explosions.
 
 # Requirements
-Requires `mt_bomb.smx` to be installed.
+Requires `mt_abilities.smx` to be compiled with `mt_bomb.sp` to work.
 
 # Settings
 ```
@@ -236,12 +236,12 @@ Requires `mt_bomb.smx` to be installed.
 	{
 		"Bomb Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"120"
 			"Ability Enabled"			"1"
 			"Ability Effect"			"7"
-			"Ability Message"			"0"
+			"Ability Message"			"5"
 			"Bomb Chance"				"33.3"
 			"Bomb Death"				"1"
 			"Bomb Death Chance"			"33.3"
