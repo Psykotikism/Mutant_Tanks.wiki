@@ -2,7 +2,7 @@
 The Mutant Tank forces survivors to only use a certain weapon slot.
 
 # Requirements
-Requires `mt_enforce.smx` to be installed.
+Requires `mt_abilities.smx` to be compiled with `mt_enforce.sp` to work.
 
 # Settings
 ```
@@ -238,12 +238,12 @@ Requires `mt_enforce.smx` to be installed.
 	{
 		"Enforce Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"120"
 			"Ability Enabled"			"1"
 			"Ability Effect"			"7"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Enforce Chance"			"33.3"
 			"Enforce Duration"			"5.0"
 			"Enforce Hit"				"1"
