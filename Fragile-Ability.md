@@ -2,7 +2,7 @@
 The Mutant Tank takes more damage.
 
 # Requirements
-Requires `mt_fragile.smx` to be installed.
+Requires `mt_abilities.smx` to be compiled with `mt_fragile.sp` to work.
 
 # Settings
 ```
@@ -171,6 +171,16 @@ Requires `mt_fragile.smx` to be installed.
 // Maximum: 999999.0
 "Fragile Fire Multiplier"		"3.0"
 
+// The hittable damage received by the Mutant Tank is multiplied by this value.
+// Note: Damage = Hittable damage x Fragile hittable multiplier
+// Example: Damage = 100.0 x 1.5 (150.0)
+// Note: Use the value "1.0" to disable this setting. (Hittable damage x 1.0 = Hittable damage)
+// Note: This setting can be overridden for specific players.
+// --
+// Minimum: 1.0
+// Maximum: 999999.0
+"Fragile Hittable Multiplier"		"1.5"
+
 // The melee damage received by the Mutant Tank is multiplied by this value.
 // Note: Damage = Melee damage x Fragile melee multiplier
 // Example: Damage = 100.0 x 1.5 (150.0)
@@ -208,17 +218,18 @@ Requires `mt_fragile.smx` to be installed.
 	{
 		"Fragile Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"120"
 			"Ability Enabled"			"1"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Fragile Bullet Multiplier"		"5.0"
 			"Fragile Chance"			"15.0"
 			"Fragile Damage Boost"			"5.0"
 			"Fragile Duration"			"5"
 			"Fragile Explosive Multiplier"		"5.0"
 			"Fragile Fire Multiplier"		"3.0"
+			"Fragile Hittable Multiplier"		"1.5"
 			"Fragile Melee Multiplier"		"1.5"
 			"Fragile Mode"				"0"
 			"Fragile Speed Boost"			"1.0"
