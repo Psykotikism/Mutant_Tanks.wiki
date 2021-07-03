@@ -2,7 +2,7 @@
 The Mutant Tank creates car showers.
 
 # Requirements
-Requires `mt_car.smx` to be installed.
+Requires `mt_abilities.smx` to be compiled with `mt_car.sp` to work.
 
 # Settings
 ```
@@ -161,6 +161,15 @@ Requires `mt_car.smx` to be installed.
 // 4: Car that looks like a Sixth Generation Chevrolet Impala.
 "Car Options"				"0"
 
+// Set the Mutant Tank as the owner of its cars.
+// Note: This setting is only used for compatibility with Marttt's "Replace Cars Into Car Alarms" plugin. Disable this setting if you do not use that plugin.
+// Link: https://forums.alliedmods.net/showthread.php?t=329806
+// Note: This setting can be overridden for specific players.
+// --
+// 0/"disabled"/"false"/"off"/"no": OFF
+// 1/"enabled"/"true"/"on"/"yes": ON
+"Car Owner"				"1"
+
 // The radius of the Mutant Tank's car shower.
 // Note: This is ignored when the "Combo Ability" setting is set to "1".
 // Note: This setting can be overridden for specific players.
@@ -183,16 +192,17 @@ Requires `mt_car.smx` to be installed.
 	{
 		"Car Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"1"
 			"Human Cooldown"			"0"
 			"Ability Enabled"			"1"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Car Chance"				"15.0"
 			"Car Duration"				"5"
 			"Car Interval"				"0.6"
 			"Car Lifetime"				"30.0"
 			"Car Options"				"0"
+			"Car Owner"				"1"
 			"Car Radius"				"-180.0,180.0"
 		}
 	}
