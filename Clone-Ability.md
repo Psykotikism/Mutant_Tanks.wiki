@@ -2,7 +2,7 @@
 The Mutant Tank creates clones of itself.
 
 # Requirements
-Requires `mt_clone.smx` to be installed.
+Requires `mt_abilities.smx` to be compiled with `mt_clone.sp` to work.
 
 # Settings
 ```
@@ -116,7 +116,7 @@ Requires `mt_clone.smx` to be installed.
 // Note: This setting can be overridden for specific players.
 // --
 // Minimum: 1
-// Maximum: 65535
+// Maximum: 1000000
 "Clone Health"				"1000"
 
 // Clones created by the Mutant Tank die after this many seconds.
@@ -137,11 +137,11 @@ Requires `mt_clone.smx` to be installed.
 // Note: Clones cannot clone themselves regardless of the value for this setting for obvious safety reasons.
 // Note: This setting can be overridden for specific players.
 // --
-// 0: OFF, the clone cannot use abilities like real Mutant Tanks.
-// 1: ON, the clone can use abilities like real Mutant Tanks.
+// 0/"disabled"/"false"/"off"/"no": OFF, the clone cannot use abilities like real Mutant Tanks.
+// 1/"enabled"/"true"/"on"/"yes": ON, the clone can use abilities like real Mutant Tanks.
 "Clone Mode"				"0"
 
-// Remove all clones created by the Mutant Tank when it dies.
+// Remove all clones created by the Mutant Tank when it dies or changes its Mutant Tank type.
 // Note: This setting can be overridden for specific players.
 // --
 // 0/"disabled"/"false"/"off"/"no": OFF
@@ -170,6 +170,13 @@ Requires `mt_clone.smx` to be installed.
 // 1st number = Minimum value
 // 2nd number = Maximum value
 // --
+// Example: "0-0" (Do not choose from any Mutant Tank types.)
+// Example: "1-25" (Choose a Mutant Tank type between 1 through 25.)
+// Example: "50-0" (Automatically change to "0-0" because "50" is higher than "0".)
+// Example: "1-1000" (Automatically change to "1-500" because "500" is the maximum number of Mutant Tank types allowed.)
+// Example: "0" (Automatically change to "0-500" because the maximum range is not specified.)
+// Example: "1000" (Automatically change to "500-500" because the maximum range is not specified and the minimum range exceeds the "500" limit.)
+// --
 // 0: OFF, use the randomization feature.
 // 1-500: ON, the type of the clone.
 "Clone Type"				"0-0"
@@ -183,13 +190,13 @@ Requires `mt_clone.smx` to be installed.
 	{
 		"Clone Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"120"
 			"Ability Enabled"			"1"
-			"Ability Message"			"0"
-			"Clone Amount"				"1"
-			"Clone Chance"				"100.0"
+			"Ability Message"			"1"
+			"Clone Amount"				"2"
+			"Clone Chance"				"33.3"
 			"Clone Health"				"1000"
 			"Clone Lifetime"			"0.0"
 			"Clone Remove"				"1"
