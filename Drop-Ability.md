@@ -2,7 +2,7 @@
 The Mutant Tank drops weapons upon death.
 
 # Requirements
-Requires `mt_drop.smx` to be installed.
+Requires `mt_abilities.smx` to be compiled with `mt_drop.sp` to work.
 
 # Settings
 ```
@@ -141,9 +141,9 @@ Requires `mt_drop.smx` to be installed.
 	{
 		"Drop Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Ability Enabled"			"1"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Drop Chance"				"33.3"
 			"Drop Clip Chance"			"33.3"
 			"Drop Mode"				"0"
