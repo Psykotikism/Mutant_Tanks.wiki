@@ -2,7 +2,7 @@
 The Mutant Tank flings survivors high into the air. (Replaced by the Puke ability in Left 4 Dead 1.)
 
 # Requirements
-Requires `mt_fling.smx` to be installed.
+Requires `mt_abilities.smx` to be compiled with `mt_fling.sp` to work.
 
 # Settings
 ```
@@ -251,12 +251,12 @@ Requires `mt_fling.smx` to be installed.
 	{
 		"Fling Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"120"
 			"Ability Enabled"			"1"
 			"Ability Effect"			"7"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Fling Chance"				"33.3"
 			"Fling Death"				"1"
 			"Fling Death Chance"			"33.3"
