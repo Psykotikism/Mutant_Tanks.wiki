@@ -2,7 +2,7 @@
 The Mutant Tank blinds survivors.
 
 # Requirements
-Requires `mt_blind.smx` to be installed.
+Requires `mt_abilities.smx` to be compiled with `mt_blind.sp` to work.
 
 # Settings
 ```
@@ -229,12 +229,12 @@ Requires `mt_blind.smx` to be installed.
 	{
 		"Blind Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"120"
 			"Ability Enabled"			"1"
 			"Ability Effect"			"7"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Blind Chance"				"33.3"
 			"Blind Duration"			"5.0"
 			"Blind Hit"				"1"
