@@ -2,7 +2,7 @@
 The Mutant Tank constantly emits clouds of smoke that damage survivors caught in them.
 
 # Requirements
-Requires `mt_cloud.smx` to be installed.
+Requires `mt_abilities.smx` to be compiled with `mt_cloud.sp` to work.
 
 # Settings
 ```
@@ -154,12 +154,12 @@ Requires `mt_cloud.smx` to be installed.
 	{
 		"Cloud Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"120"
 			"Human Duration"			"5"
 			"Ability Enabled"			"1"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Cloud Chance"				"50.0"
 			"Cloud Damage"				"5.0"
 		}
