@@ -2,7 +2,7 @@
 The Mutant Tank makes survivors drunk.
 
 # Requirements
-Requires `mt_drunk.smx` to be installed.
+Requires `mt_abilities.smx` to be compiled with `mt_drunk.sp` to work.
 
 # Settings
 ```
@@ -246,12 +246,12 @@ Requires `mt_drunk.smx` to be installed.
 	{
 		"Drunk Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"120"
 			"Ability Enabled"			"1"
 			"Ability Effect"			"7"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Drunk Chance"				"33.3"
 			"Drunk Duration"			"5"
 			"Drunk Hit"				"1"
