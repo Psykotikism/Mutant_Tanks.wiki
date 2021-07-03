@@ -2,7 +2,7 @@
 The Mutant Tank absorbs most of the damage it receives.
 
 # Requirements
-Requires `mt_absorb.smx` to be installed.
+Requires `mt_abilities.smx` to be compiled with `mt_absorb.sp` to work.
 
 # Settings
 ```
@@ -164,6 +164,16 @@ Requires `mt_absorb.smx` to be installed.
 // Maximum: 999999.0
 "Absorb Fire Divisor"			"200.0"
 
+// The hittable damage received by the Mutant Tank is divided by this value.
+// Note: Damage = Hittable damage/Absorb hittable divisor
+// Example: Damage = 30.0/20.0 (1.5)
+// Note: Use the value "1.0" to disable this setting. (Hittable damage/1.0 = Hittable damage)
+// Note: This setting can be overridden for specific players.
+// --
+// Minimum: 1.0
+// Maximum: 999999.0
+"Absorb Hittable Divisor"		"20.0"
+
 // The melee damage received by the Mutant Tank is divided by this value.
 // Note: Damage = Melee damage/Absorb melee divisor
 // Example: Damage = 300.0/200.0 (1.5)
@@ -183,16 +193,17 @@ Requires `mt_absorb.smx` to be installed.
 	{
 		"Absorb Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"120"
 			"Ability Enabled"			"1"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Absorb Bullet Divisor"			"20.0"
 			"Absorb Chance"				"15.0"
 			"Absorb Duration"			"5"
 			"Absorb Explosive Divisor"		"20.0"
 			"Absorb Fire Divisor"			"200.0"
+			"Absorb Hittable Divisor"		"20.0"
 			"Absorb Melee Divisor"			"200.0"
 		}
 	}
