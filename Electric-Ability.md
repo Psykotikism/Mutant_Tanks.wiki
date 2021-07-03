@@ -2,7 +2,7 @@
 The Mutant Tank electrocutes survivors.
 
 # Requirements
-Requires `mt_electric.smx` to be installed.
+Requires `mt_abilities.smx` to be compiled with `mt_electric.sp` to work.
 
 # Settings
 ```
@@ -247,12 +247,12 @@ Requires `mt_electric.smx` to be installed.
 	{
 		"Electric Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"120"
 			"Ability Enabled"			"1"
 			"Ability Effect"			"7"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Electric Chance"			"33.3"
 			"Electric Damage"			"5.0"
 			"Electric Duration"			"5"
