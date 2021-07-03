@@ -1,5 +1,5 @@
 # Purpose
-The Mutant Tank flings survivors high into the air. (Replaced by the Puke ability in Left 4 Dead 1.)
+The Mutant Tank flings survivors high into the air.
 
 # Requirements
 Requires `mt_abilities.smx` to be compiled with `mt_fling.sp` to work.
