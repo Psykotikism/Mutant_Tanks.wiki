@@ -2,7 +2,7 @@
 The Mutant Tank drugs survivors.
 
 # Requirements
-Requires `mt_drug.smx` to be installed.
+Requires `mt_abilities.smx` to be compiled with `mt_drug.sp` to work.
 
 # Settings
 ```
@@ -235,12 +235,12 @@ Requires `mt_drug.smx` to be installed.
 	{
 		"Drug Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"120"
 			"Ability Enabled"			"1"
 			"Ability Effect"			"7"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Drug Chance"				"33.3"
 			"Drug Duration"				"5"
 			"Drug Hit"				"1"
