@@ -2,7 +2,7 @@
 The Mutant Tank chokes survivors in midair.
 
 # Requirements
-Requires `mt_choke.smx` to be installed.
+Requires `mt_abilities.smx` to be compiled with `mt_choke.sp` to work.
 
 # Settings
 ```
@@ -189,17 +189,6 @@ Requires `mt_choke.smx` to be installed.
 // "forever" - 999999 seconds
 "Choke Duration"			"5"
 
-// The Mutant Tank brings survivors this high up into the air.
-// Note: This setting can be overridden for specific players.
-// --
-// Minimum: 0.1
-// Maximum: 999999.0
-// --
-// Keywords:
-// "shortest" - 0.1 height
-// "tallest" - 999999.0 height
-"Choke Height"				"200.0"
-
 // Enable the Mutant Tank's claw/rock attack.
 // Note: This setting can be overridden for specific players.
 // --
@@ -256,17 +245,16 @@ Requires `mt_choke.smx` to be installed.
 	{
 		"Choke Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"120"
 			"Ability Enabled"			"1"
 			"Ability Effect"			"7"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Choke Chance"				"33.3"
 			"Choke Damage"				"5.0"
 			"Choke Delay"				"1.0"
 			"Choke Duration"			"5"
-			"Choke Height"				"200.0"
 			"Choke Hit"				"1"
 			"Choke Hit Mode"			"0"
 			"Choke Range"				"150.0"
