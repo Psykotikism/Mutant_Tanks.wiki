@@ -2,7 +2,7 @@
 The Mutant Tank cloaks itself and nearby special infected, and disarms survivors.
 
 # Requirements
-Requires `mt_ghost.smx` to be installed.
+Requires `mt_abilities.smx` to be compiled with `mt_ghost.sp` to work.
 
 # Settings
 ```
@@ -320,13 +320,13 @@ Requires `mt_ghost.smx` to be installed.
 	{
 		"Ghost Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"120"
 			"Human Duration"			"5"
 			"Ability Enabled"			"2"
 			"Ability Effect"			"7"
-			"Ability Message"			"0"
+			"Ability Message"			"5"
 			"Ghost Chance"				"33.3"
 			"Ghost Fade Alpha"			"2"
 			"Ghost Fade Delay"			"5"
@@ -339,7 +339,7 @@ Requires `mt_ghost.smx` to be installed.
 			"Ghost Specials"			"1"
 			"Ghost Specials Chance"			"100.0"
 			"Ghost Specials Range"			"500.0"
-			"Ghost Weapon Slots"			"0"
+			"Ghost Weapon Slots"			"28"
 		}
 	}
 }
