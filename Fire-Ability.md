@@ -2,7 +2,7 @@
 The Mutant Tank creates fires.
 
 # Requirements
-Requires `mt_fire.smx` to be installed.
+Requires `mt_abilities.smx` to be compiled with `mt_fire.sp` to work.
 
 # Settings
 ```
@@ -236,12 +236,12 @@ Requires `mt_fire.smx` to be installed.
 	{
 		"Fire Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"120"
 			"Ability Enabled"			"1"
 			"Ability Effect"			"7"
-			"Ability Message"			"0"
+			"Ability Message"			"5"
 			"Fire Chance"				"33.3"
 			"Fire Death"				"1"
 			"Fire Death Chance"			"33.3"
