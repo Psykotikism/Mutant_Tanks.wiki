@@ -2,7 +2,7 @@
 The Mutant Tank can fly.
 
 # Requirements
-Requires `mt_fly.smx` to be installed.
+Requires `mt_abilities.smx` to be compiled with `mt_fly.sp` to work.
 
 # Settings
 ```
@@ -167,11 +167,11 @@ Requires `mt_fly.smx` to be installed.
 	{
 		"Fly Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"120"
 			"Ability Enabled"			"1"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Fly Chance"				"33.3"
 			"Fly Duration"				"30"
 			"Fly Speed"				"500.0"
