@@ -1,8 +1,8 @@
 # Purpose
-The Mutant Tank creates acid puddles. (Replaced by the Puke ability in Left 4 Dead 1.)
+The Mutant Tank creates acid puddles.
 
 # Requirements
-Requires `mt_acid.smx` to be installed.
+Requires `mt_abilities.smx` to be compiled with `mt_acid.sp` to work.
 
 # Settings
 ```
@@ -240,9 +240,9 @@ Requires `mt_acid.smx` to be installed.
 "Acid Range Chance"			"15.0"
 
 // The Mutant Tank's rock creates an acid puddle when it breaks.
-// Note: Only available in Left 4 Dead 2.
 // Note: This does not need "Ability Enabled" or "Acid Hit" set to "1".
 // Note: This setting can be overridden for specific players.
+// Note: Only available in Left 4 Dead 2.
 // --
 // 0/"disabled"/"false"/"off"/"no": OFF
 // 1/"enabled"/"true"/"on"/"yes": ON
@@ -272,12 +272,12 @@ Requires `mt_acid.smx` to be installed.
 	{
 		"Acid Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"120"
 			"Ability Enabled"			"1"
 			"Ability Effect"			"7"
-			"Ability Message"			"0"
+			"Ability Message"			"5"
 			"Acid Chance"				"33.3"
 			"Acid Death"				"1"
 			"Acid Death Chance"			"33.3"
@@ -318,7 +318,7 @@ Requires `mt_acid.smx` to be installed.
 - If a teammate with low health is about to be cornered by a Mutant with this ability, grab its attention ASAP by running up to it and shoving a few times. With luck, You'll only lose a bulk of health from acid and a punch but save your friend in return. **Only do this if you have enough health to run away safely after getting hit.**
 
 ## Ability Combination(s) Warning
-- Bury: The ability instantly incaps you and you'll only have a small amount of bleedout health left, leaving you vulnerable to any acid puddle the tank leaves behind when you resurface and kill you.
+- Bury: The ability instantly incapacitates you and you'll only have a small amount of bleedout health left, leaving you vulnerable to any acid puddle the tank leaves behind when you resurface and kill you.
 
 - Ice: Getting frozen while acid puddles are spreading everywhere is the worst possible scenario you could be in. Getting cornered by a mutant with this combination is a death sentence as the acid keeps coming while you or your teammates are frozen in place.
 
