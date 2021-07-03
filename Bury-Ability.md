@@ -2,7 +2,7 @@
 The Mutant Tank buries survivors.
 
 # Requirements
-Requires `mt_bury.smx` to be installed.
+Requires `mt_abilities.smx` to be compiled with `mt_bury.sp` to work.
 
 # Settings
 ```
@@ -140,7 +140,7 @@ Requires `mt_bury.smx` to be installed.
 // Note: This setting can be overridden for specific players.
 // --
 // Minimum: 0.0 (OFF)
-// Maximum: 65535.0
+// Maximum: 1000000.0
 "Bury Buffer"				"100.0"
 
 // The Mutant Tank has this many chances out of 100.0% to trigger the ability.
@@ -240,12 +240,12 @@ Requires `mt_bury.smx` to be installed.
 	{
 		"Bury Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"120"
 			"Ability Enabled"			"1"
 			"Ability Effect"			"7"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Bury Buffer"				"100.0"
 			"Bury Chance"				"33.3"
 			"Bury Duration"				"5.0"
