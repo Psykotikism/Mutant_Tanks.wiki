@@ -2,7 +2,7 @@
 The Mutant Tank sends survivors into space.
 
 # Requirements
-Requires `mt_rocket.smx` to be installed.
+Requires `mt_abilities2.smx` to be compiled with `mt_rocket.sp` to work.
 
 # Settings
 ```
@@ -138,6 +138,7 @@ Requires `mt_rocket.smx` to be installed.
 
 // Removes the death model of the survivor when killed.
 // Note: This setting can be overridden for specific players.
+// Note: Only available in Left 4 Dead 2.
 // --
 // 0/"disabled"/"false"/"off"/"no": OFF
 // 1/"enabled"/"true"/"on"/"yes": ON
@@ -227,12 +228,12 @@ Requires `mt_rocket.smx` to be installed.
 	{
 		"Rocket Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"1"
 			"Human Cooldown"			"0"
 			"Ability Enabled"			"1"
 			"Ability Effect"			"7"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Rocket Body"				"1"
 			"Rocket Chance"				"15.0"
 			"Rocket Delay"				"1.0"
