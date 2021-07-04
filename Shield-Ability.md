@@ -2,7 +2,7 @@
 The Mutant Tank protects itself with a shield and throws propane tanks or gas cans.
 
 # Requirements
-Requires `mt_shield.smx` to be installed.
+Requires `mt_abilities2.smx` to be compiled with `mt_shield.sp` to work.
 
 # Settings
 ```
@@ -141,7 +141,11 @@ Requires `mt_shield.smx` to be installed.
 // 2nd number = Green
 // 3rd number = Blue
 // 4th number = Alpha
+// --
+// Keywords:
+// "rainbow" - cycle through colors constantly.
 "Shield Color"				"255,255,255,255"
+//"Shield Color"			"all_shields" // Alternative (See "Colors" section)
 
 // The Mutant Tank's shield reactivates after this many seconds passes upon destroying the shield.
 // Note: This setting can be overridden for specific players.
@@ -187,6 +191,7 @@ Requires `mt_shield.smx` to be installed.
 // Note: This setting relies on the glow settings under the "Tank #/Glow" section.
 // Note: The glow outline may not appear most of the time when the "Glow Type" setting is set to "0" because the shield must be fully visible to the player in order for the glow outline to appear. Since a part of the shield is always under the ground, it is only fully visible when the Tank is climbing or is in the air.
 // Note: This setting can be overridden for specific players.
+// Note: Only available in Left 4 Dead 2.
 // --
 // 0/"disabled"/"false"/"off"/"no": OFF
 // 1/"enabled"/"true"/"on"/"yes": ON
@@ -250,13 +255,12 @@ Requires `mt_shield.smx` to be installed.
 	{
 		"Shield Ability"
 		{
-			"Requires Humans"			"0"
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"1"
 			"Human Cooldown"			"0"
 			"Human Duration"			"5"
 			"Ability Enabled"			"1"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Shield Chance"				"33.3"
 			"Shield Color"				"25,125,125,50"
 			"Shield Delay"				"7"
@@ -264,7 +268,6 @@ Requires `mt_shield.smx` to be installed.
 			"Shield Display Health Type"		"2"
 			"Shield Health"				"0.0"
 			"Shield Health Characters"		"],="
-			"Shield Type"				"2"
 		}
 	}
 }
