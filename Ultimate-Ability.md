@@ -2,7 +2,7 @@
 The Mutant Tank activates ultimate mode when low on health to gain temporary godmode and damage boost.
 
 # Requirements
-Requires `mt_ultimate.smx` to be installed.
+Requires `mt_abilities2.smx` to be compiled with `mt_ultimate.sp` to work.
 
 # Settings
 ```
@@ -150,7 +150,7 @@ Requires `mt_ultimate.smx` to be installed.
 // Note: This setting can be overridden for specific players.
 // --
 // Minimum: 1
-// Maximum: 65535
+// Maximum: 1000000
 "Ultimate Health Limit"			"100"
 
 // The Mutant Tank regenerates up to this much percentage of its original health upon activating ultimate mode.
@@ -169,13 +169,13 @@ Requires `mt_ultimate.smx` to be installed.
 	{
 		"Ultimate Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"1"
 			"Human Cooldown"			"120"
 			"Ability Enabled"			"1"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Ultimate Amount"			"1"
-			"Ultimate Chance"			"100.0"
+			"Ultimate Chance"			"33.3"
 			"Ultimate Damage Boost"			"1.2"
 			"Ultimate Damage Required"		"200.0"
 			"Ultimate Duration"			"5"
