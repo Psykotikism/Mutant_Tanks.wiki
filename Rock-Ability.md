@@ -2,7 +2,7 @@
 The Mutant Tank creates rock showers.
 
 # Requirements
-Requires `mt_rock.smx` to be installed.
+Requires `mt_abilities2.smx` to be compiled with `mt_rock.sp` to work.
 
 # Settings
 ```
@@ -176,11 +176,11 @@ Requires `mt_rock.smx` to be installed.
 	{
 		"Rock Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"1"
 			"Human Cooldown"			"0"
 			"Ability Enabled"			"1"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Rock Chance"				"33.3"
 			"Rock Damage"				"5"
 			"Rock Duration"				"5"
