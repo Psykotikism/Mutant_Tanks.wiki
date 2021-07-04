@@ -2,7 +2,7 @@
 The Mutant Tank pukes on survivors.
 
 # Requirements
-Requires `mt_puke.smx` to be installed.
+Requires `mt_abilities2.smx` to be compiled with `mt_puke.sp` to work.
 
 # Settings
 ```
@@ -243,12 +243,12 @@ Requires `mt_puke.smx` to be installed.
 	{
 		"Puke Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"120"
 			"Ability Enabled"			"1"
 			"Ability Effect"			"7"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Puke Chance"				"33.3"
 			"Puke Death"				"1"
 			"Puke Death Chance"			"33.3"
