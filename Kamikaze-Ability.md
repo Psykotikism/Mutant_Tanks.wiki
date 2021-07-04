@@ -2,7 +2,7 @@
 The Mutant Tank kills itself along with a survivor victim.
 
 # Requirements
-Requires `mt_kamikaze.smx` to be installed.
+Requires `mt_abilities.smx` to be compiled with `mt_kamikaze.sp` to work.
 
 # Settings
 ```
@@ -114,6 +114,7 @@ Requires `mt_kamikaze.smx` to be installed.
 
 // Removes the death model of the survivor when killed.
 // Note: This setting can be overridden for specific players.
+// Note: Only available in Left 4 Dead 2.
 // --
 // 0/"disabled"/"false"/"off"/"no": OFF
 // 1/"enabled"/"true"/"on"/"yes": ON
@@ -191,10 +192,10 @@ Requires `mt_kamikaze.smx` to be installed.
 	{
 		"Kamikaze Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Ability Enabled"			"1"
 			"Ability Effect"			"7"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Kamikaze Body"				"1"
 			"Kamikaze Chance"			"33.3"
 			"Kamikaze Hit"				"1"
