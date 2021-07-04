@@ -2,7 +2,7 @@
 The Mutant Tank converts nearby common infected into Witch minions.
 
 # Requirements
-Requires `mt_witch.smx` to be installed.
+Requires `mt_abilities2.smx` to be compiled with `mt_witch.sp` to work.
 
 # Settings
 ```
@@ -158,7 +158,7 @@ Requires `mt_witch.smx` to be installed.
 // "farthest" - 999999.0 range
 "Witch Range"				"500.0"
 
-// Remove all Witches spawned by the Mutant Tank when it dies.
+// Remove all Witches spawned by the Mutant Tank when it dies or changes its Mutant Tank type.
 // Note: This setting spawns a Witch on the Mutant Tank's corpse if it is set to "0".
 // Note: This setting can be overridden for specific players.
 // --
@@ -175,14 +175,14 @@ Requires `mt_witch.smx` to be installed.
 	{
 		"Witch Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"1"
 			"Human Cooldown"			"0"
 			"Ability Enabled"			"1"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Witch Amount"				"3"
 			"Witch Chance"				"15.0"
-			"Witch Damage"				"5"
+			"Witch Damage"				"5.0"
 			"Witch Lifetime"			"0.0"
 			"Witch Range"				"500.0"
 			"Witch Remove"				"1"
