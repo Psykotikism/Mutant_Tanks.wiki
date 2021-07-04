@@ -2,7 +2,7 @@
 The Mutant Tank gains health from hurting survivors.
 
 # Requirements
-Requires `mt_vampire.smx` to be installed.
+Requires `mt_abilities2.smx` to be compiled with `mt_vampire.sp` to work.
 
 # Settings
 ```
@@ -24,8 +24,8 @@ Requires `mt_vampire.smx` to be installed.
 // Allow human-controlled Mutant Tanks to use this ability.
 // Note: This setting can be overridden for specific players.
 // --
-// 0: OFF
-// 1: ON, players can use buttons to activate abilities.
+// 0/"disabled"/"false"/"off"/"no": OFF
+// 1/"enabled"/"true"/"on"/"yes": ON, players can use buttons to activate abilities.
 "Human Ability"				"0"
 
 // The ability can only activate in open areas.
@@ -95,10 +95,10 @@ Requires `mt_vampire.smx` to be installed.
 	{
 		"Vampire Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Ability Enabled"			"1"
 			"Ability Effect"			"1"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Vampire Chance"			"33.3"
 		}
 	}
