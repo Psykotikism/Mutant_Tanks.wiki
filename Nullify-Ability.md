@@ -2,7 +2,7 @@
 The Mutant Tank nullifies all of the survivors' damage.
 
 # Requirements
-Requires `mt_nullify.smx` to be installed.
+Requires `mt_abilities2.smx` to be compiled with `mt_nullify.sp` to work.
 
 # Settings
 ```
@@ -221,12 +221,12 @@ Requires `mt_nullify.smx` to be installed.
 	{
 		"Nullify Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"120"
 			"Ability Enabled"			"1"
 			"Ability Effect"			"7"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Nullify Chance"			"33.3"
 			"Nullify Duration"			"5.0"
 			"Nullify Hit"				"1"
