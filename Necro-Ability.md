@@ -2,7 +2,7 @@
 The Mutant Tank resurrects nearby special infected that die.
 
 # Requirements
-Requires `mt_necro.smx` to be installed.
+Requires `mt_abilities2.smx` to be compiled with `mt_necro.sp` to work.
 
 # Settings
 ```
@@ -146,12 +146,12 @@ Requires `mt_necro.smx` to be installed.
 	{
 		"Necro Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"120"
 			"Human Duration"			"5"
 			"Ability Enabled"			"1"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Necro Chance"				"100.0"
 			"Necro Range"				"500.0"
 		}
