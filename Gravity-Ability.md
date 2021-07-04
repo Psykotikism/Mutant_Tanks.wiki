@@ -2,7 +2,7 @@
 The Mutant Tank pulls in or pushes away survivors and any other nearby infected, and changes the survivors' gravity.
 
 # Requirements
-Requires `mt_gravity.smx` to be installed.
+Requires `mt_abilities.smx` to be compiled with `mt_gravity.sp` to work.
 
 # Settings
 ```
@@ -254,12 +254,12 @@ Requires `mt_gravity.smx` to be installed.
 	{
 		"Gravity Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"120"
 			"Ability Enabled"			"2"
 			"Ability Effect"			"7"
-			"Ability Message"			"0"
+			"Ability Message"			"5"
 			"Gravity Chance"			"33.3"
 			"Gravity Duration"			"5"
 			"Gravity Force"				"-50.0"
