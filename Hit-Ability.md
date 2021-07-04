@@ -2,7 +2,7 @@
 The Mutant Tank only takes damage in certain parts of its body.
 
 # Requirements
-Requires `mt_hit.smx` to be installed.
+Requires `mt_abilities.smx` to be compiled with `mt_hit.sp` to work.
 
 # Settings
 ```
@@ -24,8 +24,8 @@ Requires `mt_hit.smx` to be installed.
 // Allow human-controlled Mutant Tanks to use this ability.
 // Note: This setting can be overridden for specific players.
 // --
-// 0: OFF
-// 1: ON, players can use buttons to activate abilities.
+// 0/"disabled"/"false"/"off"/"no": OFF
+// 1/"enabled"/"true"/"on"/"yes": ON, players can use buttons to activate abilities.
 "Human Ability"				"0"
 
 // The ability can only activate in open areas.
@@ -93,10 +93,10 @@ Requires `mt_hit.smx` to be installed.
 	{
 		"Hit Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Ability Enabled"			"1"
 			"Hit Damage Multiplier"			"1.5"
-			"Hit Group"				"7"
+			"Hit Group"				"1"
 		}
 	}
 }
