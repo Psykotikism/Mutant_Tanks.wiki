@@ -2,7 +2,7 @@
 The Mutant Tank regenerates health.
 
 # Requirements
-Requires `mt_regen.smx` to be installed.
+Requires `mt_abilities2.smx` to be compiled with `mt_regen.sp` to work.
 
 # Settings
 ```
@@ -128,8 +128,8 @@ Requires `mt_regen.smx` to be installed.
 // The Mutant Tank regenerates this much health each time.
 // Note: This setting can be overridden for specific players.
 // --
-// Minimum: -65535
-// Maximum: 65535
+// Minimum: -1000000
+// Maximum: 1000000
 // --
 // Positive numbers: Current health + Regen health
 // Negative numbers: Current health - Regen health
@@ -153,8 +153,8 @@ Requires `mt_regen.smx` to be installed.
 // Note: This setting can be overridden for specific players.
 // --
 // Minimum: 1
-// Maximum: 65535
-"Regen Limit"				"65535"
+// Maximum: 1000000
+"Regen Limit"				"1000000"
 ```
 
 # Example Format/Usage
@@ -165,16 +165,16 @@ Requires `mt_regen.smx` to be installed.
 	{
 		"Regen Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"120"
 			"Human Duration"			"5"
 			"Ability Enabled"			"1"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Regen Chance"				"100.0"
 			"Regen Health"				"1"
 			"Regen Interval"			"1.0"
-			"Regen Limit"				"65535"
+			"Regen Limit"				"1000000"
 		}
 	}
 }
