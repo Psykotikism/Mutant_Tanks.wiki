@@ -2,7 +2,7 @@
 The Mutant Tank slows survivors down.
 
 # Requirements
-Requires `mt_slow.smx` to be installed.
+Requires `mt_abilities2.smx` to be compiled with `mt_slow.sp` to work.
 
 # Settings
 ```
@@ -186,6 +186,13 @@ Requires `mt_slow.smx` to be installed.
 // "survivor"/"hurt" - 2
 "Slow Hit Mode"				"0"
 
+// The Mutant Tank prevents survivors from walking up inclines (ramps, stairs, etc.) while slowed down.
+// Note: This setting can be overridden for specific players.
+// --
+// 0/"disabled"/"false"/"off"/"no": OFF
+// 1/"enabled"/"true"/"on"/"yes": ON
+"Slow Incline"				"1"
+
 // The distance between a survivor and the Mutant Tank needed to trigger the ability.
 // Note: This is ignored when the "Combo Ability" setting is set to "1".
 // Note: This setting can be overridden for specific players.
@@ -230,16 +237,17 @@ Requires `mt_slow.smx` to be installed.
 	{
 		"Slow Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"120"
 			"Ability Enabled"			"1"
 			"Ability Effect"			"7"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Slow Chance"				"33.3"
 			"Slow Duration"				"5.0"
 			"Slow Hit"				"1"
 			"Slow Hit Mode"				"0"
+			"Slow Incline"				"1"
 			"Slow Range"				"150.0"
 			"Slow Range Chance"			"15.0"
 			"Slow Speed"				"0.25"
