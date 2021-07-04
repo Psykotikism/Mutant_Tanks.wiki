@@ -2,7 +2,7 @@
 The Mutant Tank spawns minions.
 
 # Requirements
-Requires `mt_minion.smx` to be installed.
+Requires `mt_abilities2.smx` to be compiled with `mt_minion.sp` to work.
 
 # Settings
 ```
@@ -126,7 +126,7 @@ Requires `mt_minion.smx` to be installed.
 // "forever"/"death" - 999999 seconds
 "Minion Lifetime"			"0.0"
 
-// Remove all minions spawned by the Mutant Tank when it dies.
+// Remove all minions spawned by the Mutant Tank when it dies or changes its Mutant Tank type.
 // Note: This setting can be overridden for specific players.
 // --
 // 0/"disabled"/"false"/"off"/"no": OFF
@@ -166,12 +166,12 @@ Requires `mt_minion.smx` to be installed.
 	{
 		"Minion Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"120"
 			"Ability Enabled"			"1"
-			"Ability Message"			"0"
-			"Minion Amount"				"2"
+			"Ability Message"			"1"
+			"Minion Amount"				"5"
 			"Minion Chance"				"20.0"
 			"Minion Lifetime"			"0.0"
 			"Minion Remove"				"1"
