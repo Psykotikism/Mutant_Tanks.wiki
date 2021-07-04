@@ -2,7 +2,7 @@
 The Mutant Tank gives survivors items upon death.
 
 # Requirements
-Requires `mt_item.smx` to be installed.
+Requires `mt_abilities.smx` to be compiled with `mt_item.sp` to work.
 
 # Settings
 ```
@@ -106,6 +106,42 @@ Requires `mt_item.smx` to be installed.
 // 0: Survivors get a random item.
 // 1: Survivors get all items.
 "Item Mode"				"0"
+
+// The Mutant Tank turns its dead survivor victims into pinatas that spawn certain items.
+// Note: This setting does not need the "Ability Enabled" setting to be set to "1".
+// Note: This setting can be overridden for specific players.
+// --
+// Item limit: 5
+// Character limit for each item: 64
+// --
+// Example: "pain_pills,pain_pills,pain_pills"
+// Example: "katana,katana,rifle_m60"
+// Example: "first_aid_kit,defibrillator,first_aid_kit,defibrillator"
+"Item Pinata"				""
+
+// Removes the death model of the survivor when killed.
+// Note: This setting only applies if the "Item Pinata" setting is not empty.
+// Note: This setting can be overridden for specific players.
+// Note: Only available in Left 4 Dead 2.
+// --
+// 0/"disabled"/"false"/"off"/"no": OFF
+// 1/"enabled"/"true"/"on"/"yes": ON
+"Item Pinata Body"			"1"
+
+// The Mutant Tank has this many chances out of 100.0% to turn its dead survivor victims into pinatas.
+// Note: This setting only applies if the "Item Pinata" setting is not empty.
+// Note: This setting can be overridden for specific players.
+// --
+// Minimum: 0.0 (No chance)
+// Maximum: 100.0 (Highest chance)
+// --
+// Keywords:
+// "never" - 0% chance
+// "sometimes"/"unlikely"/"seldom" - 33.3% chance
+// "maybe" - 50% chance
+// "often"/"likely"/"frequently" - 66.6% chance
+// "always" - 100% chance
+"Item Pinata Chance"			"33.3"
 ```
 
 # Example Format/Usage
@@ -116,12 +152,15 @@ Requires `mt_item.smx` to be installed.
 	{
 		"Item Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Ability Enabled"			"1"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Item Chance"				"50.0"
 			"Item Loadout"				"rifle,pistol,first_aid_kit,pain_pills"
 			"Item Mode"				"0"
+			"Item Pinata"				""
+			"Item Pinata Body"			"1"
+			"Item Pinata Chance"			"33.3"
 		}
 	}
 }
