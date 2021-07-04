@@ -2,7 +2,7 @@
 The Mutant Tank smashes survivors to death.
 
 # Requirements
-Requires `mt_smash.smx` to be installed.
+Requires `mt_abilities2.smx` to be compiled with `mt_smash.sp` to work.
 
 # Settings
 ```
@@ -138,6 +138,7 @@ Requires `mt_smash.smx` to be installed.
 
 // Removes the death model of the survivor when killed.
 // Note: This setting can be overridden for specific players.
+// Note: Only available in Left 4 Dead 2.
 // --
 // 0/"disabled"/"false"/"off"/"no": OFF
 // 1/"enabled"/"true"/"on"/"yes": ON
@@ -215,12 +216,12 @@ Requires `mt_smash.smx` to be installed.
 	{
 		"Smash Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"1"
 			"Human Cooldown"			"0"
 			"Ability Enabled"			"1"
 			"Ability Effect"			"7"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Smash Body"				"1"
 			"Smash Chance"				"33.3"
 			"Smash Hit"				"1"
