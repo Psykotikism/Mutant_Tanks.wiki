@@ -2,7 +2,7 @@
 The Mutant Tank has omni-level access to other nearby Mutant Tanks' abilities.
 
 # Requirements
-Requires `mt_omni.smx` to be installed.
+Requires `mt_abilities2.smx` to be compiled with `mt_omni.sp` to work.
 
 # Settings
 ```
@@ -153,11 +153,11 @@ Requires `mt_omni.smx` to be installed.
 	{
 		"Omni Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"3"
 			"Human Cooldown"			"120"
 			"Ability Enabled"			"1"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Omni Chance"				"33.3"
 			"Omni Duration"				"5"
 			"Omni Mode"				"0"
