@@ -2,8 +2,7 @@
 The Mutant Tank covers everyone's screens with splatters.
 
 # Requirements
-- Requires `mt_splatter.smx` to be installed.
-- Only available in Left 4 Dead 2.
+Requires `mt_abilities2.smx` to be compiled with `mt_splatter.sp` to work.
 
 # Settings
 ```
@@ -174,12 +173,12 @@ The Mutant Tank covers everyone's screens with splatters.
 	{
 		"Splatter Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"120"
 			"Human Duration"			"6"
 			"Ability Enabled"			"1"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Splatter Chance"			"33.3"
 			"Splatter Interval"			"5.0"
 			"Splatter Type"				"0"
