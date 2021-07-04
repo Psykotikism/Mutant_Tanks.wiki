@@ -2,7 +2,7 @@
 The Mutant Tank gains health from other nearby infected and sets survivors to temporary health who will die when they reach 0 HP.
 
 # Requirements
-Requires `mt_heal.smx` to be installed.
+Requires `mt_abilities.smx` to be compiled with `mt_heal.sp` to work.
 
 # Settings
 ```
@@ -179,7 +179,7 @@ Requires `mt_heal.smx` to be installed.
 // Note: This setting can be overridden for specific players.
 // --
 // Minimum: 1.0
-// Maximum: 65535.0
+// Maximum: 1000000.0
 "Heal Buffer"				"100.0"
 
 // The Mutant Tank has this many chances out of 100.0% to trigger the ability.
@@ -262,8 +262,8 @@ Requires `mt_heal.smx` to be installed.
 // The Mutant Tank receives this much health from nearby common infected.
 // Note: This setting can be overridden for specific players.
 // --
-// Minimum: -65535
-// Maximum: 65535
+// Minimum: -1000000
+// Maximum: 1000000
 // --
 // Positive numbers: Current health + Health from commons
 // Negative numbers: Current health - Health from commons
@@ -272,8 +272,8 @@ Requires `mt_heal.smx` to be installed.
 // The Mutant Tank receives this much health from other nearby special infected.
 // Note: This setting can be overridden for specific players.
 // --
-// Minimum: -65535
-// Maximum: 65535
+// Minimum: -1000000
+// Maximum: 1000000
 // --
 // Positive numbers: Current health + Health from specials
 // Negative numbers: Current health - Health from specials
@@ -282,8 +282,8 @@ Requires `mt_heal.smx` to be installed.
 // The Mutant Tank receives this much health from other nearby Tanks.
 // Note: This setting can be overridden for specific players.
 // --
-// Minimum: -65535
-// Maximum: 65535
+// Minimum: -1000000
+// Maximum: 1000000
 // --
 // Positive numbers: Current health + Health from Tanks
 // Negative numbers: Current health - Health from Tanks
@@ -298,13 +298,13 @@ Requires `mt_heal.smx` to be installed.
 	{
 		"Heal Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"120"
 			"Human Duration"			"6"
 			"Ability Enabled"			"2"
 			"Ability Effect"			"7"
-			"Ability Message"			"0"
+			"Ability Message"			"5"
 			"Heal Absorb Range"			"500.0"
 			"Heal Buffer"				"100.0"
 			"Heal Chance"				"33.3"
