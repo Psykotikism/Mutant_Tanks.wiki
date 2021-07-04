@@ -2,7 +2,7 @@
 The Mutant Tank constantly deals splash damage to nearby survivors.
 
 # Requirements
-Requires `mt_splash.smx` to be installed.
+Requires `mt_abilities2.smx` to be compiled with `mt_splash.sp` to work.
 
 # Settings
 ```
@@ -180,12 +180,12 @@ Requires `mt_splash.smx` to be installed.
 	{
 		"Splash Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"120"
 			"Human Duration"			"5"
 			"Ability Enabled"			"1"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Splash Chance"				"15.0"
 			"Splash Damage"				"5.0"
 			"Splash Interval"			"5.0"
