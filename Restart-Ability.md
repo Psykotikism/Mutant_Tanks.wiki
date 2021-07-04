@@ -2,7 +2,7 @@
 The Mutant Tank forces survivors to restart at the beginning of the map or near a teammate with a new loadout.
 
 # Requirements
-Requires `mt_restart.smx` to be installed.
+Requires `mt_abilities2.smx` to be compiled with `mt_restart.sp` to work.
 
 # Settings
 ```
@@ -225,12 +225,12 @@ Requires `mt_restart.smx` to be installed.
 	{
 		"Restart Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"120"
 			"Ability Enabled"			"1"
 			"Ability Effect"			"7"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Restart Chance"			"33.3"
 			"Restart Hit"				"1"
 			"Restart Hit Mode"			"0"
