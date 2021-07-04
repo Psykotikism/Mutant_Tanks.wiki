@@ -2,7 +2,7 @@
 The Mutant Tank pimp slaps survivors.
 
 # Requirements
-Requires `mt_pimp.smx` to be installed.
+Requires `mt_abilities2.smx` to be compiled with `mt_pimp.sp` to work.
 
 # Settings
 ```
@@ -247,12 +247,12 @@ Requires `mt_pimp.smx` to be installed.
 	{
 		"Pimp Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"120"
 			"Ability Enabled"			"1"
 			"Ability Effect"			"7"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Pimp Chance"				"33.3"
 			"Pimp Damage"				"1"
 			"Pimp Duration"				"5"
