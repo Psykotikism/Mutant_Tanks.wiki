@@ -2,7 +2,7 @@
 The Mutant Tank repeatedly shoves survivors.
 
 # Requirements
-Requires `mt_shove.smx` to be installed.
+Requires `mt_abilities2.smx` to be compiled with `mt_shove.sp` to work.
 
 # Settings
 ```
@@ -270,12 +270,12 @@ Requires `mt_shove.smx` to be installed.
 	{
 		"Shove Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"120"
 			"Ability Enabled"			"1"
 			"Ability Effect"			"7"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Shove Chance"				"33.3"
 			"Shove Death"				"1"
 			"Shove Death Chance"			"33.3"
