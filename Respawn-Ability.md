@@ -2,7 +2,7 @@
 The Mutant Tank respawns upon death.
 
 # Requirements
-Requires `mt_respawn.smx` to be installed.
+Requires `mt_abilities2.smx` to be compiled with `mt_respawn.sp` to work.
 
 # Settings
 ```
@@ -114,6 +114,13 @@ Requires `mt_respawn.smx` to be installed.
 // 1st number = Minimum value
 // 2nd number = Maximum value
 // --
+// Example: "0-0" (Do not choose from any Mutant Tank types.)
+// Example: "1-25" (Choose a Mutant Tank type between 1 through 25.)
+// Example: "50-0" (Automatically change to "0-0" because "50" is higher than "0".)
+// Example: "1-1000" (Automatically change to "1-500" because "500" is the maximum number of Mutant Tank types allowed.)
+// Example: "0" (Automatically change to "0-500" because the maximum range is not specified.)
+// Example: "1000" (Automatically change to "500-500" because the maximum range is not specified and the minimum range exceeds the "500" limit.)
+// --
 // 0: OFF, use the randomization feature.
 // 1-500: ON, the type to respawn as.
 "Respawn Type"				"0-0"
@@ -127,10 +134,10 @@ Requires `mt_respawn.smx` to be installed.
 	{
 		"Respawn Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"1"
 			"Ability Enabled"			"1"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Respawn Amount"			"1"
 			"Respawn Chance"			"100.0"
 			"Respawn Type"				"58-58"
