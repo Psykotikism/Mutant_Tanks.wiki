@@ -2,7 +2,7 @@
 The Mutant Tank jumps periodically or sporadically and makes survivors jump uncontrollably.
 
 # Requirements
-Requires `mt_jump.smx` to be installed.
+Requires `mt_abilities.smx` to be compiled with `mt_jump.sp` to work.
 
 # Settings
 ```
@@ -296,12 +296,12 @@ Requires `mt_jump.smx` to be installed.
 	{
 		"Jump Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"120"
 			"Ability Enabled"			"3"
 			"Ability Effect"			"7"
-			"Ability Message"			"0"
+			"Ability Message"			"5"
 			"Jump Chance"				"33.3"
 			"Jump Duration"				"5"
 			"Jump Height"				"300.0"
