@@ -2,7 +2,7 @@
 The Mutant Tank starts panic events.
 
 # Requirements
-Requires `mt_panic.smx` to be installed.
+Requires `mt_abilities2.smx` to be compiled with `mt_panic.sp` to work.
 
 # Settings
 ```
@@ -148,12 +148,12 @@ Requires `mt_panic.smx` to be installed.
 	{
 		"Panic Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"120"
 			"Human Duration"			"6"
 			"Ability Enabled"			"1"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Panic Chance"				"33.3"
 			"Panic Interval"			"5.0"
 		}
