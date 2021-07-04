@@ -2,7 +2,7 @@
 The Mutant Tank throws heat-seeking rocks that will track down the nearest survivors.
 
 # Requirements
-Requires `mt_track.smx` to be installed.
+Requires `mt_abilities2.smx` to be compiled with `mt_track.sp` to work.
 
 # Settings
 ```
@@ -117,6 +117,7 @@ Requires `mt_track.smx` to be installed.
 // Note: This setting relies on the glow settings under the "Tank #/Glow" section.
 // Note: The glow outline may not appear when the "Glow Type" setting is set to "0" if the rock is not fully visible to the player.
 // Note: This setting can be overridden for specific players.
+// Note: Only available in Left 4 Dead 2.
 // --
 // 0/"disabled"/"false"/"off"/"no": OFF
 // 1/"enabled"/"true"/"on"/"yes": ON
@@ -147,14 +148,14 @@ Requires `mt_track.smx` to be installed.
 	{
 		"Track Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"3"
 			"Human Cooldown"			"60"
 			"Ability Enabled"			"1"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Track Chance"				"50.0"
 			"Track Mode"				"1"
-			"Track Speed"				"1000.0"
+			"Track Speed"				"500.0"
 		}
 	}
 }
