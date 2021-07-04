@@ -2,7 +2,7 @@
 The Mutant Tank warps to survivors and warps survivors to random teammates.
 
 # Requirements
-Requires `mt_warp.smx` to be installed.
+Requires `mt_abilities2.smx` to be compiled with `mt_warp.sp` to work.
 
 # Settings
 ```
@@ -259,13 +259,13 @@ Requires `mt_warp.smx` to be installed.
 	{
 		"Warp Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"1"
 			"Human Cooldown"			"0"
 			"Human Duration"			"6"
 			"Ability Enabled"			"2"
 			"Ability Effect"			"7"
-			"Ability Message"			"0"
+			"Ability Message"			"5"
 			"Warp Chance"				"33.3"
 			"Warp Hit"				"1"
 			"Warp Hit Mode"				"0"
