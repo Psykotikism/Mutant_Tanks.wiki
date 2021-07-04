@@ -2,7 +2,7 @@
 The Mutant Tank inverts the survivors' movement keys.
 
 # Requirements
-Requires `mt_invert.smx` to be installed.
+Requires `mt_abilities.smx` to be compiled with `mt_invert.sp` to work.
 
 # Settings
 ```
@@ -221,12 +221,12 @@ Requires `mt_invert.smx` to be installed.
 	{
 		"Invert Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"120"
 			"Ability Enabled"			"1"
 			"Ability Effect"			"7"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Invert Chance"				"33.3"
 			"Invert Duration"			"5.0"
 			"Invert Hit"				"1"
