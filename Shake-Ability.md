@@ -2,7 +2,7 @@
 The Mutant Tank shakes the survivors' screens.
 
 # Requirements
-Requires `mt_shake.smx` to be installed.
+Requires `mt_abilities2.smx` to be compiled with `mt_shake.sp` to work.
 
 # Settings
 ```
@@ -270,12 +270,12 @@ Requires `mt_shake.smx` to be installed.
 	{
 		"Shake Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"120"
 			"Ability Enabled"			"1"
 			"Ability Effect"			"7"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Shake Chance"				"33.3"
 			"Shake Death"				"1"
 			"Shake Death Chance"			"33.3"
