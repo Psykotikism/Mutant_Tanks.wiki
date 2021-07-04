@@ -2,7 +2,7 @@
 The Mutant Tank leeches health off of survivors.
 
 # Requirements
-Requires `mt_leech.smx` to be installed.
+Requires `mt_abilities.smx` to be compiled with `mt_leech.sp` to work.
 
 # Settings
 ```
@@ -235,12 +235,12 @@ Requires `mt_leech.smx` to be installed.
 	{
 		"Leech Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"120"
 			"Ability Enabled"			"1"
 			"Ability Effect"			"7"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Leech Chance"				"33.3"
 			"Leech Duration"			"5"
 			"Leech Hit"				"0"
