@@ -2,7 +2,7 @@
 The Mutant Tank freezes survivors.
 
 # Requirements
-Requires `mt_ice.smx` to be installed.
+Requires `mt_abilities.smx` to be compiled with `mt_ice.sp` to work.
 
 # Settings
 ```
@@ -222,12 +222,12 @@ Requires `mt_ice.smx` to be installed.
 	{
 		"Ice Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"120"
 			"Ability Enabled"			"1"
 			"Ability Effect"			"7"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Ice Chance"				"33.3"
 			"Ice Duration"				"5.0"
 			"Ice Hit"				"1"
