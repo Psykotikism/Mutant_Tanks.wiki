@@ -2,7 +2,7 @@
 The Mutant Tank silences itself around survivors.
 
 # Requirements
-Requires `mt_quiet.smx` to be installed.
+Requires `mt_abilities2.smx` to be compiled with `mt_quiet.sp` to work.
 
 # Settings
 ```
@@ -222,12 +222,12 @@ Requires `mt_quiet.smx` to be installed.
 	{
 		"Quiet Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"120"
 			"Ability Enabled"			"1"
 			"Ability Effect"			"7"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Quiet Chance"				"100.0"
 			"Quiet Duration"			"5.0"
 			"Quiet Hit"				"1"
