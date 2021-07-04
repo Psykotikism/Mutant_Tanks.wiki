@@ -2,7 +2,7 @@
 The Mutant Tank ignites itself and gains a speed boost when on fire.
 
 # Requirements
-Requires `mt_pyro.smx` to be installed.
+Requires `mt_abilities2.smx` to be compiled with `mt_pyro.sp` to work.
 
 # Settings
 ```
@@ -168,11 +168,11 @@ Requires `mt_pyro.smx` to be installed.
 	{
 		"Pyro Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"120"
 			"Ability Enabled"			"1"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Pyro Chance"				"33.3"
 			"Pyro Damage Boost"			"5.0"
 			"Pyro Duration"				"5"
