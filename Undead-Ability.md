@@ -2,7 +2,7 @@
 The Mutant Tank cannot die.
 
 # Requirements
-Requires `mt_undead.smx` to be installed.
+Requires `mt_abilities2.smx` to be compiled with `mt_undead.sp` to work.
 
 # Settings
 ```
@@ -121,11 +121,11 @@ Requires `mt_undead.smx` to be installed.
 	{
 		"Undead Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"1"
 			"Human Cooldown"			"120"
 			"Ability Enabled"			"1"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Undead Amount"				"1"
 			"Undead Chance"				"100.0"
 		}
