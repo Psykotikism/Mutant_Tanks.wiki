@@ -2,8 +2,7 @@
 The Mutant Tank creates lightning storms.
 
 # Requirements
-- Requires `mt_lightning.smx` to be installed.
-- Only available in Left 4 Dead 2.
+Requires `mt_abilities.smx` to be compiled with `mt_lightning.sp` to work.
 
 # Settings
 ```
@@ -169,11 +168,11 @@ The Mutant Tank creates lightning storms.
 	{
 		"Lightning Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"1"
 			"Human Cooldown"			"0"
 			"Ability Enabled"			"1"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Lightning Chance"			"33.3"
 			"Lightning Damage"			"5.0"
 			"Lightning Duration"			"5"
