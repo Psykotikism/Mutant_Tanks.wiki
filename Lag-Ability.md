@@ -2,7 +2,7 @@
 The Mutant Tank makes survivors lag.
 
 # Requirements
-Requires `mt_lag.smx` to be installed.
+Requires `mt_abilities.smx` to be compiled with `mt_lag.sp` to work.
 
 # Settings
 ```
@@ -220,14 +220,14 @@ Requires `mt_lag.smx` to be installed.
 	{
 		"Lag Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"120"
 			"Ability Enabled"			"1"
 			"Ability Effect"			"7"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Lag Chance"				"33.3"
-			"Lag Duration"				"10"
+			"Lag Duration"				"5"
 			"Lag Hit"				"1"
 			"Lag Hit Mode"				"0"
 			"Lag Range"				"150.0"
