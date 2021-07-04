@@ -2,7 +2,7 @@
 The Mutant Tank throws cars, special infected, Witches, or itself.
 
 # Requirements
-Requires `mt_throw.smx` to be installed.
+Requires `mt_abilities2.smx` to be compiled with `mt_throw.sp` to work.
 
 # Settings
 ```
@@ -142,6 +142,15 @@ Requires `mt_throw.smx` to be installed.
 // 4: Car that looks like a Sixth Generation Chevrolet Impala.
 "Throw Car Options"			"0"
 
+// Set the Mutant Tank as the owner of its thrown cars.
+// Note: This setting is only used for compatibility with Marttt's "Replace Cars Into Car Alarms" plugin. Disable this setting if you do not use that plugin.
+// Link: https://forums.alliedmods.net/showthread.php?t=329806
+// Note: This setting can be overridden for specific players.
+// --
+// 0/"disabled"/"false"/"off"/"no": OFF
+// 1/"enabled"/"true"/"on"/"yes": ON
+"Throw Car Owner"			"1"
+
 // The Mutant Tank has this many chances out of 100.0% to trigger the ability.
 // Note: This is ignored when the "Combo Ability" setting is set to "1".
 // Note: This setting can be overridden for specific players.
@@ -196,7 +205,7 @@ Requires `mt_throw.smx` to be installed.
 // 64: Tank
 "Throw Infected Options"		"0"
 
-// Remove all special infected thrown by the Mutant Tank when it dies.
+// Remove all special infected thrown by the Mutant Tank when it dies or changes its Mutant Tank type.
 // Note: This setting can be overridden for specific players.
 // --
 // 0/"disabled"/"false"/"off"/"no": OFF
@@ -236,7 +245,7 @@ Requires `mt_throw.smx` to be installed.
 // "forever"/"death" - 999999 seconds
 "Throw Witch Lifetime"			"0.0"
 
-// Remove all Witches thrown by the Mutant Tank when it dies.
+// Remove all Witches thrown by the Mutant Tank when it dies or changes its Mutant Tank type.
 // Note: This setting can be overridden for specific players.
 // --
 // 0/"disabled"/"false"/"off"/"no": OFF
@@ -252,13 +261,14 @@ Requires `mt_throw.smx` to be installed.
 	{
 		"Throw Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"60"
 			"Ability Enabled"			"15"
-			"Ability Message"			"0"
+			"Ability Message"			"15"
 			"Throw Car Lifetime"			"10.0"
 			"Throw Car Options"			"0"
+			"Throw Car Owner"			"1"
 			"Throw Chance"				"33.3"
 			"Throw Infected Amount"			"2"
 			"Throw Infected Lifetime"		"0.0"
