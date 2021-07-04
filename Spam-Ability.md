@@ -2,7 +2,7 @@
 The Mutant Tank spams rocks at survivors.
 
 # Requirements
-Requires `mt_spam.smx` to be installed.
+Requires `mt_abilities2.smx` to be compiled with `mt_spam.sp` to work.
 
 # Settings
 ```
@@ -163,7 +163,7 @@ Requires `mt_spam.smx` to be installed.
 	{
 		"Spam Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"120"
 			"Ability Enabled"			"1"
