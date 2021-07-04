@@ -2,7 +2,7 @@
 The Mutant Tank makes survivors' screens whirl.
 
 # Requirements
-Requires `mt_whirl.smx` to be installed.
+Requires `mt_abilities2.smx` to be compiled with `mt_whirl.sp` to work.
 
 # Settings
 ```
@@ -243,12 +243,12 @@ Requires `mt_whirl.smx` to be installed.
 	{
 		"Whirl Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"120"
 			"Ability Enabled"			"1"
 			"Ability Effect"			"7"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Whirl Axis"				"0"
 			"Whirl Chance"				"33.3"
 			"Whirl Duration"			"5"
