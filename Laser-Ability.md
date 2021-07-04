@@ -2,7 +2,7 @@
 The Mutant Tank shoots lasers.
 
 # Requirements
-Requires `mt_laser.smx` to be installed.
+Requires `mt_abilities.smx` to be compiled with `mt_laser.sp` to work.
 
 # Settings
 ```
@@ -180,16 +180,16 @@ Requires `mt_laser.smx` to be installed.
 	{
 		"Laser Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"120"
 			"Ability Enabled"			"1"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Laser Chance"				"33.3"
 			"Laser Damage"				"5.0"
-			"Laser Duration"			"10"
+			"Laser Duration"			"5"
 			"Laser Interval"			"1.0"
-			"Laser Range"				"1000.0"
+			"Laser Range"				"150.0"
 		}
 	}
 }
