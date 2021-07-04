@@ -2,7 +2,7 @@
 The Mutant Tank hypnotizes survivors to damage themselves or their teammates.
 
 # Requirements
-Requires `mt_hypno.smx` to be installed.
+Requires `mt_abilities.smx` to be compiled with `mt_hypno.sp` to work.
 
 # Settings
 ```
@@ -216,6 +216,16 @@ Requires `mt_hypno.smx` to be installed.
 // "survivor"/"hurt" - 2
 "Hypno Hit Mode"			"0"
 
+// The hittable damage reflected towards survivors by the Mutant Tank is divided by this value.
+// Note: Damage = Hittable damage/Hypno hittable divisor
+// Example: Damage = 30.0/20.0 (1.5)
+// Note: Use the value "1.0" to disable this setting. (Hittable damage/1.0 = Hittable damage)
+// Note: This setting can be overridden for specific players.
+// --
+// Minimum: 1.0
+// Maximum: 999999.0
+"Hypno Hittable Divisor"		"20.0"
+
 // The melee damage reflected towards survivors by the Mutant Tank is divided by this value.
 // Note: Damage = Melee damage/Hypno melee divisor
 // Example: Damage = 300.0/200.0 (1.5)
@@ -269,12 +279,12 @@ Requires `mt_hypno.smx` to be installed.
 	{
 		"Hypno Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"120"
 			"Ability Enabled"			"1"
 			"Ability Effect"			"7"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Hypno Bullet Divisor"			"50.0"
 			"Hypno Chance"				"33.3"
 			"Hypno Duration"			"5.0"
@@ -282,6 +292,7 @@ Requires `mt_hypno.smx` to be installed.
 			"Hypno Fire Divisor"			"500.0"
 			"Hypno Hit"				"1"
 			"Hypno Hit Mode"			"0"
+			"Hypno Hittable Divisor"		"50.0"
 			"Hypno Melee Divisor"			"500.0"
 			"Hypno Mode"				"1"
 			"Hypno Range"				"150.0"
