@@ -2,7 +2,7 @@
 The Mutant Tank changes the survivors' field of view.
 
 # Requirements
-Requires `mt_vision.smx` to be installed.
+Requires `mt_abilities2.smx` to be compiled with `mt_vision.sp` to work.
 
 # Settings
 ```
@@ -228,12 +228,12 @@ Requires `mt_vision.smx` to be installed.
 	{
 		"Vision Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"120"
 			"Ability Enabled"			"1"
 			"Ability Effect"			"7"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Vision Chance"				"33.3"
 			"Vision Duration"			"5"
 			"Vision FOV"				"160"
