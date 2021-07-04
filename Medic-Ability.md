@@ -2,7 +2,7 @@
 The Mutant Tank heals nearby special infected.
 
 # Requirements
-Requires `mt_medic.smx` to be installed.
+Requires `mt_abilities2.smx` to be compiled with `mt_medic.sp` to work.
 
 # Settings
 ```
@@ -144,8 +144,8 @@ Requires `mt_medic.smx` to be installed.
 // The Mutant Tank gives special infected this much health each time.
 // Note: This setting can be overridden for specific players.
 // --
-// Minimum: -65535
-// Maximum: 65535
+// Minimum: -1000000
+// Maximum: 1000000
 // --
 // Positive numbers: Current health + Medic health
 // Negative numbers: Current health - Medic health
@@ -178,7 +178,7 @@ Requires `mt_medic.smx` to be installed.
 // Note: This setting can be overridden for specific players.
 // --
 // Minimum: 1
-// Maximum: 65535
+// Maximum: 1000000
 // --
 // 1st number = Smoker's maximum health.
 // 2nd number = Boomer's maximum health.
@@ -210,12 +210,12 @@ Requires `mt_medic.smx` to be installed.
 	{
 		"Medic Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"120"
 			"Human Duration"			"6"
 			"Ability Enabled"			"1"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Medic Chance"				"100.0"
 			"Medic Field"				"1"
 			"Medic Field Color"			"0,255,0"
