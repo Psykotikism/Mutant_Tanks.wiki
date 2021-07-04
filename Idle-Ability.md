@@ -2,7 +2,7 @@
 The Mutant Tank forces survivors to go idle.
 
 # Requirements
-Requires `mt_idle.smx` to be installed.
+Requires `mt_abilities.smx` to be compiled with `mt_idle.sp` to work.
 
 # Settings
 ```
@@ -208,12 +208,12 @@ Requires `mt_idle.smx` to be installed.
 	{
 		"Idle Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"120"
 			"Ability Enabled"			"1"
 			"Ability Effect"			"7"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Idle Chance"				"33.3"
 			"Idle Hit"				"1"
 			"Idle Hit Mode"				"0"
