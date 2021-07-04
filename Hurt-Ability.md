@@ -2,7 +2,7 @@
 The Mutant Tank repeatedly hurts survivors.
 
 # Requirements
-Requires `mt_hurt.smx` to be installed.
+Requires `mt_abilities.smx` to be compiled with `mt_hurt.sp` to work.
 
 # Settings
 ```
@@ -247,12 +247,12 @@ Requires `mt_hurt.smx` to be installed.
 	{
 		"Hurt Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"120"
 			"Ability Enabled"			"1"
 			"Ability Effect"			"7"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Hurt Chance"				"33.3"
 			"Hurt Damage"				"5.0"
 			"Hurt Duration"				"5"
