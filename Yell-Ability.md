@@ -2,7 +2,7 @@
 The Mutant Tank yells to deafen survivors.
 
 # Requirements
-Requires `mt_yell.smx` to be installed.
+Requires `mt_abilities2.smx` to be compiled with `mt_yell.sp` to work.
 
 # Settings
 ```
@@ -154,11 +154,11 @@ Requires `mt_yell.smx` to be installed.
 	{
 		"Yell Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"0"
 			"Ability Enabled"			"1"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Yell Chance"				"33.3"
 			"Yell Duration"				"5"
 			"Yell Range"				"500.0"
