@@ -2,7 +2,7 @@
 The Mutant Tank creates meteor showers.
 
 # Requirements
-Requires `mt_meteor.smx` to be installed.
+Requires `mt_abilities2.smx` to be compiled with `mt_meteor.sp` to work.
 
 # Settings
 ```
@@ -198,11 +198,11 @@ Requires `mt_meteor.smx` to be installed.
 	{
 		"Meteor Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"1"
 			"Human Cooldown"			"0"
 			"Ability Enabled"			"1"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Meteor Chance"				"15.0"
 			"Meteor Duration"			"5"
 			"Meteor Interval"			"0.6"
