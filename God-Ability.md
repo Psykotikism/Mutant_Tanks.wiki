@@ -2,7 +2,7 @@
 The Mutant Tank gains temporary immunity to all types of damage.
 
 # Requirements
-Requires `mt_god.smx` to be installed.
+Requires `mt_abilities.smx` to be compiled with `mt_god.sp` to work.
 
 # Settings
 ```
@@ -143,11 +143,11 @@ Requires `mt_god.smx` to be installed.
 	{
 		"God Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"1"
 			"Human Cooldown"			"0"
 			"Ability Enabled"			"1"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"God Chance"				"15.0"
 			"God Duration"				"5"
 		}
