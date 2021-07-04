@@ -2,7 +2,7 @@
 The Mutant Tank gives survivors strong gun recoil.
 
 # Requirements
-Requires `mt_recoil.smx` to be installed.
+Requires `mt_abilities2.smx` to be compiled with `mt_recoil.sp` to work.
 
 # Settings
 ```
@@ -221,12 +221,12 @@ Requires `mt_recoil.smx` to be installed.
 	{
 		"Recoil Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"120"
 			"Ability Enabled"			"1"
 			"Ability Effect"			"7"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Recoil Chance"				"33.3"
 			"Recoil Duration"			"5.0"
 			"Recoil Hit"				"1"
