@@ -2,7 +2,7 @@
 The Mutant Tank can steal health from survivors and vice-versa.
 
 # Requirements
-Requires `mt_xiphos.smx` to be installed.
+Requires `mt_abilities2.smx` to be compiled with `mt_xiphos.sp` to work.
 
 # Settings
 ```
@@ -24,8 +24,8 @@ Requires `mt_xiphos.smx` to be installed.
 // Allow human-controlled Mutant Tanks to use this ability.
 // Note: This setting can be overridden for specific players.
 // --
-// 0: OFF
-// 1: ON, players can use buttons to activate abilities.
+// 0/"disabled"/"false"/"off"/"no": OFF
+// 1/"enabled"/"true"/"on"/"yes": ON, players can use buttons to activate abilities.
 "Human Ability"				"0"
 
 // The ability can only activate in open areas.
@@ -93,7 +93,7 @@ Requires `mt_xiphos.smx` to be installed.
 // Note: This setting can be overridden for specific players.
 // --
 // Minimum: 0 (OFF, use the value set by the game.)
-// Maximum: 65535
+// Maximum: 1000000
 "Xiphos Max Health"			"100"
 ```
 
@@ -105,10 +105,10 @@ Requires `mt_xiphos.smx` to be installed.
 	{
 		"Xiphos Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Ability Enabled"			"1"
 			"Ability Effect"			"1"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Xiphos Chance"				"33.3"
 			"Xiphos Max Health"			"0"
 		}
