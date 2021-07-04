@@ -2,7 +2,7 @@
 The Mutant Tank spawns zombies.
 
 # Requirements
-Requires `mt_zombie.smx` to be installed.
+Requires `mt_abilities2.smx` to be compiled with `mt_zombie.sp` to work.
 
 # Settings
 ```
@@ -182,15 +182,15 @@ Requires `mt_zombie.smx` to be installed.
 	{
 		"Zombie Ability"
 		{
-			"Human Ability"				"2"
+			"Human Ability"				"1"
 			"Human Ammo"				"2"
 			"Human Cooldown"			"120"
 			"Ability Enabled"			"1"
-			"Ability Message"			"0"
+			"Ability Message"			"1"
 			"Zombie Amount"				"10"
 			"Zombie Chance"				"33.3"
 			"Zombie Duration"			"6"
-			"Zombie Interval"			"5.0"
+			"Zombie Interval"			"15.0"
 			"Zombie Mode"				"0"
 			"Zombie Type"				"0"
 		}
