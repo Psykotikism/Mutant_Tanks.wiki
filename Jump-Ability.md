@@ -377,7 +377,7 @@ Requires `mt_abilities.smx` to be compiled with `mt_jump.sp` to work.
 		{
 			"Human Ability"				"1"
 			"Human Ammo"				"2"
-			"Human Cooldown"			"120"
+			"Human Duration"			"5"
 			"Ability Enabled"			"3"
 			"Ability Effect"			"7"
 			"Ability Message"			"5"
