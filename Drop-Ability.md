@@ -13,6 +13,18 @@ Requires `mt_abilities.smx` to be compiled with `mt_drop.sp` to work.
 // Not empty: These access flags have access.
 "Access Flags"				""
 
+// The ability can only activate in close areas.
+// Note: Do not change this setting if you are unsure of how it works.
+// Note: This setting can be overridden for specific players.
+// --
+// Minimum: 0.0 (OFF)
+// Maximum: 99999.0 (Farthest)
+// --
+// Keywords:
+// "disabled"/"false"/"off"/"no" - 0.0 range
+// "farthest" - 99999.0 range
+"Close Areas Only"			"0.0"
+
 // Use this ability in conjunction with other abilities.
 // Note: Only use this when "Spawn Type" is set to "4" for the Mutant Tank.
 // Note: This setting does not affect human-controlled Mutant Tanks unless the "Human Ability" setting is set to "2".
@@ -35,12 +47,12 @@ Requires `mt_abilities.smx` to be compiled with `mt_drop.sp` to work.
 // Note: This setting can be overridden for specific players.
 // --
 // Minimum: 0.0 (OFF)
-// Maximum: 999999.0 (Farthest)
+// Maximum: 99999.0 (Farthest)
 // --
 // Keywords:
 // "disabled"/"false"/"off"/"no" - 0.0 range
-// "farthest" - 999999.0 range
-"Open Areas Only"			"0"
+// "farthest" - 99999.0 range
+"Open Areas Only"			"0.0"
 
 // The ability is only effective toward human survivors.
 // Note: This setting can be overridden for specific players.
@@ -95,6 +107,13 @@ Requires `mt_abilities.smx` to be compiled with `mt_drop.sp` to work.
 // "always" - 100% chance
 "Drop Clip Chance"			"33.3"
 
+// The Mutant Tank drops this many weapons upon death.
+// Note: This setting can be overridden for specific players.
+// --
+// Minimum: 1
+// Maximum: 32
+"Drop Count"				"1"
+
 // The position of the Mutant Tank's weapon.
 // Note: This setting can be overridden for specific players.
 // --
@@ -122,6 +141,10 @@ Requires `mt_abilities.smx` to be compiled with `mt_drop.sp` to work.
 // --
 // Weapon limit: 1
 // Character limit: 40
+// --
+// Example: "weapon_rifle_m60"
+// Example: "fireaxe"
+// Example: "autoshotgun"
 "Drop Weapon Name"			""
 
 // The Mutant Tank's weapon size is multiplied by this value.
