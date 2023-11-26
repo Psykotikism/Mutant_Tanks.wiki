@@ -324,7 +324,6 @@ Requires `mt_abilities.smx` to be compiled with `mt_electric.sp` to work.
 		{
 			"Human Ability"				"1"
 			"Human Ammo"				"2"
-			"Human Cooldown"			"120"
 			"Ability Enabled"			"1"
 			"Ability Effect"			"7"
 			"Ability Message"			"1"
@@ -336,6 +335,7 @@ Requires `mt_abilities.smx` to be compiled with `mt_electric.sp` to work.
 			"Electric Interval"			"1.0"
 			"Electric Range"			"150.0"
 			"Electric Range Chance"			"15.0"
+			"Electric Stun Speed"			"0.25"
 		}
 	}
 }
