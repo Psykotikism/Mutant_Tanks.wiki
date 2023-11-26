@@ -183,7 +183,7 @@ Requires `mt_abilities.smx` to be compiled with `mt_god.sp` to work.
 		{
 			"Human Ability"				"1"
 			"Human Ammo"				"1"
-			"Human Cooldown"			"0"
+			"Human Duration"			"5"
 			"Ability Enabled"			"1"
 			"Ability Message"			"1"
 			"God Chance"				"15.0"
