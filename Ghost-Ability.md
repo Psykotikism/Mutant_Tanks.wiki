@@ -21,6 +21,18 @@ Requires `mt_abilities.smx` to be compiled with `mt_ghost.sp` to work.
 // Not empty: These immunity flags are immune.
 "Immunity Flags"			""
 
+// The ability can only activate in close areas.
+// Note: Do not change this setting if you are unsure of how it works.
+// Note: This setting can be overridden for specific players.
+// --
+// Minimum: 0.0 (OFF)
+// Maximum: 99999.0 (Farthest)
+// --
+// Keywords:
+// "disabled"/"false"/"off"/"no" - 0.0 range
+// "farthest" - 99999.0 range
+"Close Areas Only"			"0.0"
+
 // Use this ability in conjunction with other abilities.
 // Note: Only use this when "Spawn Type" is set to "4" for the Mutant Tank.
 // Note: This setting does not affect human-controlled Mutant Tanks unless the "Human Ability" setting is set to "2".
@@ -42,37 +54,37 @@ Requires `mt_abilities.smx` to be compiled with `mt_ghost.sp` to work.
 // Note: This setting can be overridden for specific players.
 // --
 // Minimum: 0
-// Maximum: 999999
+// Maximum: 99999
 // --
 // Keywords:
 // "none"/"off" - 0 ammo
-// "infinite" - 999999 ammo
+// "infinite" - 99999 ammo
 "Human Ammo"				"5"
 
 // Human-controlled Mutant Tanks must wait this long before using their abilities again.
 // Note: This setting can be overridden for specific players.
 // --
-// Minimum: 0
-// Maximum: 999999
+// Minimum: 0 (OFF)
+// Maximum: 99999 (Longest)
 // --
 // Keywords:
 // "never"/"disabled"/"false"/"off"/"no" - 0 seconds
 // "second" - 1 second
 // "minute" - 1 minute
-// "forever" - 999999 seconds
-"Human Cooldown"			"30"
+// "forever" - 99999 seconds
+"Human Cooldown"			"0"
 
 // The Mutant Tank's ability effects last this long.
 // Note: This setting does not affect human-controlled Mutant Tanks unless the "Human Mode" setting is set to "0".
 // Note: This setting can be overridden for specific players.
 // --
-// Minimum: 1
-// Maximum: 999999
+// Minimum: 0
+// Maximum: 99999
 // --
 // Keywords:
 // "second" - 1 second
 // "minute" - 1 minute
-// "forever" - 999999 seconds
+// "forever" - 99999 seconds
 "Human Duration"			"5"
 
 // The mode of how human-controlled Mutant Tanks activate their abilities.
@@ -83,17 +95,30 @@ Requires `mt_abilities.smx` to be compiled with `mt_ghost.sp` to work.
 // 1: Hold down buttons to keep corresponding abilities activated. Cooldown starts after the player lets go of the buttons.
 "Human Mode"				"1"
 
+// Human-controlled Mutant Tanks must wait this long before using their range ability again.
+// Note: This setting can be overridden for specific players.
+// --
+// Minimum: 0 (OFF)
+// Maximum: 99999 (Longest)
+// --
+// Keywords:
+// "never"/"disabled"/"false"/"off"/"no" - 0 seconds
+// "second" - 1 second
+// "minute" - 1 minute
+// "forever" - 99999 seconds
+"Human Range Cooldown"			"0"
+
 // The ability can only activate in open areas.
 // Note: Do not change this setting if you are unsure of how it works.
 // Note: This setting can be overridden for specific players.
 // --
 // Minimum: 0.0 (OFF)
-// Maximum: 999999.0 (Farthest)
+// Maximum: 99999.0 (Farthest)
 // --
 // Keywords:
 // "disabled"/"false"/"off"/"no" - 0.0 range
-// "farthest" - 999999.0 range
-"Open Areas Only"			"0"
+// "farthest" - 99999.0 range
+"Open Areas Only"			"0.0"
 
 // The ability is only effective toward human survivors.
 // Note: This setting can be overridden for specific players.
@@ -164,6 +189,20 @@ Requires `mt_abilities.smx` to be compiled with `mt_ghost.sp` to work.
 // "hit,ability,rock"/"all" - 7
 "Ability Message"			"0"
 
+// Check line-of-sight when the Mutant Tank uses its abilities.
+// Note: This setting can be overridden for specific players.
+// --
+// Minimum: 0
+// Maximum: 5
+// --
+// 0: OFF
+// 1: Check if there is a solid object between the Mutant Tank and survivors.
+// 2: Option 1 + Check if the Mutant Tank is looking toward the survivors.
+// 3: Option 1 + Check if the Mutant Tank is looking away from the survivors.
+// 4: Option 1 + Check if the survivors are looking toward the Mutant Tank.
+// 5: Option 1 + Check if the survivors are looking away from the Mutant Tank.
+"Ability Sight"				"0"
+
 // The Mutant Tank has this many chances out of 100.0% to trigger the ability.
 // Note: This is ignored when the "Combo Ability" setting is set to "1".
 // Note: This setting can be overridden for specific players.
@@ -179,6 +218,33 @@ Requires `mt_abilities.smx` to be compiled with `mt_ghost.sp` to work.
 // "always" - 100% chance
 "Ghost Chance"				"33.3"
 
+// The cooldown for the Mutant Tank's main/hit ability.
+// Note: This is ignored when the "Combo Ability" setting is set to "1".
+// Note: This setting can be overridden for specific players.
+// --
+// Minimum: 0 (OFF)
+// Maximum: 99999 (Longest)
+// --
+// Keywords:
+// "never"/"disabled"/"false"/"off"/"no" - 0 seconds
+// "second" - 1 second
+// "minute" - 1 minute
+// "forever" - 99999 seconds
+"Ghost Cooldown"			"0"
+
+// The Mutant Tank's ability effects last this long.
+// Note: This is ignored when the "Combo Ability" setting is set to "1".
+// Note: This setting can be overridden for specific players.
+// --
+// Minimum: 0
+// Maximum: 99999
+// --
+// Keywords:
+// "second" - 1 second
+// "minute" - 1 minute
+// "forever" - 99999 seconds
+"Ghost Duration"			"0"
+
 // The amount of alpha to take from the Mutant Tank's alpha every X seconds until the limit set by the "Ghost Fade Limit" is reached.
 // Note: The rate at which the Mutant Tank's alpha is reduced depends on the "Ghost Fade Rate" setting.
 // Note: This setting can be overridden for specific players.
@@ -191,12 +257,12 @@ Requires `mt_abilities.smx` to be compiled with `mt_ghost.sp` to work.
 // Note: This setting can be overridden for specific players.
 // --
 // Minimum: 1
-// Maximum: 999999
+// Maximum: 99999
 // --
 // Keywords:
 // "second" - 1 second
 // "minute" - 1 minute
-// "forever" - 999999 seconds
+// "forever" - 99999 seconds
 "Ghost Fade Delay"			"5"
 
 // The limit of the Mutant Tank's ghost fade effect.
@@ -206,12 +272,18 @@ Requires `mt_abilities.smx` to be compiled with `mt_ghost.sp` to work.
 // Maximum: 255 (No effect)
 "Ghost Fade Limit"			"0"
 
+// The Mutant Tank can phase through all damage during the ghost fade effect.
+// Note: This setting can be overridden for specific players.
+// --
+// 0/"disabled"/"false"/"off"/"no": OFF
+// 1/"enabled"/"true"/"on"/"yes": ON
+"Ghost Fade Phase"			"0"
+
 // The rate of the Mutant Tank's ghost fade effect.
-// Note: This is ignored when the "Combo Ability" setting is set to "1".
 // Note: This setting can be overridden for specific players.
 // --
 // Minimum: 0.1 (Fastest)
-// Maximum: 999999.0 (Slowest)
+// Maximum: 99999.0 (Slowest)
 "Ghost Fade Rate"			"0.1"
 
 // Enable the Mutant Tank's claw/rock attack.
@@ -240,11 +312,11 @@ Requires `mt_abilities.smx` to be compiled with `mt_ghost.sp` to work.
 // Note: This setting can be overridden for specific players.
 // --
 // Minimum: 1.0 (Closest)
-// Maximum: 999999.0 (Farthest)
+// Maximum: 99999.0 (Farthest)
 // --
 // Keywords:
 // "closest" - 1.0 range
-// "farthest" - 999999.0 range
+// "farthest" - 99999.0 range
 "Ghost Range"				"150.0"
 
 // The Mutant Tank has this many chances out of 100.0% to trigger the range ability.
@@ -261,6 +333,20 @@ Requires `mt_abilities.smx` to be compiled with `mt_ghost.sp` to work.
 // "often"/"likely"/"frequently" - 66.6% chance
 // "always" - 100% chance
 "Ghost Range Chance"			"15.0"
+
+// The cooldown for the Mutant Tank's range ability.
+// Note: This is ignored when the "Combo Ability" setting is set to "1".
+// Note: This setting can be overridden for specific players.
+// --
+// Minimum: 0 (OFF)
+// Maximum: 99999 (Longest)
+// --
+// Keywords:
+// "never"/"disabled"/"false"/"off"/"no" - 0 seconds
+// "second" - 1 second
+// "minute" - 1 minute
+// "forever" - 99999 seconds
+"Ghost Range Cooldown"			"0"
 
 // The Mutant Tank can cloak nearby special infected.
 // Note: This setting needs "Ability Enabled" to be set to "2" or higher than "3".
@@ -288,11 +374,11 @@ Requires `mt_abilities.smx` to be compiled with `mt_ghost.sp` to work.
 // Note: This setting can be overridden for specific players.
 // --
 // Minimum: 1.0 (Closest)
-// Maximum: 999999.0 (Farthest)
+// Maximum: 99999.0 (Farthest)
 // --
 // Keywords:
 // "closest" - 1.0 range
-// "farthest" - 999999.0 range
+// "farthest" - 99999.0 range
 "Ghost Specials Range"			"500.0"
 
 // The Mutant Tank disarms the following weapon slots.
