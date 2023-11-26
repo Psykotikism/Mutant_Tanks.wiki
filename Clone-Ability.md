@@ -218,7 +218,6 @@ Requires `mt_abilities.smx` to be compiled with `mt_clone.sp` to work.
 		{
 			"Human Ability"				"1"
 			"Human Ammo"				"2"
-			"Human Cooldown"			"120"
 			"Ability Enabled"			"1"
 			"Ability Message"			"1"
 			"Clone Amount"				"2"
@@ -227,7 +226,7 @@ Requires `mt_abilities.smx` to be compiled with `mt_clone.sp` to work.
 			"Clone Lifetime"			"0.0"
 			"Clone Remove"				"1"
 			"Clone Replace"				"1"
-			"Clone Type"				"13-13"
+			"Clone Type"				"10-10"
 		}
 	}
 }
