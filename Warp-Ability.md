@@ -21,6 +21,18 @@ Requires `mt_abilities2.smx` to be compiled with `mt_warp.sp` to work.
 // Not empty: These immunity flags are immune.
 "Immunity Flags"			""
 
+// The ability can only activate in close areas.
+// Note: Do not change this setting if you are unsure of how it works.
+// Note: This setting can be overridden for specific players.
+// --
+// Minimum: 0.0 (OFF)
+// Maximum: 99999.0 (Farthest)
+// --
+// Keywords:
+// "disabled"/"false"/"off"/"no" - 0.0 range
+// "farthest" - 99999.0 range
+"Close Areas Only"			"0.0"
+
 // Use this ability in conjunction with other abilities.
 // Note: Only use this when "Spawn Type" is set to "4" for the Mutant Tank.
 // Note: This setting does not affect human-controlled Mutant Tanks unless the "Human Ability" setting is set to "2".
@@ -42,37 +54,37 @@ Requires `mt_abilities2.smx` to be compiled with `mt_warp.sp` to work.
 // Note: This setting can be overridden for specific players.
 // --
 // Minimum: 0
-// Maximum: 999999
+// Maximum: 99999
 // --
 // Keywords:
 // "none"/"off" - 0 ammo
-// "infinite" - 999999 ammo
+// "infinite" - 99999 ammo
 "Human Ammo"				"5"
 
-// Human-controlled Mutant Tanks must wait this long before using their abilities again.
+// Human-controlled Mutant Tanks must wait this long before using their hit ability again.
 // Note: This setting can be overridden for specific players.
 // --
-// Minimum: 0
-// Maximum: 999999
+// Minimum: 0 (OFF)
+// Maximum: 99999 (Longest)
 // --
 // Keywords:
 // "never"/"disabled"/"false"/"off"/"no" - 0 seconds
 // "second" - 1 second
 // "minute" - 1 minute
-// "forever" - 999999 seconds
-"Human Cooldown"			"30"
+// "forever" - 99999 seconds
+"Human Cooldown"			"0"
 
 // The Mutant Tank's ability effects last this long.
 // Note: This setting does not affect human-controlled Mutant Tanks unless the "Human Mode" setting is set to "0".
 // Note: This setting can be overridden for specific players.
 // --
-// Minimum: 1
-// Maximum: 999999
+// Minimum: 0
+// Maximum: 99999
 // --
 // Keywords:
 // "second" - 1 second
 // "minute" - 1 minute
-// "forever" - 999999 seconds
+// "forever" - 99999 seconds
 "Human Duration"			"5"
 
 // The mode of how human-controlled Mutant Tanks activate their abilities.
@@ -83,17 +95,43 @@ Requires `mt_abilities2.smx` to be compiled with `mt_warp.sp` to work.
 // 1: Hold down buttons to keep corresponding abilities activated. Cooldown starts after the player lets go of the buttons.
 "Human Mode"				"1"
 
+// Human-controlled Mutant Tanks must wait this long before using their range ability again.
+// Note: This setting can be overridden for specific players.
+// --
+// Minimum: 0 (OFF)
+// Maximum: 99999 (Longest)
+// --
+// Keywords:
+// "never"/"disabled"/"false"/"off"/"no" - 0 seconds
+// "second" - 1 second
+// "minute" - 1 minute
+// "forever" - 99999 seconds
+"Human Range Cooldown"			"0"
+
+// Human-controlled Mutant Tanks must wait this long before using their rock ability again.
+// Note: This setting can be overridden for specific players.
+// --
+// Minimum: 0 (OFF)
+// Maximum: 99999 (Longest)
+// --
+// Keywords:
+// "never"/"disabled"/"false"/"off"/"no" - 0 seconds
+// "second" - 1 second
+// "minute" - 1 minute
+// "forever" - 99999 seconds
+"Human Rock Cooldown"			"0"
+
 // The ability can only activate in open areas.
 // Note: Do not change this setting if you are unsure of how it works.
 // Note: This setting can be overridden for specific players.
 // --
 // Minimum: 0.0 (OFF)
-// Maximum: 999999.0 (Farthest)
+// Maximum: 99999.0 (Farthest)
 // --
 // Keywords:
 // "disabled"/"false"/"off"/"no" - 0.0 range
-// "farthest" - 999999.0 range
-"Open Areas Only"			"0"
+// "farthest" - 99999.0 range
+"Open Areas Only"			"0.0"
 
 // The ability is only effective toward human survivors.
 // Note: This setting can be overridden for specific players.
@@ -146,12 +184,13 @@ Requires `mt_abilities2.smx` to be compiled with `mt_warp.sp` to work.
 // Add up numbers together for different results.
 // --
 // Minimum: 0
-// Maximum: 7
+// Maximum: 15
 // --
 // 0: OFF
 // 1: Display message only when "Warp Hit" is enabled.
 // 2: Display message only when "Ability Enabled" is set to "1" or "3".
 // 4: Display message only when "Ability Enabled" is set to "2" or "3".
+// 8: Display message only when "Warp Rock Break" is enabled.
 // --
 // Keywords:
 // "none"/"off" - 0
@@ -161,8 +200,30 @@ Requires `mt_abilities2.smx` to be compiled with `mt_warp.sp` to work.
 // "rock" - 4
 // "hit,rock" - 5
 // "ability,rock" - 6
-// "hit,ability,rock"/"all" - 7
+// "hit,ability,rock" - 7
+// "break" - 8
+// "hit,break" - 9
+// "ability,break" - 10
+// "hit,ability,break" - 11
+// "rock,break" - 12
+// "hit,rock,break" - 13
+// "ability,rock,break" - 14
+// "hit,ability,rock,break"/"all" - 15
 "Ability Message"			"0"
+
+// Check line-of-sight when the Mutant Tank uses its abilities.
+// Note: This setting can be overridden for specific players.
+// --
+// Minimum: 0
+// Maximum: 5
+// --
+// 0: OFF
+// 1: Check if there is a solid object between the Mutant Tank and survivors.
+// 2: Option 1 + Check if the Mutant Tank is looking toward the survivors.
+// 3: Option 1 + Check if the Mutant Tank is looking away from the survivors.
+// 4: Option 1 + Check if the survivors are looking toward the Mutant Tank.
+// 5: Option 1 + Check if the survivors are looking away from the Mutant Tank.
+"Ability Sight"				"0"
 
 // The Mutant Tank has this many chances out of 100.0% to trigger the ability.
 // Note: This is ignored when the "Combo Ability" setting is set to "1".
@@ -179,7 +240,35 @@ Requires `mt_abilities2.smx` to be compiled with `mt_warp.sp` to work.
 // "always" - 100% chance
 "Warp Chance"				"33.3"
 
+// The cooldown for the Mutant Tank's main/hit ability.
+// Note: This is ignored when the "Combo Ability" setting is set to "1".
+// Note: This setting can be overridden for specific players.
+// --
+// Minimum: 0 (OFF)
+// Maximum: 99999 (Longest)
+// --
+// Keywords:
+// "never"/"disabled"/"false"/"off"/"no" - 0 seconds
+// "second" - 1 second
+// "minute" - 1 minute
+// "forever" - 99999 seconds
+"Warp Cooldown"				"0"
+
+// The Mutant Tank's ability effects last this long.
+// Note: This is ignored when the "Combo Ability" setting is set to "1".
+// Note: This setting can be overridden for specific players.
+// --
+// Minimum: 0
+// Maximum: 99999
+// --
+// Keywords:
+// "second" - 1 second
+// "minute" - 1 minute
+// "forever" - 99999 seconds
+"Warp Duration"				"0"
+
 // Enable the Mutant Tank's claw/rock attack.
+// Note: The Tank will not teleport in narrow areas.
 // Note: This setting does not need the "Ability Enabled" setting to be set to "1".
 // Note: This setting can be overridden for specific players.
 // --
@@ -205,13 +294,13 @@ Requires `mt_abilities2.smx` to be compiled with `mt_warp.sp` to work.
 // Note: This setting can be overridden for specific players.
 // --
 // Minimum: 0.1
-// Maximum: 999999.0
+// Maximum: 99999.0
 // --
 // Keywords:
 // "milli"/"millisecond" - 0.1 seconds
 // "second" - 1 second
 // "minute" - 1 minute
-// "forever" - 999999 seconds
+// "forever" - 99999 seconds
 "Warp Interval"				"5.0"
 
 // The mode of the Mutant Tank's warp ability.
@@ -224,15 +313,16 @@ Requires `mt_abilities2.smx` to be compiled with `mt_warp.sp` to work.
 "Warp Mode"				"0"
 
 // The distance between a survivor and the Mutant Tank needed to trigger the ability.
+// Note: The Tank will not teleport in narrow areas.
 // Note: This is ignored when the "Combo Ability" setting is set to "1".
 // Note: This setting can be overridden for specific players.
 // --
 // Minimum: 1.0 (Closest)
-// Maximum: 999999.0 (Farthest)
+// Maximum: 99999.0 (Farthest)
 // --
 // Keywords:
 // "closest" - 1.0 range
-// "farthest" - 999999.0 range
+// "farthest" - 99999.0 range
 "Warp Range"				"150.0"
 
 // The Mutant Tank has this many chances out of 100.0% to trigger the range ability.
@@ -249,30 +339,84 @@ Requires `mt_abilities2.smx` to be compiled with `mt_warp.sp` to work.
 // "often"/"likely"/"frequently" - 66.6% chance
 // "always" - 100% chance
 "Warp Range Chance"			"15.0"
+
+// The cooldown for the Mutant Tank's range ability.
+// Note: This is ignored when the "Combo Ability" setting is set to "1".
+// Note: This setting can be overridden for specific players.
+// --
+// Minimum: 0 (OFF)
+// Maximum: 99999 (Longest)
+// --
+// Keywords:
+// "never"/"disabled"/"false"/"off"/"no" - 0 seconds
+// "second" - 1 second
+// "minute" - 1 minute
+// "forever" - 99999 seconds
+"Warp Range Cooldown"			"0"
+
+// The Mutant Tank's rock switches places with the Mutant Tank when it breaks.
+// Note: The Tank will not teleport in narrow areas.
+// Note: This does not need "Ability Enabled" or "Warp Hit" to be set to "1".
+// Note: This setting can be overridden for specific players.
+// --
+// 0/"disabled"/"false"/"off"/"no": OFF
+// 1/"enabled"/"true"/"on"/"yes": ON
+"Warp Rock Break"			"0"
+
+// The Mutant Tank's rock has this many chances out of 100.0% to trigger the rock break ability.
+// Note: This is ignored when the "Combo Ability" setting is set to "1".
+// Note: This setting can be overridden for specific players.
+// --
+// Minimum: 0.0 (No chance)
+// Maximum: 100.0 (Highest chance)
+// --
+// Keywords:
+// "never" - 0% chance
+// "sometimes"/"unlikely"/"seldom" - 33.3% chance
+// "maybe" - 50% chance
+// "often"/"likely"/"frequently" - 66.6% chance
+// "always" - 100% chance
+"Warp Rock Chance"			"33.3"
+
+// The cooldown for the Mutant Tank's rock ability.
+// Note: This is ignored when the "Combo Ability" setting is set to "1".
+// Note: This setting can be overridden for specific players.
+// --
+// Minimum: 0 (OFF)
+// Maximum: 99999 (Longest)
+// --
+// Keywords:
+// "never"/"disabled"/"false"/"off"/"no" - 0 seconds
+// "second" - 1 second
+// "minute" - 1 minute
+// "forever" - 99999 seconds
+"Warp Rock Cooldown"			"0"
 ```
 
 # Example Format/Usage
 ```
 "Mutant Tanks"
 {
-	"Tank #1"
+	"Tank #73"
 	{
 		"Warp Ability"
 		{
 			"Human Ability"				"1"
 			"Human Ammo"				"1"
-			"Human Cooldown"			"0"
 			"Human Duration"			"6"
 			"Ability Enabled"			"2"
 			"Ability Effect"			"7"
 			"Ability Message"			"5"
 			"Warp Chance"				"33.3"
+			"Warp Duration"				"0"
 			"Warp Hit"				"1"
 			"Warp Hit Mode"				"0"
 			"Warp Interval"				"5.0"
 			"Warp Mode"				"0"
 			"Warp Range"				"150.0"
 			"Warp Range Chance"			"15.0"
+			"Warp Rock Break"			"1"
+			"Warp Rock Chance"			"33.3"
 		}
 	}
 }
