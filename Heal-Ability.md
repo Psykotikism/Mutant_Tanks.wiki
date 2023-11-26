@@ -390,7 +390,6 @@ Requires `mt_abilities.smx` to be compiled with `mt_heal.sp` to work.
 		{
 			"Human Ability"				"1"
 			"Human Ammo"				"2"
-			"Human Cooldown"			"120"
 			"Human Duration"			"6"
 			"Ability Enabled"			"2"
 			"Ability Effect"			"7"
@@ -398,6 +397,7 @@ Requires `mt_abilities.smx` to be compiled with `mt_heal.sp` to work.
 			"Heal Absorb Range"			"500.0"
 			"Heal Buffer"				"100.0"
 			"Heal Chance"				"33.3"
+			"Heal Duration"				"0"
 			"Heal Hit"				"1"
 			"Heal Hit Mode"				"0"
 			"Heal Interval"				"5.0"
