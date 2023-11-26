@@ -21,6 +21,18 @@ Requires `mt_abilities.smx` to be compiled with `mt_item.sp` to work.
 // Not empty: These immunity flags are immune.
 "Immunity Flags"			""
 
+// The ability can only activate in close areas.
+// Note: Do not change this setting if you are unsure of how it works.
+// Note: This setting can be overridden for specific players.
+// --
+// Minimum: 0.0 (OFF)
+// Maximum: 99999.0 (Farthest)
+// --
+// Keywords:
+// "disabled"/"false"/"off"/"no" - 0.0 range
+// "farthest" - 99999.0 range
+"Close Areas Only"			"0.0"
+
 // Use this ability in conjunction with other abilities.
 // Note: Only use this when "Spawn Type" is set to "4" for the Mutant Tank.
 // Note: This setting does not affect human-controlled Mutant Tanks unless the "Human Ability" setting is set to "2".
@@ -43,12 +55,12 @@ Requires `mt_abilities.smx` to be compiled with `mt_item.sp` to work.
 // Note: This setting can be overridden for specific players.
 // --
 // Minimum: 0.0 (OFF)
-// Maximum: 999999.0 (Farthest)
+// Maximum: 99999.0 (Farthest)
 // --
 // Keywords:
 // "disabled"/"false"/"off"/"no" - 0.0 range
-// "farthest" - 999999.0 range
-"Open Areas Only"			"0"
+// "farthest" - 99999.0 range
+"Open Areas Only"			"0.0"
 
 // The ability is only effective toward human survivors.
 // Note: This setting can be overridden for specific players.
@@ -105,6 +117,8 @@ Requires `mt_abilities.smx` to be compiled with `mt_item.sp` to work.
 // --
 // 0: Survivors get a random item.
 // 1: Survivors get all items.
+// 2: Tank drops a random item.
+// 3: Tank drops all items.
 "Item Mode"				"0"
 
 // The Mutant Tank turns its dead survivor victims into pinatas that spawn certain items.
@@ -120,9 +134,9 @@ Requires `mt_abilities.smx` to be compiled with `mt_item.sp` to work.
 "Item Pinata"				""
 
 // Removes the death model of the survivor when killed.
+// Note: Only available in Left 4 Dead 2.
 // Note: This setting only applies if the "Item Pinata" setting is not empty.
 // Note: This setting can be overridden for specific players.
-// Note: Only available in Left 4 Dead 2.
 // --
 // 0/"disabled"/"false"/"off"/"no": OFF
 // 1/"enabled"/"true"/"on"/"yes": ON
@@ -148,7 +162,7 @@ Requires `mt_abilities.smx` to be compiled with `mt_item.sp` to work.
 ```
 "Mutant Tanks"
 {
-	"Tank #32"
+	"Tank #33"
 	{
 		"Item Ability"
 		{
