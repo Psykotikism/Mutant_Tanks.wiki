@@ -1,5 +1,5 @@
 # Purpose
-The Mutant Tank takes more damage.
+The Mutant Tank takes more damage but becomes stronger.
 
 # Requirements
 Requires `mt_abilities.smx` to be compiled with `mt_fragile.sp` to work.
@@ -20,6 +20,18 @@ Requires `mt_abilities.smx` to be compiled with `mt_fragile.sp` to work.
 // Empty: No immunity flags are immune.
 // Not empty: These immunity flags are immune.
 "Immunity Flags"			""
+
+// The ability can only activate in close areas.
+// Note: Do not change this setting if you are unsure of how it works.
+// Note: This setting can be overridden for specific players.
+// --
+// Minimum: 0.0 (OFF)
+// Maximum: 99999.0 (Farthest)
+// --
+// Keywords:
+// "disabled"/"false"/"off"/"no" - 0.0 range
+// "farthest" - 99999.0 range
+"Close Areas Only"			"0.0"
 
 // Use this ability in conjunction with other abilities.
 // Note: Only use this when "Spawn Type" is set to "4" for the Mutant Tank.
@@ -42,25 +54,38 @@ Requires `mt_abilities.smx` to be compiled with `mt_fragile.sp` to work.
 // Note: This setting can be overridden for specific players.
 // --
 // Minimum: 0
-// Maximum: 999999
+// Maximum: 99999
 // --
 // Keywords:
 // "none"/"off" - 0 ammo
-// "infinite" - 999999 ammo
+// "infinite" - 99999 ammo
 "Human Ammo"				"5"
 
 // Human-controlled Mutant Tanks must wait this long before using their abilities again.
 // Note: This setting can be overridden for specific players.
 // --
-// Minimum: 0
-// Maximum: 999999
+// Minimum: 0 (OFF)
+// Maximum: 99999 (Longest)
 // --
 // Keywords:
 // "never"/"disabled"/"false"/"off"/"no" - 0 seconds
 // "second" - 1 second
 // "minute" - 1 minute
-// "forever" - 999999 seconds
-"Human Cooldown"			"30"
+// "forever" - 99999 seconds
+"Human Cooldown"			"0"
+
+// The Mutant Tank's ability effects last this long.
+// Note: This setting does not affect human-controlled Mutant Tanks unless the "Human Mode" setting is set to "0".
+// Note: This setting can be overridden for specific players.
+// --
+// Minimum: 0
+// Maximum: 99999
+// --
+// Keywords:
+// "second" - 1 second
+// "minute" - 1 minute
+// "forever" - 99999 seconds
+"Human Duration"			"5"
 
 // The mode of how human-controlled Mutant Tanks activate their abilities.
 // Note: This setting can be overridden for specific players.
@@ -74,12 +99,12 @@ Requires `mt_abilities.smx` to be compiled with `mt_fragile.sp` to work.
 // Note: This setting can be overridden for specific players.
 // --
 // Minimum: 0.0 (OFF)
-// Maximum: 999999.0 (Farthest)
+// Maximum: 99999.0 (Farthest)
 // --
 // Keywords:
 // "disabled"/"false"/"off"/"no" - 0.0 range
-// "farthest" - 999999.0 range
-"Open Areas Only"			"0"
+// "farthest" - 99999.0 range
+"Open Areas Only"			"0.0"
 
 // The ability is only effective toward human survivors.
 // Note: This setting can be overridden for specific players.
@@ -107,12 +132,12 @@ Requires `mt_abilities.smx` to be compiled with `mt_fragile.sp` to work.
 
 // The bullet damage received by the Mutant Tank is multiplied by this value.
 // Note: Damage = Bullet damage x Fragile bullet multiplier
-// Example: Damage = 30.0 x 5.0 (150.0)
+// Example: Damage = 30.0 x 5.0 = 150.0
 // Note: Use the value "1.0" to disable this setting. (Bullet damage x 1.0 = Bullet damage)
 // Note: This setting can be overridden for specific players.
 // --
 // Minimum: 1.0
-// Maximum: 999999.0
+// Maximum: 99999.0
 "Fragile Bullet Multiplier"		"5.0"
 
 // The Mutant Tank has this many chances out of 100.0% to trigger the ability.
@@ -130,65 +155,78 @@ Requires `mt_abilities.smx` to be compiled with `mt_fragile.sp` to work.
 // "always" - 100% chance
 "Fragile Chance"			"33.3"
 
+// The cooldown for the Mutant Tank's ability.
+// Note: This is ignored when the "Combo Ability" setting is set to "1".
+// Note: This setting can be overridden for specific players.
+// --
+// Minimum: 0 (OFF)
+// Maximum: 99999 (Longest)
+// --
+// Keywords:
+// "never"/"disabled"/"false"/"off"/"no" - 0 seconds
+// "second" - 1 second
+// "minute" - 1 minute
+// "forever" - 99999 seconds
+"Fragile Cooldown"			"0"
+
 // The Mutant Tank's damage boost value when fragile.
 // Note: This setting can be overridden for specific players.
 // --
 // Minimum: 0.1
-// Maximum: 999999.0
+// Maximum: 99999.0
 "Fragile Damage Boost"			"5.0"
 
 // The Mutant Tank's ability effects last this long.
 // Note: This is ignored when the "Combo Ability" setting is set to "1".
-// Note: This setting does not affect human-controlled Mutant Tanks unless the "Human Mode" setting is set to "0".
 // Note: This setting can be overridden for specific players.
 // --
-// Minimum: 1
-// Maximum: 999999
+// Minimum: 0
+// Maximum: 99999
 // --
 // Keywords:
 // "second" - 1 second
 // "minute" - 1 minute
-// "forever" - 999999 seconds
+// "forever" - 99999 seconds
 "Fragile Duration"			"5"
 
 // The explosive damage received by the Mutant Tank is multiplied by this value.
 // Note: Damage = Explosive damage x Fragile explosive multiplier
-// Example: Damage = 30.0 x 5.0 (150.0)
+// Example: Damage = 30.0 x 5.0 = 150.0
 // Note: Use the value "1.0" to disable this setting. (Explosive damage x 1.0 = Explosive damage)
 // Note: This setting can be overridden for specific players.
 // --
 // Minimum: 1.0
-// Maximum: 999999.0
+// Maximum: 99999.0
 "Fragile Explosive Multiplier"		"5.0"
 
 // The fire damage received by the Mutant Tank is multiplied by this value.
 // Note: Damage = Fire damage x Fragile fire multiplier
-// Example: Damage = 30.0 x 3.0 (90.0)
+// Example: Damage = 30.0 x 3.0 = 90.0
 // Note: Use the value "1.0" to disable this setting. (Fire damage x 1.0 = Fire damage)
 // Note: This setting can be overridden for specific players.
 // --
 // Minimum: 1.0
-// Maximum: 999999.0
+// Maximum: 99999.0
 "Fragile Fire Multiplier"		"3.0"
 
 // The hittable damage received by the Mutant Tank is multiplied by this value.
 // Note: Damage = Hittable damage x Fragile hittable multiplier
-// Example: Damage = 100.0 x 1.5 (150.0)
+// Example: Damage = 100.0 x 1.5 = 150.0
 // Note: Use the value "1.0" to disable this setting. (Hittable damage x 1.0 = Hittable damage)
 // Note: This setting can be overridden for specific players.
 // --
 // Minimum: 1.0
-// Maximum: 999999.0
+// Maximum: 99999.0
 "Fragile Hittable Multiplier"		"1.5"
 
 // The melee damage received by the Mutant Tank is multiplied by this value.
 // Note: Damage = Melee damage x Fragile melee multiplier
-// Example: Damage = 100.0 x 1.5 (150.0)
+// Example: Damage = 100.0 x 1.5 = 150.0
 // Note: Use the value "1.0" to disable this setting. (Melee damage x 1.0 = Melee damage)
 // Note: This setting can be overridden for specific players.
 // --
 // Minimum: 1.0
-// Maximum: 999999.0
+// Maximum: 99999.0
 "Fragile Melee Multiplier"		"1.5"
 
 // The mode of the Mutant Tank's damage and speed boosts.
