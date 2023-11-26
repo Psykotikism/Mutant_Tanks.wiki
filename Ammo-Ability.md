@@ -313,25 +313,30 @@ Requires `mt_abilities.smx` to be compiled with `mt_ammo.sp` to work.
 ```
 
 # Tips/Strategies
-## General
-Make sure there's a nearby ammo pile or gun your team can run back to incase the Mutant takes your ammo. Take turns running back and forth so the tank doesn’t follow your team back to your only source of ammo.
+## General/Fundamentals
+- Keep your distance from the Tank at all times, regardless of what abilities it may have.
+- You should only close in when the Tank is distracted or stunned.
+- Check if the Tank is immune to bullets, fire, explosives, melee hits, and/or bile bombs, and adapt accordingly.
+- Take off-angles and chip away at the Tank from different directions. Rotate to different positions when you are being targeted.
+- Take initiative by distracting the Tank when you see it focusing one of your teammates.
+- Maintain uptime by constantly dealing damage and looking for ways to help your team.
+- Be aware of your surroundings and don't fight the Tank indoors or near environmental obstacles, such as water.
+- Making a run for the saferoom is not advised unless you are the only one left standing and the Tank still has a lot of health. It's better to finish off the Tank as a team.
 
-Use any guns you can find if the ammo for your primary gets taken. Pistols and Melee can only get you so far without taking too much lethal damage.
 ## Solo
-Let the bots take the damage for you and stay at a safe distance so the Mutant doesn't take your ammo away regardless of how far away you are.
-
-IF not immune to fire, Burn it with a gas can or molotovs and beeline it for a safe distance as he burns to death.
+- Use your bot teammates as distractions for the Tank.
+- You will mainly have to rely on guns and throwables to deal reliable damage from medium to long range, since hitting the Tank with melee weapons or getting hit by the Tank will cause you to lose your ammo each time.
+- Have a melee weapon or magnum ready in case you lose ammo.
+- keep track of any nearby ammo piles to soft-counter this ability.
 
 ## Multiplayer
-Let your teammates know of ammo piles or stashes of guns that are nearby. It'll make a big difference in the long run against a Mutant with this ability.
+- You and your teammates will have to take turns distracting the Tank.
+- Be smart with your ammunition and throwables by coordinating with your team.
+- If you can stun the Tank, gang up on it as a team with melee weapons to finish it off quickly.
+- Look for any teammates that are affected by this ability and cover them in case they don't have a melee weapon or magnum pistol.
+- You may have to risk taking hits for your teammates to make sure they don't go down.
 
-Grab the tank's attention if someone that got their ammo taken away is being chased. It'll give that person a chance to run for ammo or a new gun and bring more firepower to the fight.
-
-Magnums and Fast swinging melees are your best options when fighting if your ammo gets taken and there's no ammo piles or guns nearby. You can still do a decent amount of damage albeit the fight will last a little longer.
-
-## Ability Combination(s) Warning
-Fast. Lets the Mutant close in, take away your ammo, incapacitate you then find a new survivor to do the exact same in seconds.
-
-Enforce. The Mutant can force survivors to hold their empty guns, making them useless and an easy target.
-
-Gravity. Either pulls you in or pushes you into a corner. Easy targets as survivors have major difficulties moving anywhere.
+## Combining with other abilities
+- When this ability is combined with other abilities, it can be a lot harder to kill the Tank. Apply the fundamentals listed above and bait out other abilities to get them out of the way (unless they are one-shot abilities).
+- The Tank can only be as oppressive as you allow it to be. As long as you play smart, either solo or with a team, it won't matter what abilities the Tank has.
+- There are some abilities, such as Fast and Enforce, that can make this ability seem inevitable and/or detrimental, but as long as you and your team are prepared, they shouldn't be a problem.
