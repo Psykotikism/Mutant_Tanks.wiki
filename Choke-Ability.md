@@ -322,10 +322,10 @@ Requires `mt_abilities.smx` to be compiled with `mt_choke.sp` to work.
 		{
 			"Human Ability"				"1"
 			"Human Ammo"				"2"
-			"Human Cooldown"			"120"
 			"Ability Enabled"			"1"
 			"Ability Effect"			"7"
 			"Ability Message"			"1"
+			"Choke Block"				"1"
 			"Choke Chance"				"33.3"
 			"Choke Damage"				"5.0"
 			"Choke Delay"				"1.0"
