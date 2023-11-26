@@ -297,7 +297,6 @@ Requires `mt_abilities.smx` to be compiled with `mt_ammo.sp` to work.
 		{
 			"Human Ability"				"1"
 			"Human Ammo"				"2"
-			"Human Cooldown"			"120"
 			"Ability Enabled"			"1"
 			"Ability Effect"			"7"
 			"Ability Message"			"1"
@@ -307,6 +306,7 @@ Requires `mt_abilities.smx` to be compiled with `mt_ammo.sp` to work.
 			"Ammo Hit Mode"				"0"
 			"Ammo Range"				"150.0"
 			"Ammo Range Chance"			"15.0"
+			"Ammo Type"				"3"
 		}
 	}
 }
