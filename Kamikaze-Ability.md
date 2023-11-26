@@ -246,6 +246,7 @@ Requires `mt_abilities.smx` to be compiled with `mt_kamikaze.sp` to work.
 			"Kamikaze Chance"			"33.3"
 			"Kamikaze Hit"				"1"
 			"Kamikaze Hit Mode"			"0"
+			"Kamikaze Mode"				"1"
 			"Kamikaze Range"			"150.0"
 			"Kamikaze Range Chance"			"33.3"
 		}
