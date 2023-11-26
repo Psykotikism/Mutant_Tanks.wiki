@@ -21,6 +21,18 @@ Requires `mt_abilities2.smx` to be compiled with `mt_rocket.sp` to work.
 // Not empty: These immunity flags are immune.
 "Immunity Flags"			""
 
+// The ability can only activate in close areas.
+// Note: Do not change this setting if you are unsure of how it works.
+// Note: This setting can be overridden for specific players.
+// --
+// Minimum: 0.0 (OFF)
+// Maximum: 99999.0 (Farthest)
+// --
+// Keywords:
+// "disabled"/"false"/"off"/"no" - 0.0 range
+// "farthest" - 99999.0 range
+"Close Areas Only"			"0.0"
+
 // Use this ability in conjunction with other abilities.
 // Note: Only use this when "Spawn Type" is set to "4" for the Mutant Tank.
 // Note: This setting does not affect human-controlled Mutant Tanks unless the "Human Ability" setting is set to "2".
@@ -42,37 +54,50 @@ Requires `mt_abilities2.smx` to be compiled with `mt_rocket.sp` to work.
 // Note: This setting can be overridden for specific players.
 // --
 // Minimum: 0
-// Maximum: 999999
+// Maximum: 99999
 // --
 // Keywords:
 // "none"/"off" - 0 ammo
-// "infinite" - 999999 ammo
+// "infinite" - 99999 ammo
 "Human Ammo"				"5"
 
 // Human-controlled Mutant Tanks must wait this long before using their abilities again.
 // Note: This setting can be overridden for specific players.
 // --
-// Minimum: 0
-// Maximum: 999999
+// Minimum: 0 (OFF)
+// Maximum: 99999 (Longest)
 // --
 // Keywords:
 // "never"/"disabled"/"false"/"off"/"no" - 0 seconds
 // "second" - 1 second
 // "minute" - 1 minute
-// "forever" - 999999 seconds
-"Human Cooldown"			"30"
+// "forever" - 99999 seconds
+"Human Cooldown"			"0"
+
+// Human-controlled Mutant Tanks must wait this long before using their range ability again.
+// Note: This setting can be overridden for specific players.
+// --
+// Minimum: 0 (OFF)
+// Maximum: 99999 (Longest)
+// --
+// Keywords:
+// "never"/"disabled"/"false"/"off"/"no" - 0 seconds
+// "second" - 1 second
+// "minute" - 1 minute
+// "forever" - 99999 seconds
+"Human Range Cooldown"			"0"
 
 // The ability can only activate in open areas.
 // Note: Do not change this setting if you are unsure of how it works.
 // Note: This setting can be overridden for specific players.
 // --
 // Minimum: 0.0 (OFF)
-// Maximum: 999999.0 (Farthest)
+// Maximum: 99999.0 (Farthest)
 // --
 // Keywords:
 // "disabled"/"false"/"off"/"no" - 0.0 range
-// "farthest" - 999999.0 range
-"Open Areas Only"			"0"
+// "farthest" - 99999.0 range
+"Open Areas Only"			"0.0"
 
 // The ability is only effective toward human survivors.
 // Note: This setting can be overridden for specific players.
@@ -136,9 +161,23 @@ Requires `mt_abilities2.smx` to be compiled with `mt_rocket.sp` to work.
 // "both"/"all"/"hit,ability" - 3
 "Ability Message"			"0"
 
-// Removes the death model of the survivor when killed.
+// Check line-of-sight when the Mutant Tank uses its abilities.
 // Note: This setting can be overridden for specific players.
+// --
+// Minimum: 0
+// Maximum: 5
+// --
+// 0: OFF
+// 1: Check if there is a solid object between the Mutant Tank and survivors.
+// 2: Option 1 + Check if the Mutant Tank is looking toward the survivors.
+// 3: Option 1 + Check if the Mutant Tank is looking away from the survivors.
+// 4: Option 1 + Check if the survivors are looking toward the Mutant Tank.
+// 5: Option 1 + Check if the survivors are looking away from the Mutant Tank.
+"Ability Sight"				"0"
+
+// Removes the death model of the survivor when killed.
 // Note: Only available in Left 4 Dead 2.
+// Note: This setting can be overridden for specific players.
 // --
 // 0/"disabled"/"false"/"off"/"no": OFF
 // 1/"enabled"/"true"/"on"/"yes": ON
@@ -159,20 +198,49 @@ Requires `mt_abilities2.smx` to be compiled with `mt_rocket.sp` to work.
 // "always" - 100% chance
 "Rocket Chance"				"33.3"
 
-// The Mutant Tank sends survivors into space after this many seconds passes upon triggering the ability.
+// The cooldown for the Mutant Tank's hit ability.
+// Note: This is ignored when the "Combo Ability" setting is set to "1".
 // Note: This setting can be overridden for specific players.
 // --
-// Minimum: 0.1
-// Maximum: 999999.0
+// Minimum: 0 (OFF)
+// Maximum: 99999 (Longest)
+// --
+// Keywords:
+// "never"/"disabled"/"false"/"off"/"no" - 0 seconds
+// "second" - 1 second
+// "minute" - 1 minute
+// "forever" - 99999 seconds
+"Rocket Cooldown"			"0"
+
+// The countdown before activating the Mutant Tank's rocket ability.
+// Note: During the countdown phase, survivors can hide indoors to avoid dying.
+// Note: This setting can be overridden for specific players.
+// --
+// Minimum: 0.0 (OFF)
+// Maximum: 99999.0
 // --
 // Keywords:
 // "milli"/"millisecond" - 0.1 seconds
 // "second" - 1 second
 // "minute" - 1 minute
-// "forever" - 999999 seconds
+// "forever" - 99999 seconds
+"Rocket Countdown"			"0.0"
+
+// The Mutant Tank sends survivors into space after this many seconds passes upon triggering the ability.
+// Note: This setting can be overridden for specific players.
+// --
+// Minimum: 0.1
+// Maximum: 99999.0
+// --
+// Keywords:
+// "milli"/"millisecond" - 0.1 seconds
+// "second" - 1 second
+// "minute" - 1 minute
+// "forever" - 99999 seconds
 "Rocket Delay"				"1.0"
 
 // Enable the Mutant Tank's claw/rock attack.
+// Note: This setting does not need the "Ability Enabled" setting to be set to "1".
 // Note: This setting can be overridden for specific players.
 // --
 // 0/"disabled"/"false"/"off"/"no": OFF
@@ -192,16 +260,29 @@ Requires `mt_abilities2.smx` to be compiled with `mt_rocket.sp` to work.
 // "survivor"/"hurt" - 2
 "Rocket Hit Mode"			"0"
 
+// The mode of the Mutant Tank's rocket ability.
+// Note: This setting can be overridden for specific players.
+// --
+// Add up numbers together for different results.
+// --
+// Minimum: 0
+// Maximum: 3
+// --
+// 0 OR 3: Pick randomly between killing and incapacitating.
+// 1: Kill instantly.
+// 2: Incapacitate only.
+"Rocket Mode"				"1"
+
 // The distance between a survivor and the Mutant Tank needed to trigger the ability.
 // Note: This is ignored when the "Combo Ability" setting is set to "1".
 // Note: This setting can be overridden for specific players.
 // --
 // Minimum: 1.0 (Closest)
-// Maximum: 999999.0 (Farthest)
+// Maximum: 99999.0 (Farthest)
 // --
 // Keywords:
 // "closest" - 1.0 range
-// "farthest" - 999999.0 range
+// "farthest" - 99999.0 range
 "Rocket Range"				"150.0"
 
 // The Mutant Tank has this many chances out of 100.0% to trigger the range ability.
@@ -218,19 +299,32 @@ Requires `mt_abilities2.smx` to be compiled with `mt_rocket.sp` to work.
 // "often"/"likely"/"frequently" - 66.6% chance
 // "always" - 100% chance
 "Rocket Range Chance"			"15.0"
+
+// The cooldown for the Mutant Tank's range ability.
+// Note: This is ignored when the "Combo Ability" setting is set to "1".
+// Note: This setting can be overridden for specific players.
+// --
+// Minimum: 0 (OFF)
+// Maximum: 99999 (Longest)
+// --
+// Keywords:
+// "never"/"disabled"/"false"/"off"/"no" - 0 seconds
+// "second" - 1 second
+// "minute" - 1 minute
+// "forever" - 99999 seconds
+"Rocket Range Cooldown"			"0"
 ```
 
 # Example Format/Usage
 ```
 "Mutant Tanks"
 {
-	"Tank #1"
+	"Tank #57"
 	{
 		"Rocket Ability"
 		{
 			"Human Ability"				"1"
 			"Human Ammo"				"1"
-			"Human Cooldown"			"0"
 			"Ability Enabled"			"1"
 			"Ability Effect"			"7"
 			"Ability Message"			"1"
@@ -239,6 +333,7 @@ Requires `mt_abilities2.smx` to be compiled with `mt_rocket.sp` to work.
 			"Rocket Delay"				"1.0"
 			"Rocket Hit"				"1"
 			"Rocket Hit Mode"			"0"
+			"Rocket Mode"				"1"
 			"Rocket Range"				"150.0"
 			"Rocket Range Chance"			"15.0"
 		}
