@@ -1,5 +1,5 @@
 # Purpose
-The Mutant Tank takes more damage but becomes stronger.
+The Mutant Tank takes more damage while dealing more damage and running faster.
 
 # Requirements
 Requires `mt_abilities.smx` to be compiled with `mt_fragile.sp` to work.
