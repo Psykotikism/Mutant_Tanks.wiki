@@ -235,14 +235,14 @@ Requires `mt_abilities.smx` to be compiled with `mt_laser.sp` to work.
 		{
 			"Human Ability"				"1"
 			"Human Ammo"				"2"
-			"Human Cooldown"			"120"
+			"Human Duration"			"5"
 			"Ability Enabled"			"1"
 			"Ability Message"			"1"
 			"Laser Chance"				"33.3"
 			"Laser Damage"				"5.0"
 			"Laser Duration"			"5"
 			"Laser Interval"			"1.0"
-			"Laser Range"				"150.0"
+			"Laser Range"				"500.0"
 		}
 	}
 }
