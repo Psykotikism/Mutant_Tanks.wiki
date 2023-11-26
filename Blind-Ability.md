@@ -316,7 +316,6 @@ Requires `mt_abilities.smx` to be compiled with `mt_blind.sp` to work.
 		{
 			"Human Ability"				"1"
 			"Human Ammo"				"2"
-			"Human Cooldown"			"120"
 			"Ability Enabled"			"1"
 			"Ability Effect"			"7"
 			"Ability Message"			"1"
@@ -325,6 +324,7 @@ Requires `mt_abilities.smx` to be compiled with `mt_blind.sp` to work.
 			"Blind Hit"				"1"
 			"Blind Hit Mode"			"0"
 			"Blind Intensity"			"255"
+			"Blind Mode"				"0"
 			"Blind Range"				"150.0"
 			"Blind Range Chance"			"15.0"
 		}
