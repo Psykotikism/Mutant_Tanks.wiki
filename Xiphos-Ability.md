@@ -21,6 +21,18 @@ Requires `mt_abilities2.smx` to be compiled with `mt_xiphos.sp` to work.
 // Not empty: These immunity flags are immune.
 "Immunity Flags"			""
 
+// The ability can only activate in close areas.
+// Note: Do not change this setting if you are unsure of how it works.
+// Note: This setting can be overridden for specific players.
+// --
+// Minimum: 0.0 (OFF)
+// Maximum: 99999.0 (Farthest)
+// --
+// Keywords:
+// "disabled"/"false"/"off"/"no" - 0.0 range
+// "farthest" - 99999.0 range
+"Close Areas Only"			"0.0"
+
 // Allow human-controlled Mutant Tanks to use this ability.
 // Note: This setting can be overridden for specific players.
 // --
@@ -33,12 +45,12 @@ Requires `mt_abilities2.smx` to be compiled with `mt_xiphos.sp` to work.
 // Note: This setting can be overridden for specific players.
 // --
 // Minimum: 0.0 (OFF)
-// Maximum: 999999.0 (Farthest)
+// Maximum: 99999.0 (Farthest)
 // --
 // Keywords:
 // "disabled"/"false"/"off"/"no" - 0.0 range
-// "farthest" - 999999.0 range
-"Open Areas Only"			"0"
+// "farthest" - 99999.0 range
+"Open Areas Only"			"0.0"
 
 // The ability is only effective toward human survivors.
 // Note: This setting can be overridden for specific players.
@@ -101,7 +113,7 @@ Requires `mt_abilities2.smx` to be compiled with `mt_xiphos.sp` to work.
 ```
 "Mutant Tanks"
 {
-	"Tank #1"
+	"Tank #76"
 	{
 		"Xiphos Ability"
 		{
