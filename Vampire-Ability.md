@@ -21,6 +21,18 @@ Requires `mt_abilities2.smx` to be compiled with `mt_vampire.sp` to work.
 // Not empty: These immunity flags are immune.
 "Immunity Flags"			""
 
+// The ability can only activate in close areas.
+// Note: Do not change this setting if you are unsure of how it works.
+// Note: This setting can be overridden for specific players.
+// --
+// Minimum: 0.0 (OFF)
+// Maximum: 99999.0 (Farthest)
+// --
+// Keywords:
+// "disabled"/"false"/"off"/"no" - 0.0 range
+// "farthest" - 99999.0 range
+"Close Areas Only"			"0.0"
+
 // Allow human-controlled Mutant Tanks to use this ability.
 // Note: This setting can be overridden for specific players.
 // --
@@ -33,12 +45,12 @@ Requires `mt_abilities2.smx` to be compiled with `mt_vampire.sp` to work.
 // Note: This setting can be overridden for specific players.
 // --
 // Minimum: 0.0 (OFF)
-// Maximum: 999999.0 (Farthest)
+// Maximum: 99999.0 (Farthest)
 // --
 // Keywords:
 // "disabled"/"false"/"off"/"no" - 0.0 range
-// "farthest" - 999999.0 range
-"Open Areas Only"			"0"
+// "farthest" - 99999.0 range
+"Open Areas Only"			"0.0"
 
 // The ability is only effective toward human survivors.
 // Note: This setting can be overridden for specific players.
@@ -85,13 +97,30 @@ Requires `mt_abilities2.smx` to be compiled with `mt_vampire.sp` to work.
 // "often"/"likely"/"frequently" - 66.6% chance
 // "always" - 100% chance
 "Vampire Chance"			"33.3"
+
+// The Mutant Tank receives this much health each time it hits a survivor and triggers the ability.
+// Note: This setting can be overridden for specific players.
+// --
+// Minimum: 0 (OFF, use the damage value of the attack.)
+// Maximum: 1000000
+"Vampire Health"			"0"
+
+// The health received by the Mutant Tank is multiplied by this value.
+// Note: Health = Health x Vampire health multiplier
+// Example: Health = 1000.0 x 5.0 = 5000.0
+// Note: Use the value "1.0" to disable this setting. (Health x 1.0 = Health)
+// Note: This setting can be overridden for specific players.
+// --
+// Minimum: 1.0
+// Maximum: 99999.0
+"Vampire Health Multiplier"		"1.0"
 ```
 
 # Example Format/Usage
 ```
 "Mutant Tanks"
 {
-	"Tank #1"
+	"Tank #71"
 	{
 		"Vampire Ability"
 		{
