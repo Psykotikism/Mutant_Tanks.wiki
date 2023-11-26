@@ -368,12 +368,12 @@ Requires `mt_abilities.smx` to be compiled with `mt_hypno.sp` to work.
 		{
 			"Human Ability"				"1"
 			"Human Ammo"				"2"
-			"Human Cooldown"			"120"
 			"Ability Enabled"			"1"
 			"Ability Effect"			"7"
 			"Ability Message"			"1"
 			"Hypno Bullet Divisor"			"50.0"
 			"Hypno Chance"				"33.3"
+			"Hypno Color"				"255,250,45,50"
 			"Hypno Duration"			"5.0"
 			"Hypno Explosive Divisor"		"50.0"
 			"Hypno Fire Divisor"			"500.0"
@@ -384,6 +384,7 @@ Requires `mt_abilities.smx` to be compiled with `mt_hypno.sp` to work.
 			"Hypno Mode"				"1"
 			"Hypno Range"				"150.0"
 			"Hypno Range Chance"			"15.0"
+			"Hypno View"				"1"
 		}
 	}
 }
