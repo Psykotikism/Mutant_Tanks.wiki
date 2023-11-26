@@ -21,6 +21,18 @@ Requires `mt_abilities.smx` to be compiled with `mt_hit.sp` to work.
 // Not empty: These immunity flags are immune.
 "Immunity Flags"			""
 
+// The ability can only activate in close areas.
+// Note: Do not change this setting if you are unsure of how it works.
+// Note: This setting can be overridden for specific players.
+// --
+// Minimum: 0.0 (OFF)
+// Maximum: 99999.0 (Farthest)
+// --
+// Keywords:
+// "disabled"/"false"/"off"/"no" - 0.0 range
+// "farthest" - 99999.0 range
+"Close Areas Only"			"0.0"
+
 // Allow human-controlled Mutant Tanks to use this ability.
 // Note: This setting can be overridden for specific players.
 // --
@@ -33,12 +45,12 @@ Requires `mt_abilities.smx` to be compiled with `mt_hit.sp` to work.
 // Note: This setting can be overridden for specific players.
 // --
 // Minimum: 0.0 (OFF)
-// Maximum: 999999.0 (Farthest)
+// Maximum: 99999.0 (Farthest)
 // --
 // Keywords:
 // "disabled"/"false"/"off"/"no" - 0.0 range
-// "farthest" - 999999.0 range
-"Open Areas Only"			"0"
+// "farthest" - 99999.0 range
+"Open Areas Only"			"0.0"
 
 // The ability is only effective toward human survivors.
 // Note: This setting can be overridden for specific players.
@@ -59,12 +71,12 @@ Requires `mt_abilities.smx` to be compiled with `mt_hit.sp` to work.
 
 // The damage received by the Mutant Tank is multiplied by this value.
 // Note: Damage = Damage x Hit damage multiplier
-// Example: Damage = 30.0 x 1.5 (45.0)
+// Example: Damage = 30.0 x 1.5 = 45.0
 // Note: Use the value "1.0" to disable this setting. (Damage x 1.0 = Damage)
 // Note: This setting can be overridden for specific players.
 // --
 // Minimum: 1.0
-// Maximum: 999999.0
+// Maximum: 99999.0
 "Hit Damage Multiplier"			"1.5"
 
 // The only part of the Mutant Tank that can be damaged.
@@ -89,7 +101,7 @@ Requires `mt_abilities.smx` to be compiled with `mt_hit.sp` to work.
 ```
 "Mutant Tanks"
 {
-	"Tank #26"
+	"Tank #27"
 	{
 		"Hit Ability"
 		{
