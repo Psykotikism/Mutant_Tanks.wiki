@@ -1,5 +1,5 @@
 # Purpose
-The Mutant Tank activates ultimate mode when low on health to gain temporary godmode and damage boost..
+The Mutant Tank activates ultimate mode when low on health to gain temporary god mode and damage boost.
 
 # Requirements
 Requires `mt_abilities2.smx` to be compiled with `mt_ultimate.sp` to work.
