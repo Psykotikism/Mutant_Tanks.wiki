@@ -394,32 +394,28 @@ Requires `mt_abilities.smx` to be compiled with `mt_acid.sp` to work.
 ```
 
 # Tips/Strategies
-## General
-- It is recommended to keep your distance from a Tank with this ability due to the acid puddles it'll create. Rely on your ammunition. Stay away from narrow and closed-off areas. The acid puddles appear almost non-stop when the tank has you cornered and it will eat you alive in seconds. 
-
-- Be careful using melee. It's possible the mutant can spawn acid puddles right beneath you as you hit it with a melee weapon. **Only use it when you know its safe for you and your group.**
-
-- Try and find open areas to fight the tank, it'll save you and your team your health and legs as the acid puddles are close to harmless out in the open. If you're indoors/in narrow places, running back while shooting the tank is your best option and take advantage of objects you can jump onto to avoid the tank in case it almost corners you.
-
-- Staying too close to the tank can make an acid puddle right where you're standing. Keep your distance and keep running around so one area isn't a pool of acid.
-
-- Watch out for its rocks. It has a chance of dropping acid when it breaks, so you getting hit means losing precious health and time to run.
+## General/Fundamentals
+- Keep your distance from the Tank at all times, regardless of what abilities it may have.
+- You should only close in when the Tank is distracted or stunned.
+- Check if the Tank is immune to bullets, fire, explosives, melee hits, and/or bile bombs, and adapt accordingly.
+- Take off-angles and chip away at the Tank from different directions. Rotate to different positions when you are being targeted.
+- Take initiative by distracting the Tank when you see it focusing one of your teammates.
+- Maintain uptime by constantly dealing damage and looking for ways to help your team.
+- Be aware of your surroundings and don't fight the Tank indoors or near environmental obstacles, such as water.
+- Making a run for the saferoom is not advised unless you are the only one left standing and the Tank still has a lot of health. It's better to finish off the Tank as a team.
 
 ## Solo
-- It's best to use the bots as distractions while you wear the Tank down from a distance since the Tank will be more focused on whatever survivor is closest to him as he approaches the team. The bots will most likely get themselves cornered, so use it to your advantage and gun down the tank as much as possible.
+- Use your bot teammates as distractions for the Tank.
+- You will mainly have to rely on guns and throwables to deal reliable damage from medium to long range, since hitting the Tank with melee weapons or getting hit by the Tank will create acid puddles under your feet.
 
 ## Multiplayer
-- Take turns to get the Tank's attention. The crucial part about beating this Tank is taking turns getting its attention as the rest of the team wears it down with bullets and swift melee attacks. Standard gunfire and molotovs are enough for dealing decent damage. As long as you and your teammates are prepared with ammo and other supplies, beating this Tank should be an easy task.
+- You and your teammates will have to take turns distracting the Tank.
+- Be smart with your ammunition and throwables by coordinating with your team.
+- If you can stun the Tank, open fire on it as a team to finish it off quickly.
+- Look for openings to revive any incapacitated teammates or heal any limping teammates to maintain a numbers advantage.
+- You may have to risk taking hits for your teammates to make sure they don't go down.
 
-- Communicate with your team to spread out for the tank to have the disadvantage, but not too far so you can still cover each other in case any random special infected are around.
-
-- Keep a close eye on everyone's health and where they are. You don't want to lead a Mutant with this ability to someone that is limping and low on health as the tank might switch its attention from you to them and get them killed, especially on higher difficulties.
-
-- If a teammate with low health is about to be cornered by a Mutant with this ability, grab its attention ASAP by running up to it and shoving a few times. With luck, You'll only lose a bulk of health from acid and a punch but save your friend in return. **Only do this if you have enough health to run away safely after getting hit.**
-
-## Ability Combination(s) Warning
-- Bury: The ability instantly incapacitates you and you'll only have a small amount of bleedout health left, leaving you vulnerable to any acid puddle the tank leaves behind when you resurface and kill you.
-
-- Ice: Getting frozen while acid puddles are spreading everywhere is the worst possible scenario you could be in. Getting cornered by a mutant with this combination is a death sentence as the acid keeps coming while you or your teammates are frozen in place.
-
-- Slow: Being slowed down while acid is appearing right under you will eat away at whatever health you have left and most likely incapacitate you.
+## Combining with other abilities
+- When this ability is combined with other abilities, it can be a lot harder to kill the Tank. Apply the fundamentals listed above and bait out other abilities to get them out of the way (unless they are one-shot abilities).
+- The Tank can only be as oppressive as you allow it to be. As long as you play smart, either solo or with a team, it won't matter what abilities the Tank has.
+- There are some abilities, such as Ice and Slow, that can make this ability deadly, but as long as you keep your distance from the Tank, they shouldn't be a problem.
