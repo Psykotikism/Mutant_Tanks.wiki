@@ -209,12 +209,12 @@ Requires `mt_abilities.smx` to be compiled with `mt_cloud.sp` to work.
 		{
 			"Human Ability"				"1"
 			"Human Ammo"				"2"
-			"Human Cooldown"			"120"
 			"Human Duration"			"5"
 			"Ability Enabled"			"1"
 			"Ability Message"			"1"
 			"Cloud Chance"				"50.0"
 			"Cloud Damage"				"5.0"
+			"Cloud Duration"			"0"
 		}
 	}
 }
