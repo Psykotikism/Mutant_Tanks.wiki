@@ -240,11 +240,12 @@ Requires `mt_abilities.smx` to be compiled with `mt_absorb.sp` to work.
 		{
 			"Human Ability"				"1"
 			"Human Ammo"				"2"
-			"Human Cooldown"			"120"
+			"Human Duration"			"5"
 			"Ability Enabled"			"1"
 			"Ability Message"			"1"
 			"Absorb Bullet Divisor"			"20.0"
 			"Absorb Chance"				"15.0"
+			"Absorb Convert Percentage"		"0.25"
 			"Absorb Duration"			"5"
 			"Absorb Explosive Divisor"		"20.0"
 			"Absorb Fire Divisor"			"200.0"
