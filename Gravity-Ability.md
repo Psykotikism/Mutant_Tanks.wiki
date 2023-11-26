@@ -421,17 +421,21 @@ Requires `mt_abilities.smx` to be compiled with `mt_gravity.sp` to work.
 		{
 			"Human Ability"				"1"
 			"Human Ammo"				"2"
-			"Human Cooldown"			"120"
+			"Human Duration"			"5"
 			"Ability Enabled"			"2"
 			"Ability Effect"			"7"
 			"Ability Message"			"5"
 			"Gravity Chance"			"33.3"
 			"Gravity Duration"			"5"
+			"Gravity Flags"				"8"
 			"Gravity Force"				"-50.0"
 			"Gravity Hit"				"1"
 			"Gravity Hit Mode"			"0"
+			"Gravity Radius"			"750.0"
 			"Gravity Range"				"150.0"
 			"Gravity Range Chance"			"15.0"
+			"Gravity Rock Break"			"1"
+			"Gravity Rock Chance"			"33.3"
 			"Gravity Value"				"0.3"
 		}
 	}
