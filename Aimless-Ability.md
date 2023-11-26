@@ -298,12 +298,12 @@ Requires `mt_abilities.smx` to be compiled with `mt_aimless.sp` to work.
 		{
 			"Human Ability"				"1"
 			"Human Ammo"				"2"
-			"Human Cooldown"			"120"
 			"Ability Enabled"			"1"
 			"Ability Effect"			"7"
 			"Ability Message"			"1"
 			"Aimless Chance"			"33.3"
 			"Aimless Duration"			"5.0"
+			"Aimless Gunshots"			"0"
 			"Aimless Hit"				"1"
 			"Aimless Hit Mode"			"0"
 			"Aimless Range"				"150.0"
