@@ -241,10 +241,13 @@ Requires `mt_abilities.smx` to be compiled with `mt_fast.sp` to work.
 		{
 			"Human Ability"				"1"
 			"Human Ammo"				"2"
-			"Human Cooldown"			"120"
+			"Human Duration"			"5"
 			"Ability Enabled"			"1"
 			"Ability Message"			"1"
 			"Fast Chance"				"15.0"
+			"Fast Dash"				"5.0"
+			"Fast Dash Chance"			"50.0"
+			"Fast Dash Range"			"150.0"
 			"Fast Duration"				"5"
 			"Fast Speed"				"5.0"
 		}
