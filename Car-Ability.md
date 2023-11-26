@@ -233,7 +233,7 @@ Requires `mt_abilities.smx` to be compiled with `mt_car.sp` to work.
 		{
 			"Human Ability"				"1"
 			"Human Ammo"				"1"
-			"Human Cooldown"			"0"
+			"Human Duration"			"5"
 			"Ability Enabled"			"1"
 			"Ability Message"			"1"
 			"Car Chance"				"15.0"
