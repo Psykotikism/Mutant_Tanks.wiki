@@ -326,7 +326,6 @@ Requires `mt_abilities.smx` to be compiled with `mt_fling.sp` to work.
 		{
 			"Human Ability"				"1"
 			"Human Ammo"				"2"
-			"Human Cooldown"			"120"
 			"Ability Enabled"			"1"
 			"Ability Effect"			"7"
 			"Ability Message"			"1"
