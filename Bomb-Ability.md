@@ -373,11 +373,11 @@ Requires `mt_abilities.smx` to be compiled with `mt_bomb.sp` to work.
 		{
 			"Human Ability"				"1"
 			"Human Ammo"				"2"
-			"Human Cooldown"			"120"
 			"Ability Enabled"			"1"
 			"Ability Effect"			"7"
 			"Ability Message"			"5"
 			"Bomb Chance"				"33.3"
+			"Bomb Cooldown"				"3"
 			"Bomb Death"				"1"
 			"Bomb Death Chance"			"33.3"
 			"Bomb Hit"				"1"
