@@ -169,6 +169,7 @@ Requires `mt_abilities.smx` to be compiled with `mt_drop.sp` to work.
 			"Ability Message"			"1"
 			"Drop Chance"				"33.3"
 			"Drop Clip Chance"			"33.3"
+			"Drop Count"				"4"
 			"Drop Mode"				"0"
 			"Drop Weapon Scale"			"1.0"
 		}
