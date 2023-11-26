@@ -257,16 +257,23 @@ Requires `mt_abilities.smx` to be compiled with `mt_absorb.sp` to work.
 ```
 
 # Tips/Strategies
-## General
-- It is recommended to keep your distance from a Tank with this ability. Ranged weapons are a little less effective due to it absorbing most of the damage you and your teammates deal. If you have a bile bomb but are low on supplies and ammo, use it on the tank. The common infected will slow it down to give your team enough time for a running start for the saferoom or supplies.
+## General/Fundamentals
+- Keep your distance from the Tank at all times, regardless of what abilities it may have.
+- You should only close in when the Tank is distracted or stunned.
+- Check if the Tank is immune to bullets, fire, explosives, melee hits, and/or bile bombs, and adapt accordingly.
+- Take off-angles and chip away at the Tank from different directions. Rotate to different positions when you are being targeted.
+- Take initiative by distracting the Tank when you see it focusing one of your teammates.
+- Maintain uptime by constantly dealing damage and looking for ways to help your team.
+- Be aware of your surroundings and don't fight the Tank indoors or near environmental obstacles, such as water.
+- Making a run for the saferoom is not advised unless you are the only one left standing and the Tank still has a lot of health. It's better to finish off the Tank as a team.
 
 ## Solo
-- Use your bot teammates as cannon fodder for the Tank's damage. Conserve your ammunition and rely on melee weapons and molotovs. If you're in an environment where water can extinguish the Tank, just have the bots distract it.
+- Use your bot teammates as distractions for the Tank.
+- You will mainly have to rely on melee weapons and fire sources to kill it as quickly as possible.
 
 ## Multiplayer
-- Take turns to get the Tank's attention. The crucial part about beating this Tank is sticking as a team and inflicting damage onto it as much as possible while it focuses on one teammate. Molotovs and melee weapons are recommended for dealing decent damage, and be sure to conserve your ammunition. As long as you and your teammates are prepared with ammo and other supplies, beating this Tank should be an easy task.
+- You and your teammates will have to take turns distracting the Tank. Conserve your ammunition as much as possible and try to rely solely on melee weapons and throwables. If you can stun the Tank, gang up on it as a team with melee weapons to finish it off quickly.
 
 ## Ability Combination(s) Warning
-- Shield: A Mutant Tank with Absorb and Shield will most likely drain 90% of your ammo and supplies. Be prepared with a molotov and take out its shield as much as you can. An ammo pile nearby will be essential in fighting a tank with this combo.
-
-- Ammo: The tank already soaks up most of the damage you dish out and drains most of your ammo before the fight is over. With the Ammo ability, It will overwhelm any unprepared team. Make sure there's a nearby ammo pile or extra weapons your team can run back to when possible.
+- When this ability is combined with other abilities, it can be a lot harder to kill the Tank. Apply the fundamentals listed above and bait out other abilities to get them out of the way (unless they are one-shot abilities).
+- The Tank can only be as oppressive as you allow it to be. As long as you play smart, either solo or with a team, it won't matter what abilities the Tank has.
