@@ -314,23 +314,28 @@ Requires `mt_abilities.smx` to be compiled with `mt_aimless.sp` to work.
 ```
 
 # Tips/Strategies
-## General
-It’s best to keep your distance from a Mutant with this ability. It’s harmless until it affects you or a teammate, then that’s one less person shooting and dealing damage which will make the fight a lot longer than it should be.
+## General/Fundamentals
+- Keep your distance from the Tank at all times, regardless of what abilities it may have.
+- You should only close in when the Tank is distracted or stunned.
+- Check if the Tank is immune to bullets, fire, explosives, melee hits, and/or bile bombs, and adapt accordingly.
+- Take off-angles and chip away at the Tank from different directions. Rotate to different positions when you are being targeted.
+- Take initiative by distracting the Tank when you see it focusing one of your teammates.
+- Maintain uptime by constantly dealing damage and looking for ways to help your team.
+- Be aware of your surroundings and don't fight the Tank indoors or near environmental obstacles, such as water.
+- Making a run for the saferoom is not advised unless you are the only one left standing and the Tank still has a lot of health. It's better to finish off the Tank as a team.
 
-Molotovs are your best option against this ability. You and your teammates can run and stay at a safe distance while the Mutant burns away.
 ## Solo
-Bots are immune to this ability. Use them as cannon fodder to kill the Mutant as fast as possible before it goes after you.
+- Use your bot teammates as distractions for the Tank.
+- You will mainly have to rely on guns and throwables to deal reliable damage from medium to long range, since hitting the Tank with melee weapons or getting hit by the Tank will cause your aim to be stuck.
 
 ## Multiplayer
-Cover any teammate affected by this ability, as they won't be able to defend themselves from anything that comes after them.
+- You and your teammates will have to take turns distracting the Tank.
+- Be smart with your ammunition and throwables by coordinating with your team.
+- If you can stun the Tank, open fire on it as a team to finish it off quickly.
+- Look for any teammates that are affected by this ability and cover them.
+- You may have to risk taking hits for your teammates to make sure they don't go down.
 
-Shift the Mutant’s attention between the group whenever one or more is affected by the ability. Take turns fighting it and covering each other.
-
-If there’s any, use explosives, except pipebombs, to stun the Mutant heading for a survivor. With good timing, you can make it stumble away from whoever it's chasing. It might chip away some health from your teammate but it's a lot better than them not being able to aim and defend themselves.
-
-## Ability Combo(s) Warning
-Fast. Aimless will be at its full effect with Fast since it’ll let the mutant close in on any survivor and it’ll be close to impossible to help them out once cornered and incapacitated. They won't be able to defend anyone helping them up either.
-
-Warp. This will let the mutant appear on survivors randomly and instantly, resulting in Aimless being spread around quickly. Highly dangerous if there are other infected around.
-
-Gravity. The slow pull of the ability is enough to let the Mutant catch up fast to survivors running in the other direction. The push will force survivors into corners and allow the Mutant to use Aimless this way.
+## Combining with other abilities
+- When this ability is combined with other abilities, it can be a lot harder to kill the Tank. Apply the fundamentals listed above and bait out other abilities to get them out of the way (unless they are one-shot abilities).
+- The Tank can only be as oppressive as you allow it to be. As long as you play smart, either solo or with a team, it won't matter what abilities the Tank has.
+- There are some abilities, such as Fast and Warp, that can make this ability seem impossible to avoid, but as long as you and your team are prepared, they shouldn't be a problem.
