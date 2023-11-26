@@ -258,7 +258,7 @@ Requires `mt_abilities.smx` to be compiled with `mt_fragile.sp` to work.
 		{
 			"Human Ability"				"1"
 			"Human Ammo"				"2"
-			"Human Cooldown"			"120"
+			"Human Duration"			"5"
 			"Ability Enabled"			"1"
 			"Ability Message"			"1"
 			"Fragile Bullet Multiplier"		"5.0"
