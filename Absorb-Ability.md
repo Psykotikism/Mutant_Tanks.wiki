@@ -272,8 +272,10 @@ Requires `mt_abilities.smx` to be compiled with `mt_absorb.sp` to work.
 - You will mainly have to rely on melee weapons and fire sources to kill it as quickly as possible.
 
 ## Multiplayer
-- You and your teammates will have to take turns distracting the Tank. Conserve your ammunition as much as possible and try to rely solely on melee weapons and throwables. If you can stun the Tank, gang up on it as a team with melee weapons to finish it off quickly.
+- You and your teammates will have to take turns distracting the Tank.
+- Conserve your ammunition as much as possible and try to rely solely on melee weapons and throwables.
+- If you can stun the Tank, gang up on it as a team with melee weapons to finish it off quickly.
 
-## Ability Combination(s) Warning
+## Combining with other abilities
 - When this ability is combined with other abilities, it can be a lot harder to kill the Tank. Apply the fundamentals listed above and bait out other abilities to get them out of the way (unless they are one-shot abilities).
 - The Tank can only be as oppressive as you allow it to be. As long as you play smart, either solo or with a team, it won't matter what abilities the Tank has.
