@@ -374,11 +374,11 @@ Requires `mt_abilities.smx` to be compiled with `mt_acid.sp` to work.
 		{
 			"Human Ability"				"1"
 			"Human Ammo"				"2"
-			"Human Cooldown"			"120"
 			"Ability Enabled"			"1"
 			"Ability Effect"			"7"
 			"Ability Message"			"5"
 			"Acid Chance"				"33.3"
+			"Acid Cooldown"				"3"
 			"Acid Death"				"1"
 			"Acid Death Chance"			"33.3"
 			"Acid Death Range"			"200.0"
