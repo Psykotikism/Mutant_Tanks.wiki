@@ -21,6 +21,18 @@ Requires `mt_abilities2.smx` to be compiled with `mt_track.sp` to work.
 // Not empty: These immunity flags are immune.
 "Immunity Flags"			""
 
+// The ability can only activate in close areas.
+// Note: Do not change this setting if you are unsure of how it works.
+// Note: This setting can be overridden for specific players.
+// --
+// Minimum: 0.0 (OFF)
+// Maximum: 99999.0 (Farthest)
+// --
+// Keywords:
+// "disabled"/"false"/"off"/"no" - 0.0 range
+// "farthest" - 99999.0 range
+"Close Areas Only"			"0.0"
+
 // Use this ability in conjunction with other abilities.
 // Note: Only use this when "Spawn Type" is set to "4" for the Mutant Tank.
 // Note: This setting does not affect human-controlled Mutant Tanks unless the "Human Ability" setting is set to "2".
@@ -42,37 +54,37 @@ Requires `mt_abilities2.smx` to be compiled with `mt_track.sp` to work.
 // Note: This setting can be overridden for specific players.
 // --
 // Minimum: 0
-// Maximum: 999999
+// Maximum: 99999
 // --
 // Keywords:
 // "none"/"off" - 0 ammo
-// "infinite" - 999999 ammo
+// "infinite" - 99999 ammo
 "Human Ammo"				"5"
 
 // Human-controlled Mutant Tanks must wait this long before using their abilities again.
 // Note: This setting can be overridden for specific players.
 // --
-// Minimum: 0
-// Maximum: 999999
+// Minimum: 0 (OFF)
+// Maximum: 99999 (Longest)
 // --
 // Keywords:
 // "never"/"disabled"/"false"/"off"/"no" - 0 seconds
 // "second" - 1 second
 // "minute" - 1 minute
-// "forever" - 999999 seconds
-"Human Cooldown"			"30"
+// "forever" - 99999 seconds
+"Human Cooldown"			"0"
 
 // The ability can only activate in open areas.
 // Note: Do not change this setting if you are unsure of how it works.
 // Note: This setting can be overridden for specific players.
 // --
 // Minimum: 0.0 (OFF)
-// Maximum: 999999.0 (Farthest)
+// Maximum: 99999.0 (Farthest)
 // --
 // Keywords:
 // "disabled"/"false"/"off"/"no" - 0.0 range
-// "farthest" - 999999.0 range
-"Open Areas Only"			"0"
+// "farthest" - 99999.0 range
+"Open Areas Only"			"0.0"
 
 // The ability is only effective toward human survivors.
 // Note: This setting can be overridden for specific players.
@@ -113,11 +125,25 @@ Requires `mt_abilities2.smx` to be compiled with `mt_track.sp` to work.
 // "always" - 100% chance
 "Track Chance"				"33.3"
 
+// The cooldown for the Mutant Tank's ability.
+// Note: This is ignored when the "Combo Ability" setting is set to "1".
+// Note: This setting can be overridden for specific players.
+// --
+// Minimum: 0 (OFF)
+// Maximum: 99999 (Longest)
+// --
+// Keywords:
+// "never"/"disabled"/"false"/"off"/"no" - 0 seconds
+// "second" - 1 second
+// "minute" - 1 minute
+// "forever" - 99999 seconds
+"Track Cooldown"			"0"
+
 // The Mutant Tank's heat-seeking rocks have glow outlines when activated.
+// Note: Only available in Left 4 Dead 2.
 // Note: This setting relies on the glow settings under the "Tank #/Glow" section.
 // Note: The glow outline may not appear when the "Glow Type" setting is set to "0" if the rock is not fully visible to the player.
 // Note: This setting can be overridden for specific players.
-// Note: Only available in Left 4 Dead 2.
 // --
 // 0/"disabled"/"false"/"off"/"no": OFF
 // 1/"enabled"/"true"/"on"/"yes": ON
@@ -136,7 +162,7 @@ Requires `mt_abilities2.smx` to be compiled with `mt_track.sp` to work.
 // Note: This setting can be overridden for specific players.
 // --
 // Minimum: 0.1
-// Maximum: 999999.0
+// Maximum: 99999.0
 "Track Speed"				"500.0"
 ```
 
@@ -144,13 +170,12 @@ Requires `mt_abilities2.smx` to be compiled with `mt_track.sp` to work.
 ```
 "Mutant Tanks"
 {
-	"Tank #1"
+	"Tank #68"
 	{
 		"Track Ability"
 		{
 			"Human Ability"				"1"
 			"Human Ammo"				"3"
-			"Human Cooldown"			"60"
 			"Ability Enabled"			"1"
 			"Ability Message"			"1"
 			"Track Chance"				"50.0"
