@@ -21,6 +21,18 @@ Requires `mt_abilities.smx` to be compiled with `mt_kamikaze.sp` to work.
 // Not empty: These immunity flags are immune.
 "Immunity Flags"			""
 
+// The ability can only activate in close areas.
+// Note: Do not change this setting if you are unsure of how it works.
+// Note: This setting can be overridden for specific players.
+// --
+// Minimum: 0.0 (OFF)
+// Maximum: 99999.0 (Farthest)
+// --
+// Keywords:
+// "disabled"/"false"/"off"/"no" - 0.0 range
+// "farthest" - 99999.0 range
+"Close Areas Only"			"0.0"
+
 // Use this ability in conjunction with other abilities.
 // Note: Only use this when "Spawn Type" is set to "4" for the Mutant Tank.
 // Note: This setting does not affect human-controlled Mutant Tanks unless the "Human Ability" setting is set to "2".
@@ -43,12 +55,12 @@ Requires `mt_abilities.smx` to be compiled with `mt_kamikaze.sp` to work.
 // Note: This setting can be overridden for specific players.
 // --
 // Minimum: 0.0 (OFF)
-// Maximum: 999999.0 (Farthest)
+// Maximum: 99999.0 (Farthest)
 // --
 // Keywords:
 // "disabled"/"false"/"off"/"no" - 0.0 range
-// "farthest" - 999999.0 range
-"Open Areas Only"			"0"
+// "farthest" - 99999.0 range
+"Open Areas Only"			"0.0"
 
 // The ability is only effective toward human survivors.
 // Note: This setting can be overridden for specific players.
@@ -112,9 +124,23 @@ Requires `mt_abilities.smx` to be compiled with `mt_kamikaze.sp` to work.
 // "both"/"all"/"hit,ability" - 3
 "Ability Message"			"0"
 
-// Removes the death model of the survivor when killed.
+// Check line-of-sight when the Mutant Tank uses its abilities.
 // Note: This setting can be overridden for specific players.
+// --
+// Minimum: 0
+// Maximum: 5
+// --
+// 0: OFF
+// 1: Check if there is a solid object between the Mutant Tank and survivors.
+// 2: Option 1 + Check if the Mutant Tank is looking toward the survivors.
+// 3: Option 1 + Check if the Mutant Tank is looking away from the survivors.
+// 4: Option 1 + Check if the survivors are looking toward the Mutant Tank.
+// 5: Option 1 + Check if the survivors are looking away from the Mutant Tank.
+"Ability Sight"				"0"
+
+// Removes the death model of the survivor when killed.
 // Note: Only available in Left 4 Dead 2.
+// Note: This setting can be overridden for specific players.
 // --
 // 0/"disabled"/"false"/"off"/"no": OFF
 // 1/"enabled"/"true"/"on"/"yes": ON
@@ -156,16 +182,36 @@ Requires `mt_abilities.smx` to be compiled with `mt_kamikaze.sp` to work.
 // "survivor"/"hurt" - 2
 "Kamikaze Hit Mode"			"0"
 
+// The amount of damage required to power up the Mutant Tank's kamikaze ability.
+// Note: This setting can be overridden for specific players.
+// --
+// Minimum: 0.0 (OFF)
+// Maximum: 99999.0
+"Kamikaze Meter"			"0.0"
+
+// The mode of the Mutant Tank's kamikaze ability.
+// Note: This setting can be overridden for specific players.
+// --
+// Add up numbers together for different results.
+// --
+// Minimum: 0
+// Maximum: 3
+// --
+// 0 OR 3: Pick randomly between killing and incapacitating.
+// 1: Kill instantly.
+// 2: Incapacitate only.
+"Kamikaze Mode"				"1"
+
 // The distance between a survivor and the Mutant Tank needed to trigger the ability.
 // Note: This is ignored when the "Combo Ability" setting is set to "1".
 // Note: This setting can be overridden for specific players.
 // --
 // Minimum: 1.0 (Closest)
-// Maximum: 999999.0 (Farthest)
+// Maximum: 99999.0 (Farthest)
 // --
 // Keywords:
 // "closest" - 1.0 range
-// "farthest" - 999999.0 range
+// "farthest" - 99999.0 range
 "Kamikaze Range"			"150.0"
 
 // The Mutant Tank has this many chances out of 100.0% to trigger the range ability.
@@ -188,7 +234,7 @@ Requires `mt_abilities.smx` to be compiled with `mt_kamikaze.sp` to work.
 ```
 "Mutant Tanks"
 {
-	"Tank #34"
+	"Tank #35"
 	{
 		"Kamikaze Ability"
 		{
