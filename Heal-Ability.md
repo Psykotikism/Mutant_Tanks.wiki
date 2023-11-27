@@ -436,4 +436,4 @@ Requires `mt_abilities.smx` to be compiled with `mt_heal.sp` to work.
 ## Combining with other abilities
 - When this ability is combined with other abilities, it can be a lot harder to kill the Tank. Apply the fundamentals listed above and bait out other abilities to get them out of the way (unless they are one-shot abilities).
 - The Tank can only be as oppressive as you allow it to be. As long as you play smart, either solo or with a team, it won't matter what abilities the Tank has.
-- There are some abilities, such as Fast and Warp, that can make this ability seem impossible to avoid, but as long as you keep your distance from the Tank, they shouldn't be a problem.
+- There are some abilities, such as Ice and Slow, that can make this ability seem impossible to avoid, but as long as you keep your distance from the Tank, they shouldn't be a problem.
