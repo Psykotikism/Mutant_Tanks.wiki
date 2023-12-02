@@ -442,8 +442,8 @@ Requires `mt_abilities2.smx` to be compiled with `mt_warp.sp` to work.
 - Be smart with your ammunition and throwables by coordinating with your team.
 - If you can stun the Tank, open fire on it as a team to finish it off quickly.
 - Look out for teammates affected by this ability and tell them to regroup with the team.
-- Communicate to your team when you are teleported somewhere so they know to regroup with you.
 - You may have to risk taking hits for your teammates to make sure they don't go down.
+- Communicate to your team when you're teleported somewhere so they know to regroup with you.
 
 ## Combining with other abilities
 - When this ability is combined with other abilities, it can be a lot harder to kill the Tank. Apply the fundamentals listed above and bait out other abilities to get them out of the way (unless they are one-shot abilities).
