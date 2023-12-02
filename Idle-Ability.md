@@ -309,8 +309,8 @@ Requires `mt_abilities.smx` to be compiled with `mt_idle.sp` to work.
 - You and your teammates will have to take turns distracting the Tank.
 - Be smart with your ammunition and throwables by coordinating with your team.
 - If you can stun the Tank, open fire on it as a team to finish it off quickly.
-- Communicate to your team when you are idle so they know to cover you
 - You may have to risk taking hits for your teammates to make sure they don't go down.
+- Communicate to your team when you're idle so they know to cover you.
 
 ## Combining with other abilities
 - When this ability is combined with other abilities, it can be a lot harder to kill the Tank. Apply the fundamentals listed above and bait out other abilities to get them out of the way (unless they are one-shot abilities).
