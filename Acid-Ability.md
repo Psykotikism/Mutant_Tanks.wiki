@@ -414,7 +414,7 @@ Requires `mt_abilities.smx` to be compiled with `mt_acid.sp` to work.
 - If you can stun the Tank, open fire on it as a team to finish it off quickly.
 - Look for openings to revive any incapacitated teammates or heal any limping teammates to maintain a numbers advantage.
 - You may have to risk taking hits for your teammates to make sure they don't go down.
-- Communicate to your team the location of any nearby acid puddles.
+- Communicate to your team the location of any nearby acid puddles so they know to avoid those spots.
 
 ## Combining with other abilities
 - When this ability is combined with other abilities, it can be a lot harder to kill the Tank. Apply the fundamentals listed above and bait out other abilities to get them out of the way (unless they are one-shot abilities).
