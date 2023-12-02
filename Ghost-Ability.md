@@ -454,6 +454,7 @@ Requires `mt_abilities.smx` to be compiled with `mt_ghost.sp` to work.
 - Look out for teammates affected by this ability and cover them.
 - Keep a close eye on the Tank's position since it can become fully invisible at any time.
 - You may have to risk taking hits for your teammates to make sure they don't go down.
+- Communicate to your team when you've lost one or more of your items so they know to cover you or help you pick up your items.
 
 ## Combining with other abilities
 - When this ability is combined with other abilities, it can be a lot harder to kill the Tank. Apply the fundamentals listed above and bait out other abilities to get them out of the way (unless they are one-shot abilities).
