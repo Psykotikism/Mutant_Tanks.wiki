@@ -360,7 +360,7 @@ Requires `mt_abilities2.smx` to be compiled with `mt_rocket.sp` to work.
 - You and your teammates will have to take turns distracting the Tank.
 - Be smart with your ammunition and throwables by coordinating with your team.
 - If you can stun the Tank, open fire on it as a team to finish it off quickly.
-- Communicate to your team to avoid getting hit by the Tank.
+- Communicate to your team when you've been sent into space so they know to avoid getting hit by the Tank.
 
 ## Combining with other abilities
 - When this ability is combined with other abilities, it can be a lot harder to kill the Tank. Apply the fundamentals listed above and bait out other abilities to get them out of the way (unless they are one-shot abilities).
