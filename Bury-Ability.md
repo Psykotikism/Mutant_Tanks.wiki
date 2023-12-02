@@ -347,6 +347,7 @@ Requires `mt_abilities.smx` to be compiled with `mt_bury.sp` to work.
 - Look for openings to revive any incapacitated teammates or heal any limping teammates to maintain a numbers advantage.
 - You must focus on maintaining high health because if everyone gets buried alive, the game will count that as a loss.
 - Do not worry about buried teammates, since they cannot be damaged while they are underground, so there's no point in protecting them.
+- Communicate to your team when you're buried so they don't waste time trying to revive you.
 
 ## Combining with other abilities
 - When this ability is combined with other abilities, it can be a lot harder to kill the Tank. Apply the fundamentals listed above and bait out other abilities to get them out of the way (unless they are one-shot abilities).
